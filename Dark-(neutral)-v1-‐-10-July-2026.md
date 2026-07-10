@@ -1,13 +1,13 @@
 body {
-  background: #131312;
-  color: #e5e2da;
+  background: #161616;
+  color: #e2e2e2;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
 html,
 #outer,
 #outer .wrapper {
-  background: #131312 !important;
+  background: #161616 !important;
 }
 
 .wrapper {
@@ -19,37 +19,27 @@ h2,
 h3 {
   font-family: Didot, "Bodoni MT", "Playfair Display", Georgia, serif;
   font-weight: normal;
-  color: #e5e2da;
+  color: #e2e2e2;
 }
 
 h4,
 h5,
 h6,
 .heading {
-  color: #e5e2da;
+  color: #e2e2e2;
 }
 
 a,
 a:link,
 a:visited {
-  color: #e5e2da;
+  color: #e2e2e2;
   text-decoration: none;
 }
 
 a:hover,
 a:focus {
-  color: #e5e2da;
+  color: #e2e2e2;
   text-decoration: underline;
-}
-
-::selection {
-  background: #e5e2da;
-  color: #131312;
-}
-
-::-moz-selection {
-  background: #e5e2da;
-  color: #131312;
 }
 
 #header {
@@ -69,7 +59,7 @@ a:focus {
 }
 
 #header .heading a {
-  color: #e5e2da;
+  color: #e2e2e2;
   font-family: Didot, "Bodoni MT", Georgia, serif;
   font-size: 2.6em;
   letter-spacing: 0.05em;
@@ -82,8 +72,8 @@ a:focus {
 
 #header .primary {
   background: transparent;
-  border-top: 1px solid #cdb89a;
-  border-bottom: 1px solid #43433d;
+  border-top: 1px solid #c0c0c0;
+  border-bottom: 1px solid #464646;
   box-shadow: none;
   float: none;
   text-align: center;
@@ -98,7 +88,7 @@ a:focus {
 #header .primary a,
 #header .user a,
 #header #greeting a {
-  color: #e5e2da;
+  color: #e2e2e2;
   text-transform: uppercase;
   letter-spacing: 0.16em;
   font-size: 0.72em;
@@ -109,31 +99,31 @@ a:focus {
 #header .primary .dropdown:hover > a,
 #header .primary .open > a {
   background: transparent;
-  color: #e5e2da;
+  color: #e2e2e2;
   text-decoration: underline;
 }
 
 #header .primary .menu,
 #header ul.menu,
 #header #user_nav .menu {
-  background: #1c1c1a !important;
+  background: #1f1f1f !important;
   background-image: none !important;
-  border: 1px solid #2b2b28 !important;
+  border: 1px solid #2e2e2e !important;
   box-shadow: none !important;
   text-align: left;
 }
 
 #header .primary .menu li,
 #header ul.menu li {
-  background: #1c1c1a !important;
-  border-bottom: 1px solid #2b2b28 !important;
+  background: #1f1f1f !important;
+  border-bottom: 1px solid #2e2e2e !important;
 }
 
 #header .primary .menu a,
 #header ul.menu a {
   background: transparent !important;
   background-image: none !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.14em !important;
   font-size: 0.72em !important;
@@ -143,8 +133,8 @@ a:focus {
 #header .primary .menu a:focus,
 #header ul.menu a:hover,
 #header ul.menu a:focus {
-  background: #e5e2da !important;
-  color: #131312 !important;
+  background: #e2e2e2 !important;
+  color: #161616 !important;
   text-decoration: none !important;
 }
 
@@ -152,13 +142,13 @@ a:focus {
 #header #site_search input {
   background: transparent;
   border: none;
-  border-bottom: 1px solid #43433d;
+  border-bottom: 1px solid #464646;
   border-radius: 0;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
   text-transform: uppercase !important;
   letter-spacing: 0.16em !important;
   font-size: 0.72em !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
 }
 
 #header .search,
@@ -180,10 +170,10 @@ a:focus {
   background: transparent !important;
   background-image: none !important;
   border: none !important;
-  border-bottom: 1px solid #cdb89a !important;
+  border-bottom: 1px solid #c0c0c0 !important;
   box-shadow: none !important;
   outline: none !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
 }
 
 #header .user {
@@ -203,19 +193,19 @@ a:focus {
   background: transparent !important;
   background-image: none !important;
   box-shadow: none !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   text-decoration: underline !important;
 }
 
 #small_login {
-  background: #1c1c1a;
-  border: 1px solid #2b2b28;
+  background: #1f1f1f;
+  border: 1px solid #2e2e2e;
   text-align: left;
 }
 
 #outer #header h2.collections {
-  background: #e5e2da !important;
-  color: #131312 !important;
+  background: #e2e2e2 !important;
+  color: #161616 !important;
   border-radius: 0 !important;
 }
 
@@ -233,7 +223,7 @@ a:focus {
 }
 
 #dashboard a {
-  color: #e5e2da;
+  color: #e2e2e2;
   background: transparent;
   border: none;
   text-transform: uppercase;
@@ -243,17 +233,17 @@ a:focus {
 
 #dashboard a:hover,
 #dashboard a:focus {
-  color: #e5e2da;
-  background: rgba(229, 226, 218, 0.07);
+  color: #e2e2e2;
+  background: rgba(226, 226, 226, 0.07);
   text-decoration: none;
 }
 
 #dashboard .heading,
 #dashboard h4.heading,
 #dashboard h4.landmark.heading {
-  background: #e5e2da !important;
+  background: #e2e2e2 !important;
   background-image: none !important;
-  color: #131312 !important;
+  color: #161616 !important;
   border: none !important;
   border-radius: 0 !important;
   box-shadow: none !important;
@@ -269,17 +259,17 @@ a:focus {
 #dashboard .heading a,
 #dashboard h4.heading a {
   background: transparent !important;
-  color: #131312 !important;
+  color: #161616 !important;
 }
 
 #dashboard .current,
 #dashboard span.current {
   display: block !important;
-  background: rgba(229, 226, 218, 0.09) !important;
+  background: rgba(226, 226, 226, 0.09) !important;
   background-image: none !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   border: none !important;
-  border-left: 2px solid #cdb89a !important;
+  border-left: 2px solid #e2e2e2 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
   text-shadow: none !important;
@@ -292,7 +282,7 @@ a:focus {
 
 #dashboard .current a {
   background: transparent !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
 }
 
 #dashboard .actions {
@@ -305,14 +295,14 @@ a:focus {
 
 #outer #dashboard,
 #outer #dashboard.region.own {
-  border-color: #e5e2da !important;
+  border-color: #e2e2e2 !important;
   box-shadow: none !important;
 }
 
 #outer #dashboard:before,
 #outer #dashboard:after {
-  background: #e5e2da !important;
-  border-color: #e5e2da !important;
+  background: #e2e2e2 !important;
+  border-color: #e2e2e2 !important;
 }
 
 #main {
@@ -335,9 +325,9 @@ a:focus {
 input,
 textarea,
 select {
-  background: #1c1c1a;
-  color: #e5e2da;
-  border: 1px solid #2b2b28;
+  background: #1f1f1f;
+  color: #e2e2e2;
+  border: 1px solid #2e2e2e;
   border-radius: 0;
   box-shadow: none;
 }
@@ -348,10 +338,10 @@ select:focus,
 input:active,
 textarea:active,
 select:active {
-  background: #1c1c1a !important;
+  background: #1f1f1f !important;
   background-image: none !important;
-  color: #e5e2da !important;
-  border-color: #cdb89a !important;
+  color: #e2e2e2 !important;
+  border-color: #c0c0c0 !important;
   box-shadow: none !important;
   outline: none !important;
 }
@@ -384,11 +374,11 @@ fieldset dl dl,
   appearance: none !important;
   background: transparent !important;
   background-image: none !important;
-  border: 1px solid #4f4f48 !important;
+  border: 1px solid #525252 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
   text-shadow: none !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.1em !important;
   font-size: 0.72em !important;
@@ -404,9 +394,9 @@ fieldset dl dl,
 #outer #main input[type="submit"]:hover,
 #outer #main .navigation a:hover,
 #outer #main .navigation button:hover {
-  background: transparent !important;
-  color: #e5e2da !important;
-  border-color: #e5e2da !important;
+  background: #e2e2e2 !important;
+  color: #161616 !important;
+  border-color: #e2e2e2 !important;
   text-decoration: none !important;
 }
 
@@ -424,11 +414,11 @@ fieldset dl dl,
   appearance: none !important;
   background: transparent !important;
   background-image: none !important;
-  border: 1px solid #4f4f48 !important;
+  border: 1px solid #525252 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
   text-shadow: none !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.1em !important;
   font-size: 0.72em !important;
@@ -441,9 +431,9 @@ fieldset dl dl,
 #outer #main .pagination button:hover,
 #outer #main button[type="submit"]:hover,
 #outer #main input[type="submit"]:hover {
-  background: transparent !important;
-  color: #e5e2da !important;
-  border-color: #e5e2da !important;
+  background: #e2e2e2 !important;
+  color: #161616 !important;
+  border-color: #e2e2e2 !important;
 }
 
 #outer #main .actions .selected,
@@ -454,10 +444,10 @@ fieldset dl dl,
 #outer #main .actions li.selected a,
 #outer #main .actions .selected a,
 #outer #main .navigation .current a {
-  background: #e5e2da !important;
+  background: #e2e2e2 !important;
   background-image: none !important;
-  color: #131312 !important;
-  border: 1px solid #e5e2da !important;
+  color: #161616 !important;
+  border: 1px solid #e2e2e2 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
   text-shadow: none !important;
@@ -476,7 +466,7 @@ fieldset dl dl,
   border: none !important;
   border-radius: 0 !important;
   background: transparent !important;
-  color: #131312 !important;
+  color: #161616 !important;
 }
 
 #outer #main button:disabled,
@@ -486,16 +476,16 @@ fieldset dl dl,
 #outer #main .actions input:disabled {
   opacity: 0.4 !important;
   cursor: default !important;
-  border-color: #2b2b28 !important;
-  color: #a8a8a1 !important;
+  border-color: #2e2e2e !important;
+  color: #a5a5a5 !important;
 }
 
 #outer #main button:disabled:hover,
 #outer #main input:disabled:hover,
 #outer #main .actions input:disabled:hover {
   background: transparent !important;
-  color: #a8a8a1 !important;
-  border-color: #2b2b28 !important;
+  color: #a5a5a5 !important;
+  border-color: #2e2e2e !important;
 }
 
 #outer #main fieldset legend {
@@ -503,7 +493,7 @@ fieldset dl dl,
   border: none !important;
   box-shadow: none !important;
   padding: 0 0.4em 0 0 !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   font-family: Didot, "Bodoni MT", "Playfair Display", Georgia, serif !important;
   font-weight: normal !important;
   font-size: 1.3em !important;
@@ -520,11 +510,11 @@ fieldset dl dl,
   margin-left: 0.8em !important;
   background: transparent !important;
   background-image: none !important;
-  border: 1px solid #4f4f48 !important;
+  border: 1px solid #525252 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
   text-shadow: none !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
   text-transform: uppercase !important;
   letter-spacing: 0.1em !important;
@@ -535,15 +525,15 @@ fieldset dl dl,
 
 #outer #main fieldset legend .action:hover,
 #outer #main fieldset legend .action:focus {
-  background: transparent !important;
-  color: #e5e2da !important;
-  border-color: #e5e2da !important;
+  background: #e2e2e2 !important;
+  color: #161616 !important;
+  border-color: #e2e2e2 !important;
 }
 
 #outer #main ul.expandable.secondary,
 #outer #main #chapter_index {
-  background: #1c1c1a !important;
-  border: 1px solid #2b2b28 !important;
+  background: #1f1f1f !important;
+  border: 1px solid #2e2e2e !important;
   box-shadow: none !important;
   border-radius: 0 !important;
 }
@@ -557,15 +547,15 @@ fieldset dl dl,
 #outer #main ul.expandable.secondary li a,
 #outer #main #chapter_index li a {
   background: transparent !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
 }
 
 #outer #main ul.expandable.secondary li a:hover,
 #outer #main ul.expandable.secondary li a:focus,
 #outer #main #chapter_index li a:hover,
 #outer #main #chapter_index li a:focus {
-  background: #e5e2da !important;
-  color: #131312 !important;
+  background: #e2e2e2 !important;
+  color: #161616 !important;
   text-decoration: none !important;
 }
 
@@ -582,7 +572,7 @@ fieldset dl dl,
   position: relative !important;
   background: transparent;
   border: none;
-  border-bottom: 1px solid #2b2b28;
+  border-bottom: 1px solid #2e2e2e;
   border-radius: 0;
   box-shadow: none;
   padding: 2.2em 0;
@@ -665,7 +655,7 @@ fieldset dl dl,
 #outer #main .blurb .required-tags .category-other {
   display: inline !important;
   font-size: 0 !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   vertical-align: baseline !important;
 }
 
@@ -698,7 +688,7 @@ fieldset dl dl,
   letter-spacing: 0.16em !important;
   font-size: 11px !important;
   font-weight: normal !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   white-space: nowrap !important;
 }
 
@@ -727,7 +717,7 @@ fieldset dl dl,
   letter-spacing: 0.16em !important;
   font-size: 11px !important;
   font-weight: normal !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   content: "NOT RATED" !important;
   white-space: nowrap !important;
 }
@@ -791,7 +781,7 @@ fieldset dl dl,
   margin: 0 !important;
   padding: 0 !important;
   text-align: right !important;
-  color: #a8a8a1 !important;
+  color: #a5a5a5 !important;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
   text-transform: uppercase !important;
   letter-spacing: 0.14em !important;
@@ -812,7 +802,7 @@ fieldset dl dl,
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
   letter-spacing: 0.18em !important;
   text-transform: uppercase !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   text-decoration: none !important;
 }
 
@@ -821,7 +811,7 @@ fieldset dl dl,
   font-size: 12px !important;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
   letter-spacing: 0.18em !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
 }
 
 #outer #main .blurb h4.heading a:first-of-type {
@@ -833,19 +823,19 @@ fieldset dl dl,
   line-height: 1.15 !important;
   letter-spacing: normal !important;
   text-transform: none !important;
-  color: #e5e2da !important;
-  border-bottom: 1px solid #e5e2da !important;
+  color: #f7f7f7 !important;
+  border-bottom: 1px solid #a5a5a5 !important;
   padding-bottom: 0.05em !important;
   margin: 0 0 5px 0 !important;
 }
 
 #outer #main .blurb h4.heading a:first-of-type:visited {
-  border-bottom-color: #43433d !important;
+  border-bottom-color: #2e2e2e !important;
 }
 
 #outer #main .blurb .tags a,
 #outer #main .blurb .tags a.tag {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.12em !important;
   font-size: 0.72em !important;
@@ -871,7 +861,7 @@ fieldset dl dl,
 
 #outer #main .blurb .tags li.relationships a[href*="*s*"],
 #outer #main dl.meta dd.relationship a[href*="*s*"] {
-  border-bottom: 2px solid #e5e2da !important;
+  border-bottom: 2px solid #f7f7f7 !important;
   padding-bottom: 1px !important;
 }
 
@@ -886,7 +876,7 @@ fieldset dl dl,
 #outer #main .blurb blockquote.userstuff p {
   font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif !important;
   font-style: normal !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   line-height: 1.75 !important;
 }
 
@@ -908,7 +898,7 @@ fieldset dl dl,
   border: none !important;
   margin: 0 0.35em 0 0 !important;
   padding: 0 !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
   text-transform: uppercase !important;
   letter-spacing: 0.1em !important;
@@ -927,15 +917,15 @@ fieldset dl dl,
 #outer #main dl.meta dd.fandom,
 #outer #main dl.meta dd.fandom a,
 #outer #main dl.meta dd.fandom a.tag {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   font-weight: bold !important;
 }
 
 dl.meta {
   background: transparent;
   border: none;
-  border-top: 1px solid #43433d;
-  border-bottom: 1px solid #2b2b28;
+  border-top: 1px solid #464646;
+  border-bottom: 1px solid #2e2e2e;
   border-radius: 0;
   padding: 1.25em 0.25em;
 }
@@ -950,12 +940,12 @@ dl.meta {
   letter-spacing: 0.12em !important;
   font-size: 0.72em !important;
   font-weight: normal !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   text-decoration: none !important;
 }
 
 #outer #main dl.meta dt {
-  color: #a8a8a1 !important;
+  color: #a5a5a5 !important;
   letter-spacing: 0.14em !important;
 }
 
@@ -981,15 +971,15 @@ dl.meta {
 #outer #main .blurb .tags li.warnings:hover > a.tag,
 #outer #main dl.meta dd.warning a.tag:hover,
 #outer #main dl.meta dd.warning a.tag:focus {
-  background: #e5e2da !important;
-  color: #131312 !important;
+  background: #e2e2e2 !important;
+  color: #161616 !important;
 }
 
 #outer #main .blurb .tags li.warnings a.tag[href*="Apply"],
 #outer #main .blurb .tags li.warnings a[href*="Apply"],
 #outer #main dl.meta dd.warning a.tag[href*="Apply"],
 #outer #main dl.meta dd.warning a[href*="Apply"] {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   font-weight: normal !important;
 }
 
@@ -997,7 +987,7 @@ dl.meta {
 #outer #main .blurb .tags li.warnings a[href*="Choose"],
 #outer #main dl.meta dd.warning a.tag[href*="Choose"],
 #outer #main dl.meta dd.warning a[href*="Choose"] {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   font-weight: bold !important;
 }
 
@@ -1009,7 +999,7 @@ dl.meta {
 
 .userstuff {
   line-height: 1.9;
-  color: #e5e2da;
+  color: #e2e2e2;
 }
 
 #workskin .userstuff {
@@ -1021,14 +1011,14 @@ dl.meta {
 }
 
 .userstuff blockquote {
-  border-left: 1px solid #cdb89a;
+  border-left: 1px solid #c0c0c0;
   padding-left: 1.25em;
-  color: #e5e2da;
+  color: #e2e2e2;
 }
 
 .userstuff hr {
   border: 0;
-  border-top: 1px solid #2b2b28;
+  border-top: 1px solid #2e2e2e;
   width: 20%;
 }
 
@@ -1040,16 +1030,16 @@ dl.meta {
   font-size: 1.5em;
   line-height: 1.4;
   padding-bottom: 0.15em;
-  color: #cdb89a;
+  color: #f7f7f7;
 }
 
 .chapter .title,
 .chapter .title a,
 .preface .title,
 .preface .title a {
-  background: linear-gradient(#d2bea2 0%, #cdb89a 60%, #c7b193 100%) !important;
-  background-clip: text !important;
-  color: transparent !important;
+  background: none !important;
+  background-clip: border-box !important;
+  color: #f7f7f7 !important;
 }
 
 #workskin div.userstuff[role="article"] p:first-of-type:first-letter {
@@ -1060,16 +1050,16 @@ dl.meta {
   font-size: 4em;
   line-height: 0.78;
   font-weight: normal;
-  color: #cdb89a;
+  color: #c0c0c0;
 }
 
 #workskin .userstuff pre,
 #workskin .userstuff code,
 #workskin .userstuff kbd,
 #workskin .userstuff samp {
-  background: #1c1c1a !important;
-  color: #e5e2da !important;
-  border: 1px solid #2b2b28 !important;
+  background: #1f1f1f !important;
+  color: #e2e2e2 !important;
+  border: 1px solid #2e2e2e !important;
   border-radius: 0 !important;
   padding: 0.2em 0.4em !important;
 }
@@ -1083,8 +1073,8 @@ dl.meta {
 #workskin .userstuff td,
 #workskin .userstuff th {
   background: transparent !important;
-  color: #e5e2da !important;
-  border-color: #2b2b28 !important;
+  color: #e2e2e2 !important;
+  border-color: #2e2e2e !important;
 }
 
 #outer #main ul.chapter.actions {
@@ -1109,12 +1099,12 @@ dl.meta {
 #outer #main .kudos p {
   background: transparent !important;
   border: none !important;
-  border-left: 2px solid #cdb89a !important;
+  border-left: 2px solid #c0c0c0 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
   margin: 1.5em 0 !important;
   padding: 0.2em 0 0.2em 1.1em !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif !important;
   font-size: 0.9em !important;
   line-height: 2 !important;
@@ -1131,7 +1121,7 @@ dl.meta {
   content: "KUDOS" !important;
   display: block !important;
   margin-bottom: 0.7em !important;
-  color: #a8a8a1 !important;
+  color: #a5a5a5 !important;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
   text-transform: uppercase !important;
   letter-spacing: 0.16em !important;
@@ -1142,7 +1132,7 @@ dl.meta {
 #outer #main .kudos a,
 #outer #main .kudos a:link,
 #outer #main .kudos a:visited {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   text-decoration: none !important;
   border: none !important;
   font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif !important;
@@ -1150,7 +1140,7 @@ dl.meta {
 
 #outer #main .kudos a:hover,
 #outer #main .kudos a:focus {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   background: transparent !important;
   text-decoration: underline !important;
 }
@@ -1180,13 +1170,13 @@ dl.meta {
 
 #outer #main dl.stats dd.kudos a,
 #outer #main .stats .kudos a {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
 }
 
 #outer #main #feedback p.kudos,
 #outer #main .feedback p.kudos {
-  border-left: 2px solid #cdb89a !important;
+  border-left: 2px solid #c0c0c0 !important;
   margin: 1.5em 0 !important;
   padding: 0.2em 0 0.2em 1.1em !important;
   font-size: 1.02em !important;
@@ -1208,7 +1198,7 @@ dl.meta {
   display: block !important;
   background: transparent !important;
   border: none !important;
-  border-top: 1px solid #2b2b28 !important;
+  border-top: 1px solid #2e2e2e !important;
   border-radius: 0 !important;
   box-shadow: none !important;
   padding: 1.4rem 0 !important;
@@ -1223,7 +1213,7 @@ dl.meta {
   background-image: none !important;
   border: none !important;
   box-shadow: none !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   font-family: Didot, "Bodoni MT", "Playfair Display", Georgia, serif !important;
   font-weight: normal !important;
   padding: 0 !important;
@@ -1231,14 +1221,14 @@ dl.meta {
 }
 
 #outer #main li.comment .byline a {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
 }
 
 #outer #main li.comment .posted,
 #outer #main li.comment .datetime {
   display: block !important;
   margin-top: 0.3rem !important;
-  color: #a8a8a1 !important;
+  color: #a5a5a5 !important;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
   text-transform: uppercase !important;
   letter-spacing: 0.12em !important;
@@ -1276,7 +1266,7 @@ dl.meta {
   overflow: hidden !important;
   margin: 0 !important;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   font-size: 1em !important;
   line-height: 1.7 !important;
 }
@@ -1308,11 +1298,11 @@ dl.meta {
   display: inline-block !important;
   background: transparent !important;
   background-image: none !important;
-  border: 1px solid #4f4f48 !important;
+  border: 1px solid #525252 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
   text-shadow: none !important;
-  color: #a8a8a1 !important;
+  color: #a5a5a5 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.1em !important;
   font-size: 0.72em !important;
@@ -1323,8 +1313,8 @@ dl.meta {
 
 #outer #main .comment .actions .replied,
 #outer #main li.comment .replied {
-  color: #cdb89a !important;
-  border-color: #cdb89a !important;
+  color: #c0c0c0 !important;
+  border-color: #c0c0c0 !important;
 }
 
 #outer #main .comment .actions input[type="checkbox"],
@@ -1353,7 +1343,7 @@ dl.meta {
   width: 14px !important;
   height: 14px !important;
   margin-right: 0.5em !important;
-  border: 1px solid #4f4f48 !important;
+  border: 1px solid #525252 !important;
   border-radius: 50% !important;
   background: transparent !important;
   box-shadow: none !important;
@@ -1362,8 +1352,8 @@ dl.meta {
 }
 
 #outer #main #inbox-filters input[type="radio"]:checked + .indicator {
-  border-color: #e5e2da !important;
-  background: #e5e2da !important;
+  border-color: #e2e2e2 !important;
+  background: #e2e2e2 !important;
 }
 
 #outer #main #inbox-filters input[type="radio"] {
@@ -1375,7 +1365,7 @@ dl.meta {
 }
 
 #outer #main #inbox-filters label {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   cursor: pointer !important;
   display: inline-flex !important;
   align-items: center !important;
@@ -1398,9 +1388,9 @@ dl.meta {
 #outer #main form.comment,
 #outer #main .comment.form,
 #outer #main .inbox .comment {
-  background: #131312 !important;
+  background: #161616 !important;
   background-image: none !important;
-  border-color: #2b2b28 !important;
+  border-color: #2e2e2e !important;
   box-shadow: none !important;
 }
 
@@ -1410,14 +1400,14 @@ dl.meta {
 #outer #main .dynamic .character_counter,
 #outer #main .comment_form ~ p,
 #outer #main .observe_textlength ~ span {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
 }
 
 #outer #main textarea.comment_form,
 #outer #main textarea.observe_textlength {
-  background: #1c1c1a !important;
-  color: #e5e2da !important;
-  border: 1px solid #2b2b28 !important;
+  background: #1f1f1f !important;
+  color: #e2e2e2 !important;
+  border: 1px solid #2e2e2e !important;
   border-radius: 0 !important;
 }
 
@@ -1437,7 +1427,7 @@ dl.meta {
   max-width: 100% !important;
   margin: 3rem 0 0 0 !important;
   padding: 0 !important;
-  border-top: 1px solid #43433d !important;
+  border-top: 1px solid #464646 !important;
   box-sizing: border-box !important;
   overflow: visible !important;
 }
@@ -1453,8 +1443,8 @@ dl.meta {
   margin: 0 !important;
   padding: 14px 1.5em 14px 0 !important;
   border: none !important;
-  border-bottom: 1px solid #2b2b28 !important;
-  color: #e5e2da !important;
+  border-bottom: 1px solid #2e2e2e !important;
+  color: #e2e2e2 !important;
   text-transform: uppercase !important;
   letter-spacing: 0.14em !important;
   font-size: 0.72em !important;
@@ -1474,9 +1464,9 @@ dl.meta {
   margin: 0 !important;
   padding: 14px 0 !important;
   border: none !important;
-  border-bottom: 1px solid #2b2b28 !important;
+  border-bottom: 1px solid #2e2e2e !important;
   text-align: right !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   font-family: Didot, "Bodoni MT", Georgia, serif !important;
   font-size: 1.6em !important;
   line-height: 1 !important;
@@ -1493,7 +1483,7 @@ dl.meta {
 #outer #main.stats-index ul ul > li {
   background: transparent !important;
   border: none !important;
-  border-bottom: 1px solid #2b2b28 !important;
+  border-bottom: 1px solid #2e2e2e !important;
   box-shadow: none !important;
   padding: 1.2rem 0 !important;
   margin: 0 !important;
@@ -1506,18 +1496,18 @@ dl.meta {
   font-size: 12px !important;
   font-weight: normal !important;
   line-height: 1.7 !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
 }
 
 #outer #main.stats-index .index li a {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   text-decoration: none !important;
 }
 
 #outer #main.stats-index .index li a:hover,
 #outer #main.stats-index .index li a:focus {
-  background: #e5e2da !important;
-  color: #131312 !important;
+  background: #e2e2e2 !important;
+  color: #161616 !important;
 }
 
 #outer #main.stats-index .index h4,
@@ -1528,9 +1518,9 @@ dl.meta {
   line-height: 1.2 !important;
   text-transform: none !important;
   letter-spacing: 0.02em !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   border: none !important;
-  border-bottom: 1px solid #43433d !important;
+  border-bottom: 1px solid #464646 !important;
   padding-bottom: 0.3em !important;
   margin: 2.5rem 0 0.5rem 0 !important;
 }
@@ -1543,7 +1533,7 @@ dl.meta {
   margin: 0.5rem 0 0 0 !important;
   padding-left: 0 !important;
   text-align: right !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
 }
 
 #outer #main.stats-index dl.stats dt,
@@ -1553,7 +1543,7 @@ dl.meta {
   margin: 0 0.4em 0 0 !important;
   padding: 0 !important;
   border: none !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   font-weight: normal !important;
 }
 
@@ -1620,7 +1610,7 @@ dl.meta {
   border: none !important;
   box-shadow: none !important;
   padding: 0 !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
   text-transform: uppercase !important;
   letter-spacing: 0.14em !important;
@@ -1641,7 +1631,7 @@ dl.meta {
 .filters .indicator:before {
   background: transparent !important;
   background-image: none !important;
-  border: 1px solid #4f4f48 !important;
+  border: 1px solid #525252 !important;
   box-shadow: none !important;
 }
 
@@ -1652,13 +1642,13 @@ dl.meta {
 .filters [type="checkbox"]:checked + .indicator:before,
 .filters [type="radio"]:checked + .indicator:before,
 .filters .exclude [type="checkbox"]:checked + .indicator:before {
-  background: #e5e2da !important;
+  background: #e2e2e2 !important;
   background-image: none !important;
-  border-color: #e5e2da !important;
+  border-color: #e2e2e2 !important;
 }
 
 #main.filtered .filters {
-  background: #131312 !important;
+  background: #161616 !important;
 }
 
 .filters,
@@ -1666,14 +1656,14 @@ dl.meta {
 .filters .heading,
 .filters legend,
 .filters label {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
 }
 
 th,
 thead td {
   background: transparent;
-  color: #e5e2da;
-  border-bottom: 1px solid #43433d;
+  color: #e2e2e2;
+  border-bottom: 1px solid #464646;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   font-size: 0.75em;
@@ -1681,18 +1671,18 @@ thead td {
 
 td {
   background: transparent;
-  border-bottom: 1px solid #2b2b28;
+  border-bottom: 1px solid #2e2e2e;
 }
 
 .listbox {
   background: transparent;
-  border: 1px solid #2b2b28;
+  border: 1px solid #2e2e2e;
   border-radius: 0;
   box-shadow: none;
 }
 
 .listbox .heading {
-  color: #e5e2da;
+  color: #e2e2e2;
 }
 
 .listbox .index {
@@ -1721,14 +1711,14 @@ td {
 }
 
 .pagination a {
-  color: #e5e2da;
+  color: #e2e2e2;
 }
 
 .pagination .current {
   background: transparent;
-  color: #e5e2da;
+  color: #e2e2e2;
   border: none;
-  border-bottom: 1px solid #e5e2da;
+  border-bottom: 1px solid #e2e2e2;
   border-radius: 0;
 }
 
@@ -1736,13 +1726,13 @@ td {
 #outer #main ol.pagination .current,
 #outer #main ul.pagination .current {
   display: inline-block !important;
-  background: #e5e2da !important;
+  background: #e2e2e2 !important;
   background-image: none !important;
-  border: 1px solid #e5e2da !important;
+  border: 1px solid #e2e2e2 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
   text-shadow: none !important;
-  color: #131312 !important;
+  color: #161616 !important;
   padding: 0.55em 1.1em !important;
 }
 
@@ -1750,10 +1740,10 @@ td {
 .comment_notice,
 .kudos_notice,
 .flash.notice {
-  background: rgba(229, 226, 218, 0.06);
-  color: #e5e2da;
+  background: transparent;
+  color: #e2e2e2;
   border: none;
-  border-left: 2px solid #e5e2da;
+  border-left: 2px solid rgba(226, 226, 226, 0.4);
   border-radius: 0;
   box-shadow: none;
 }
@@ -1761,7 +1751,7 @@ td {
 .caution,
 .flash.caution {
   background: rgba(179, 64, 73, 0.12);
-  color: #e5e2da;
+  color: #e2e2e2;
   border: none;
   border-left: 2px solid #b34049;
   border-radius: 0;
@@ -1773,7 +1763,7 @@ td {
 .flash.error,
 .flash.alert {
   background: rgba(179, 64, 73, 0.2);
-  color: #e5e2da;
+  color: #e2e2e2;
   border: none;
   border-left: 3px solid #b34049;
   border-radius: 0;
@@ -1790,7 +1780,7 @@ td {
   letter-spacing: 0.12em !important;
   font-size: 0.72em !important;
   font-weight: normal !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   text-decoration: none !important;
 }
 
@@ -1810,26 +1800,26 @@ td {
 
 #outer a.tag:hover,
 #outer li:hover > a.tag {
-  background: #e5e2da !important;
-  color: #131312 !important;
+  background: #e2e2e2 !important;
+  color: #161616 !important;
 }
 
 .autocomplete .dropdown,
 .autocomplete .dropdown ul li {
-  background: #1c1c1a;
+  background: #1f1f1f;
 }
 
 .autocomplete .dropdown ul li.selected,
 .autocomplete .dropdown ul li:hover {
-  background: #e5e2da;
-  color: #131312;
+  background: #e2e2e2;
+  color: #161616;
 }
 
 li.added.tag {
   background: transparent;
-  border: 1px solid #2b2b28;
+  border: 1px solid #2e2e2e;
   border-radius: 0;
-  color: #e5e2da;
+  color: #e2e2e2;
 }
 
 h4.viewed {
@@ -1884,7 +1874,7 @@ h4.viewed {
   font-weight: normal !important;
   text-transform: none !important;
   letter-spacing: normal !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   border-top: none !important;
   border-bottom: none !important;
 }
@@ -1898,7 +1888,7 @@ h4.viewed {
   letter-spacing: 0.12em !important;
   font-size: 0.72em !important;
   font-weight: normal !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   text-decoration: none !important;
 }
 
@@ -1906,7 +1896,7 @@ h4.viewed {
   font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif !important;
   font-size: 0.95em !important;
   line-height: 1.75 !important;
-  color: #a8a8a1 !important;
+  color: #a5a5a5 !important;
   max-width: 34em !important;
   margin: 0 0 2.2em 0 !important;
 }
@@ -1917,7 +1907,7 @@ h4.viewed {
   margin: 0 !important;
   padding: 0 !important;
   list-style: none !important;
-  border-top: 1px solid #43433d !important;
+  border-top: 1px solid #464646 !important;
 }
 
 #outer #main.home .browse li {
@@ -1929,7 +1919,7 @@ h4.viewed {
   font-size: 0 !important;
   background: transparent !important;
   border: none !important;
-  border-bottom: 1px solid #2b2b28 !important;
+  border-bottom: 1px solid #2e2e2e !important;
 }
 
 #outer #main.home .browse li:nth-child(odd) {
@@ -1941,7 +1931,7 @@ h4.viewed {
   position: relative !important;
   padding: 1.05em 0 1.05em 2.6em !important;
   background: none !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   text-decoration: none !important;
   font-family: Didot, "Bodoni MT", "Playfair Display", Georgia, serif !important;
   font-size: 20px !important;
@@ -1955,7 +1945,7 @@ h4.viewed {
   position: absolute !important;
   left: 0 !important;
   top: 24px !important;
-  color: #4f4f48 !important;
+  color: #525252 !important;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
   font-size: 11px !important;
   font-weight: normal !important;
@@ -2014,13 +2004,13 @@ h4.viewed {
 #outer #main.home .browse li a:hover,
 #outer #main.home .browse li a:focus {
   background: none !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   text-decoration: underline !important;
 }
 
 #outer #main.home .browse li a:hover:before,
 #outer #main.home .browse li a:focus:before {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
 }
 
 #outer #main.home .browse ul {
@@ -2150,12 +2140,12 @@ h4.viewed {
   text-transform: uppercase !important;
   letter-spacing: 0.14em !important;
   font-size: 10px !important;
-  color: #a8a8a1 !important;
+  color: #a5a5a5 !important;
 }
 
 #outer #main .bookmark p.status .rec .text,
 #outer #main .bookmark p.status .rec ~ .text {
-  color: #cdb89a !important;
+  color: #c0c0c0 !important;
   font-weight: bold !important;
 }
 
@@ -2164,7 +2154,7 @@ h4.viewed {
 #outer #main li.bookmark .user {
   background: transparent !important;
   border: none !important;
-  border-top: 1px solid #2b2b28 !important;
+  border-top: 1px solid #2e2e2e !important;
   border-radius: 0 !important;
   box-shadow: none !important;
   margin: 1em 0 0 0 !important;
@@ -2175,7 +2165,7 @@ h4.viewed {
 #outer #main .bookmark .user .userstuff p {
   background: transparent !important;
   border: none !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif !important;
 }
 
@@ -2185,7 +2175,7 @@ h4.viewed {
   width: 100% !important;
   margin: 2rem 0 0 0 !important;
   padding: 0 !important;
-  border-top: 1px solid #43433d !important;
+  border-top: 1px solid #464646 !important;
   box-sizing: border-box !important;
 }
 
@@ -2199,8 +2189,8 @@ h4.viewed {
   margin: 0 !important;
   padding: 1.1em 1.5em 1.1em 0 !important;
   border: none !important;
-  border-bottom: 1px solid #2b2b28 !important;
-  color: #a8a8a1 !important;
+  border-bottom: 1px solid #2e2e2e !important;
+  color: #a5a5a5 !important;
   font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif !important;
   font-size: 0.95em !important;
   font-weight: normal !important;
@@ -2218,11 +2208,11 @@ h4.viewed {
   margin: 0 !important;
   padding: 1.1em 0 !important;
   border: none !important;
-  border-bottom: 1px solid #2b2b28 !important;
+  border-bottom: 1px solid #2e2e2e !important;
 }
 
 #outer #main.subscriptions-index dl.subscription.index dt a {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   text-decoration: none !important;
   border: none !important;
   font-size: 1.15em !important;
@@ -2230,12 +2220,12 @@ h4.viewed {
 
 #outer #main.subscriptions-index dl.subscription.index dt a:hover,
 #outer #main.subscriptions-index dl.subscription.index dt a:focus {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   text-decoration: underline !important;
 }
 
 #outer #main.subscriptions-index dl.subscription.index dt a[rel="author"] {
-  color: #a8a8a1 !important;
+  color: #a5a5a5 !important;
   font-size: 1em !important;
 }
 
@@ -2252,15 +2242,49 @@ h4.viewed {
   white-space: nowrap !important;
 }
 
+#outer #main.subscriptions-index dl.subscription.index dt {
+  grid-column: 1 !important;
+  display: flex !important;
+  align-items: center !important;
+  float: none !important;
+  clear: none !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 1.1em 1.5em 1.1em 0 !important;
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid #2e2e2e !important;
+  color: #a5a5a5 !important;
+  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif !important;
+  font-size: 0.95em !important;
+  font-weight: normal !important;
+  line-height: 1.4 !important;
+}
+
+#outer #main.subscriptions-index dl.subscription.index dd {
+  grid-column: 2 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  float: none !important;
+  clear: none !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 1.1em 0 !important;
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid #2e2e2e !important;
+}
+
 #outer #main.works-navigate h2.heading {
   display: block !important;
   margin: 0.8em 0 0 !important;
   padding-bottom: 0.6em !important;
-  border-bottom: 1px solid #43433d !important;
+  border-bottom: 1px solid #464646 !important;
 }
 
 #outer #main.works-navigate h2.heading a {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   text-decoration: none !important;
   border: none !important;
 }
@@ -2278,14 +2302,14 @@ h4.viewed {
   display: block !important;
   background: transparent !important;
   border: none !important;
-  border-bottom: 1px solid #2b2b28 !important;
+  border-bottom: 1px solid #2e2e2e !important;
   box-shadow: none !important;
   margin: 0 !important;
   padding: 0.9em 0 !important;
 }
 
 #outer #main.works-navigate ol.chapter.index li a {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   text-decoration: none !important;
   border: none !important;
   font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif !important;
@@ -2294,13 +2318,13 @@ h4.viewed {
 
 #outer #main.works-navigate ol.chapter.index li a:hover,
 #outer #main.works-navigate ol.chapter.index li a:focus {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   text-decoration: underline !important;
 }
 
 #outer #main.works-navigate .datetime {
   margin-left: 0.8em !important;
-  color: #a8a8a1 !important;
+  color: #a5a5a5 !important;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
   text-transform: uppercase !important;
   letter-spacing: 0.14em !important;
@@ -2335,29 +2359,29 @@ img[src*="lockblue"] {
 }
 
 #modal {
-  background: #1c1c1a;
-  color: #e5e2da;
-  border: 1px solid #43433d;
+  background: #1f1f1f;
+  color: #e2e2e2;
+  border: 1px solid #464646;
 }
 
 #outer #tos_prompt,
 #outer .tos_prompt,
 #outer #tos_prompt .content {
-  background: #1c1c1a !important;
-  color: #e5e2da !important;
-  border: 1px solid #43433d !important;
+  background: #1f1f1f !important;
+  color: #e2e2e2 !important;
+  border: 1px solid #464646 !important;
   border-radius: 0 !important;
   box-shadow: none !important;
 }
 
 #outer #tos_prompt a {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   text-decoration: underline !important;
 }
 
 #outer #main select option {
-  background: #1c1c1a;
-  color: #e5e2da;
+  background: #1f1f1f;
+  color: #e2e2e2;
 }
 
 #outer .mce-panel,
@@ -2365,16 +2389,16 @@ img[src*="lockblue"] {
 #outer .mce-btn,
 #outer .mce-menubar,
 #outer .mce-statusbar {
-  background: #1c1c1a !important;
+  background: #1f1f1f !important;
   background-image: none !important;
-  border-color: #2b2b28 !important;
+  border-color: #2e2e2e !important;
   box-shadow: none !important;
 }
 
 #outer .mce-btn button,
 #outer .mce-btn:hover,
 #outer .mce-menubtn button {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   background: transparent !important;
   border: none !important;
 }
@@ -2384,9 +2408,9 @@ img[src*="lockblue"] {
 }
 
 #footer {
-  background: #131312;
-  color: #a8a8a1;
-  border-top: 1px solid #2b2b28;
+  background: #161616;
+  color: #a5a5a5;
+  border-top: 1px solid #2e2e2e;
   opacity: 0.65;
   padding: 3em 2.5em !important;
 }
@@ -2405,7 +2429,7 @@ img[src*="lockblue"] {
 #footer a:visited {
   text-decoration: none !important;
   border: none !important;
-  color: #a8a8a1 !important;
+  color: #a5a5a5 !important;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
   letter-spacing: 0.02em !important;
   font-size: 0.78em !important;
@@ -2415,13 +2439,13 @@ img[src*="lockblue"] {
 #footer a:hover,
 #footer a:focus {
   background: transparent !important;
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
 }
 
 #footer .heading,
 #footer h3.heading,
 #footer h4.heading {
-  color: #e5e2da !important;
+  color: #e2e2e2 !important;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
   text-transform: uppercase !important;
   letter-spacing: 0.16em !important;
@@ -2429,7 +2453,7 @@ img[src*="lockblue"] {
   font-weight: normal !important;
   margin: 0 0 1em 0 !important;
   padding: 0 0 0.6em 0 !important;
-  border-bottom: 1px solid #2b2b28 !important;
+  border-bottom: 1px solid #2e2e2e !important;
 }
 
 #footer li {
@@ -2447,7 +2471,7 @@ img[src*="lockblue"] {
   font-size: 4em;
   line-height: 0.78;
   font-weight: normal;
-  color: #cdb89a;
+  color: #c0c0c0;
 }
 
 #outer #main .news,
