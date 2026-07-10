@@ -42,16 +42,6 @@ a:focus {
   text-decoration: underline;
 }
 
-::selection {
-  background: #e5e2da;
-  color: #1a1713;
-}
-
-::-moz-selection {
-  background: #e5e2da;
-  color: #1a1713;
-}
-
 #header {
   padding: 1.6em 0 0;
 }
@@ -279,7 +269,7 @@ a:focus {
   background-image: none !important;
   color: #e5e2da !important;
   border: none !important;
-  border-left: 2px solid #cdb89a !important;
+  border-left: 2px solid #e5e2da !important;
   border-radius: 0 !important;
   box-shadow: none !important;
   text-shadow: none !important;
@@ -404,8 +394,8 @@ fieldset dl dl,
 #outer #main input[type="submit"]:hover,
 #outer #main .navigation a:hover,
 #outer #main .navigation button:hover {
-  background: transparent !important;
-  color: #e5e2da !important;
+  background: #e5e2da !important;
+  color: #1a1713 !important;
   border-color: #e5e2da !important;
   text-decoration: none !important;
 }
@@ -441,8 +431,8 @@ fieldset dl dl,
 #outer #main .pagination button:hover,
 #outer #main button[type="submit"]:hover,
 #outer #main input[type="submit"]:hover {
-  background: transparent !important;
-  color: #e5e2da !important;
+  background: #e5e2da !important;
+  color: #1a1713 !important;
   border-color: #e5e2da !important;
 }
 
@@ -535,8 +525,8 @@ fieldset dl dl,
 
 #outer #main fieldset legend .action:hover,
 #outer #main fieldset legend .action:focus {
-  background: transparent !important;
-  color: #e5e2da !important;
+  background: #e5e2da !important;
+  color: #1a1713 !important;
   border-color: #e5e2da !important;
 }
 
@@ -833,8 +823,8 @@ fieldset dl dl,
   line-height: 1.15 !important;
   letter-spacing: normal !important;
   text-transform: none !important;
-  color: #cdb89a !important;
-  border-bottom: 1px solid #4a473f !important;
+  color: #f7f5f0 !important;
+  border-bottom: 1px solid #b0aca1 !important;
   padding-bottom: 0.05em !important;
   margin: 0 0 5px 0 !important;
 }
@@ -871,7 +861,7 @@ fieldset dl dl,
 
 #outer #main .blurb .tags li.relationships a[href*="*s*"],
 #outer #main dl.meta dd.relationship a[href*="*s*"] {
-  border-bottom: 2px solid #cdb89a !important;
+  border-bottom: 2px solid #f7f5f0 !important;
   padding-bottom: 1px !important;
 }
 
@@ -1040,17 +1030,16 @@ dl.meta {
   font-size: 1.5em;
   line-height: 1.4;
   padding-bottom: 0.15em;
-  color: #cdb89a;
+  color: #f7f5f0;
 }
 
-#outer #main .blurb h4.heading a:first-of-type,
 .chapter .title,
 .chapter .title a,
 .preface .title,
 .preface .title a {
-  background: linear-gradient(#d2bea2 0%, #cdb89a 60%, #c7b193 100%) !important;
-  background-clip: text !important;
-  color: transparent !important;
+  background: none !important;
+  background-clip: border-box !important;
+  color: #f7f5f0 !important;
 }
 
 #workskin div.userstuff[role="article"] p:first-of-type:first-letter {
@@ -1751,10 +1740,10 @@ td {
 .comment_notice,
 .kudos_notice,
 .flash.notice {
-  background: rgba(229, 226, 218, 0.06);
+  background: transparent;
   color: #e5e2da;
   border: none;
-  border-left: 2px solid #e5e2da;
+  border-left: 2px solid rgba(229, 226, 218, 0.4);
   border-radius: 0;
   box-shadow: none;
 }
@@ -2251,6 +2240,40 @@ h4.viewed {
 #outer #main.subscriptions-index dl.subscription.index dd input[type="submit"] {
   font-size: 0.62em !important;
   white-space: nowrap !important;
+}
+
+#outer #main.subscriptions-index dl.subscription.index dt {
+  grid-column: 1 !important;
+  display: flex !important;
+  align-items: center !important;
+  float: none !important;
+  clear: none !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 1.1em 1.5em 1.1em 0 !important;
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid #322f2a !important;
+  color: #b0aca1 !important;
+  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif !important;
+  font-size: 0.95em !important;
+  font-weight: normal !important;
+  line-height: 1.4 !important;
+}
+
+#outer #main.subscriptions-index dl.subscription.index dd {
+  grid-column: 2 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  float: none !important;
+  clear: none !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 1.1em 0 !important;
+  background: transparent !important;
+  border: none !important;
+  border-bottom: 1px solid #322f2a !important;
 }
 
 #outer #main.works-navigate h2.heading {
