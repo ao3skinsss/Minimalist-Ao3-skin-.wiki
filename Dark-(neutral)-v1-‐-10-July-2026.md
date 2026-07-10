@@ -871,7 +871,7 @@ fieldset dl dl,
 
 #outer #main .blurb .tags li.relationships a[href*="*s*"],
 #outer #main dl.meta dd.relationship a[href*="*s*"] {
-  border-bottom: 2px solid #cdb89a !important;
+  border-bottom: 2px solid #e5e2da !important;
   padding-bottom: 1px !important;
 }
 
