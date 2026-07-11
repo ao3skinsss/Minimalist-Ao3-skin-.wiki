@@ -859,14 +859,14 @@ fieldset dl dl,
   font-weight: normal !important;
 }
 
-#outer #main .blurb .tags li.relationships a[href*="*s*"],
-#outer #main dl.meta dd.relationship a[href*="*s*"] {
+#outer #main .blurb .tags li.relationships a[href*="s"],
+#outer #main dl.meta dd.relationship a[href*="s"] {
   border-bottom: 2px solid #f7f5f0 !important;
   padding-bottom: 1px !important;
 }
 
-#outer #main .blurb .tags li.relationships a[href*="*a*"],
-#outer #main dl.meta dd.relationship a[href*="*a*"] {
+#outer #main .blurb .tags li.relationships a[href*="a"],
+#outer #main dl.meta dd.relationship a[href*="a"] {
   border-bottom: none !important;
 }
 
@@ -1784,17 +1784,17 @@ td {
   text-decoration: none !important;
 }
 
-#outer a.tag[href*="*s*"] {
+#outer a.tag[href*="s"] {
   font-weight: bold !important;
 }
 
-#outer a.tag[href*="Hurt*s*"],
-#outer a.tag[href*="Comfort*s*"],
-#outer a.tag[href*="Rape*s*"],
-#outer a.tag[href*="Dom*s*"],
-#outer a.tag[href*="Panic Attacks*s*"],
-#outer a.tag[href*="Fate*s*"],
-#outer a.tag[href*="AC*s*DC"] {
+#outer a.tag[href*="Hurts"],
+#outer a.tag[href*="Comforts"],
+#outer a.tag[href*="Rapes"],
+#outer a.tag[href*="Doms"],
+#outer a.tag[href*="Panic Attackss"],
+#outer a.tag[href*="Fates"],
+#outer a.tag[href*="ACsDC"] {
   font-weight: normal !important;
 }
 
@@ -2486,41 +2486,77 @@ img[src*="lockblue"] {
   display: none !important;
 }
 
-/* ===== Collection blurb icon alignment ===== */
-
-#outer #main li.collection.blurb .header,
-#outer #main li.collection.blurb .header.module {
-  display: block !important;
-  position: relative !important;
-  min-height: 52px !important;
-  padding-left: 64px !important;
+#outer #main.works-new dt,
+#outer #main.works-new dd,
+#outer #main.works-new label,
+#outer #main.works-new p,
+#outer #main.works-new li,
+#outer #main.works-new span,
+#outer #main.works-new blockquote,
+#outer #main.works-new .heading,
+#outer #main.works-edit dt,
+#outer #main.works-edit dd,
+#outer #main.works-edit label,
+#outer #main.works-edit p,
+#outer #main.works-edit li,
+#outer #main.works-edit span,
+#outer #main.works-edit blockquote,
+#outer #main.works-edit .heading,
+#outer #main.chapters-new dt,
+#outer #main.chapters-new dd,
+#outer #main.chapters-new label,
+#outer #main.chapters-new p,
+#outer #main.chapters-new li,
+#outer #main.chapters-new span,
+#outer #main.chapters-new blockquote,
+#outer #main.chapters-new .heading,
+#outer #main.chapters-edit dt,
+#outer #main.chapters-edit dd,
+#outer #main.chapters-edit label,
+#outer #main.chapters-edit p,
+#outer #main.chapters-edit li,
+#outer #main.chapters-edit span,
+#outer #main.chapters-edit blockquote,
+#outer #main.chapters-edit .heading {
+  color: #e5e2da !important;
 }
 
-#outer #main li.collection.blurb .header .icon {
-  position: absolute !important;
-  top: 0 !important;
-  left: 0 !important;
-  float: none !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  width: 48px !important;
-  height: 48px !important;
+#outer #main.works-new .footnote,
+#outer #main.works-new .hint,
+#outer #main.works-edit .footnote,
+#outer #main.works-edit .hint,
+#outer #main.chapters-new .footnote,
+#outer #main.chapters-new .hint,
+#outer #main.chapters-edit .footnote,
+#outer #main.chapters-edit .hint {
+  color: #b0aca1 !important;
 }
 
-#outer #main li.collection.blurb .header .icon img {
-  display: block !important;
-  width: 48px !important;
-  height: 48px !important;
+#outer #main.works-new .required,
+#outer #main.works-edit .required,
+#outer #main.chapters-new .required,
+#outer #main.chapters-edit .required {
+  color: #cdb89a !important;
+}
+
+#outer #main.works-new input[type="checkbox"],
+#outer #main.works-new input[type="radio"],
+#outer #main.works-edit input[type="checkbox"],
+#outer #main.works-edit input[type="radio"],
+#outer #main.chapters-new input[type="checkbox"],
+#outer #main.chapters-new input[type="radio"],
+#outer #main.chapters-edit input[type="checkbox"],
+#outer #main.chapters-edit input[type="radio"] {
+  appearance: auto !important;
+  -webkit-appearance: auto !important;
+  width: auto !important;
+  height: auto !important;
+  background: transparent !important;
   border: none !important;
-  border-radius: 0 !important;
+  box-shadow: none !important;
+  vertical-align: middle !important;
+  cursor: pointer !important;
 }
-
-#outer #main li.collection.blurb .header .heading {
-  margin-left: 0 !important;
-  padding-left: 0 !important;
-}
-
-/* ===== Collection blurb icon alignment ===== */
 
 #outer #main li.collection.blurb .header,
 #outer #main li.collection.blurb .header.module {
