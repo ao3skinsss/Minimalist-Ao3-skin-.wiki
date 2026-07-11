@@ -2485,3 +2485,37 @@ img[src*="lockblue"] {
 #outer #main .follow {
   display: none !important;
 }
+
+/* ===== Collection blurb icon alignment ===== */
+
+#outer #main li.collection.blurb .header,
+#outer #main li.collection.blurb .header.module {
+  display: block !important;
+  position: relative !important;
+  min-height: 52px !important;
+  padding-left: 64px !important;
+}
+
+#outer #main li.collection.blurb .header .icon {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  float: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 48px !important;
+  height: 48px !important;
+}
+
+#outer #main li.collection.blurb .header .icon img {
+  display: block !important;
+  width: 48px !important;
+  height: 48px !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+
+#outer #main li.collection.blurb .header .heading {
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+}
