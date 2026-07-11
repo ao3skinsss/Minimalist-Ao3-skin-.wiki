@@ -859,14 +859,14 @@ fieldset dl dl,
   font-weight: normal !important;
 }
 
-#outer #main .blurb .tags li.relationships a[href*="s"],
-#outer #main dl.meta dd.relationship a[href*="s"] {
-  border-bottom: 2px solid #f7f5f0 !important;
+#outer #main .blurb .tags li.relationships a[href*="*s*"],
+#outer #main dl.meta dd.relationship a[href*="*s*"] {
+  border-bottom: 2px solid #f7f7f7 !important;
   padding-bottom: 1px !important;
 }
 
-#outer #main .blurb .tags li.relationships a[href*="a"],
-#outer #main dl.meta dd.relationship a[href*="a"] {
+#outer #main .blurb .tags li.relationships a[href*="*a*"],
+#outer #main dl.meta dd.relationship a[href*="*a*"] {
   border-bottom: none !important;
 }
 
@@ -1784,17 +1784,14 @@ td {
   text-decoration: none !important;
 }
 
-#outer a.tag[href*="s"] {
+#outer a.tag[href*="*s*"] {
   font-weight: bold !important;
 }
 
-#outer a.tag[href*="Hurts"],
-#outer a.tag[href*="Comforts"],
-#outer a.tag[href*="Rapes"],
-#outer a.tag[href*="Doms"],
-#outer a.tag[href*="Panic Attackss"],
-#outer a.tag[href*="Fates"],
-#outer a.tag[href*="ACsDC"] {
+#outer a.tag[href*="Hurt*s*Comfort"],
+#outer a.tag[href*="Rape*s*Non-Con"],
+#outer a.tag[href*="Dom*s*sub"],
+#outer a.tag[href*="AC*s*DC"] {
   font-weight: normal !important;
 }
 
