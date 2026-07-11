@@ -2486,7 +2486,77 @@ img[src*="lockblue"] {
   display: none !important;
 }
 
-/* ===== Collection blurb icon alignment ===== */
+#outer #main.works-new dt,
+#outer #main.works-new dd,
+#outer #main.works-new label,
+#outer #main.works-new p,
+#outer #main.works-new li,
+#outer #main.works-new span,
+#outer #main.works-new blockquote,
+#outer #main.works-new .heading,
+#outer #main.works-edit dt,
+#outer #main.works-edit dd,
+#outer #main.works-edit label,
+#outer #main.works-edit p,
+#outer #main.works-edit li,
+#outer #main.works-edit span,
+#outer #main.works-edit blockquote,
+#outer #main.works-edit .heading,
+#outer #main.chapters-new dt,
+#outer #main.chapters-new dd,
+#outer #main.chapters-new label,
+#outer #main.chapters-new p,
+#outer #main.chapters-new li,
+#outer #main.chapters-new span,
+#outer #main.chapters-new blockquote,
+#outer #main.chapters-new .heading,
+#outer #main.chapters-edit dt,
+#outer #main.chapters-edit dd,
+#outer #main.chapters-edit label,
+#outer #main.chapters-edit p,
+#outer #main.chapters-edit li,
+#outer #main.chapters-edit span,
+#outer #main.chapters-edit blockquote,
+#outer #main.chapters-edit .heading {
+  color: #dfe5ed !important;
+}
+
+#outer #main.works-new .footnote,
+#outer #main.works-new .hint,
+#outer #main.works-edit .footnote,
+#outer #main.works-edit .hint,
+#outer #main.chapters-new .footnote,
+#outer #main.chapters-new .hint,
+#outer #main.chapters-edit .footnote,
+#outer #main.chapters-edit .hint {
+  color: #9aa6b2 !important;
+}
+
+#outer #main.works-new .required,
+#outer #main.works-edit .required,
+#outer #main.chapters-new .required,
+#outer #main.chapters-edit .required {
+  color: #93b4d3 !important;
+}
+
+#outer #main.works-new input[type="checkbox"],
+#outer #main.works-new input[type="radio"],
+#outer #main.works-edit input[type="checkbox"],
+#outer #main.works-edit input[type="radio"],
+#outer #main.chapters-new input[type="checkbox"],
+#outer #main.chapters-new input[type="radio"],
+#outer #main.chapters-edit input[type="checkbox"],
+#outer #main.chapters-edit input[type="radio"] {
+  appearance: auto !important;
+  -webkit-appearance: auto !important;
+  width: auto !important;
+  height: auto !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  vertical-align: middle !important;
+  cursor: pointer !important;
+}
 
 #outer #main li.collection.blurb .header,
 #outer #main li.collection.blurb .header.module {
