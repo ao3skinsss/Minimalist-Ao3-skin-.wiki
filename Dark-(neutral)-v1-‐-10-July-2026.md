@@ -1788,12 +1788,9 @@ td {
   font-weight: bold !important;
 }
 
-#outer a.tag[href*="Hurt*s*"],
-#outer a.tag[href*="Comfort*s*"],
-#outer a.tag[href*="Rape*s*"],
-#outer a.tag[href*="Dom*s*"],
-#outer a.tag[href*="Panic Attacks*s*"],
-#outer a.tag[href*="Fate*s*"],
+#outer a.tag[href*="Hurt*s*Comfort"],
+#outer a.tag[href*="Rape*s*Non-Con"],
+#outer a.tag[href*="Dom*s*sub"],
 #outer a.tag[href*="AC*s*DC"] {
   font-weight: normal !important;
 }
