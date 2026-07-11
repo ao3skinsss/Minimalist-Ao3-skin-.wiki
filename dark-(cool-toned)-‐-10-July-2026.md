@@ -861,7 +861,7 @@ fieldset dl dl,
 
 #outer #main .blurb .tags li.relationships a[href*="*s*"],
 #outer #main dl.meta dd.relationship a[href*="*s*"] {
-  border-bottom: 2px solid #f3f7fb !important;
+  border-bottom: 2px solid #f7f7f7 !important;
   padding-bottom: 1px !important;
 }
 
@@ -1788,12 +1788,9 @@ td {
   font-weight: bold !important;
 }
 
-#outer a.tag[href*="Hurt*s*"],
-#outer a.tag[href*="Comfort*s*"],
-#outer a.tag[href*="Rape*s*"],
-#outer a.tag[href*="Dom*s*"],
-#outer a.tag[href*="Panic Attacks*s*"],
-#outer a.tag[href*="Fate*s*"],
+#outer a.tag[href*="Hurt*s*Comfort"],
+#outer a.tag[href*="Rape*s*Non-Con"],
+#outer a.tag[href*="Dom*s*sub"],
 #outer a.tag[href*="AC*s*DC"] {
   font-weight: normal !important;
 }
