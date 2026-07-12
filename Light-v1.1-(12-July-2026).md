@@ -2486,3 +2486,47 @@ img[src*="lockblue"] {
   background: transparent !important;
   background-image: none !important;
 }
+
+#outer #main #bookmark_private,
+#outer #main #bookmark_rec,
+#outer #main input#bookmark_private,
+#outer #main input#bookmark_rec {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  width: 15px !important;
+  height: 15px !important;
+  margin: 0 0.45em -2px 0 !important;
+  padding: 0 !important;
+  border: 1px solid #4A1E38 !important;
+  border-radius: 3px !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  cursor: pointer !important;
+  position: relative !important;
+  box-sizing: border-box !important;
+  opacity: 1 !important;
+}
+
+#outer #main #bookmark_private:checked,
+#outer #main #bookmark_rec:checked,
+#outer #main input#bookmark_private:checked,
+#outer #main input#bookmark_rec:checked {
+  background: #4A1E38 !important;
+  border-color: #4A1E38 !important;
+}
+
+#outer #main #bookmark_private:checked:after,
+#outer #main #bookmark_rec:checked:after,
+#outer #main input#bookmark_private:checked:after,
+#outer #main input#bookmark_rec:checked:after {
+  content: "" !important;
+  position: absolute !important;
+  top: 1px !important;
+  left: 4.5px !important;
+  width: 3px !important;
+  height: 7px !important;
+  border: solid #f5d8c0 !important;
+  border-width: 0 2px 2px 0 !important;
+  transform: rotate(45deg) !important;
+  display: block !important;
+}
