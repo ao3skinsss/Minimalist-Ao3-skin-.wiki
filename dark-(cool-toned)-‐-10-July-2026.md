@@ -1,3 +1,8 @@
+html, body {
+  overflow-x: hidden !important;
+  max-width: 100% !important;
+}
+
 body {
   background: #131619;
   color: #dfe5ed;
