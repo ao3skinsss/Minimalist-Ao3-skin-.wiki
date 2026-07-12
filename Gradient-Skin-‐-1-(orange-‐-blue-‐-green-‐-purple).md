@@ -1346,64 +1346,9 @@ dl.meta {
   border-color: #4A1E38 !important;
 }
 
-#outer #main .comment .actions input[type="checkbox"],
-#outer #main li.comment input[type="checkbox"] {
-  appearance: checkbox !important;
-  width: auto !important;
-  height: auto !important;
-  margin: 0 0.4em 0 0 !important;
-  padding: 0 !important;
-  border: none !important;
-  background: transparent !important;
-  box-shadow: none !important;
-  vertical-align: middle !important;
-  cursor: pointer !important;
-  opacity: 1 !important;
-  position: static !important;
-}
-
 #outer #main .comment .actions label,
 #outer #main li.comment .actions label {
   cursor: pointer !important;
-}
-
-#outer #main #inbox-filters .indicator {
-  display: inline-block !important;
-  width: 14px !important;
-  height: 14px !important;
-  margin-right: 0.5em !important;
-  border: 1px solid #4A1E38 !important;
-  border-radius: 50% !important;
-  background: transparent !important;
-  box-shadow: none !important;
-  vertical-align: middle !important;
-  box-sizing: border-box !important;
-}
-
-#outer #main #inbox-filters input[type="radio"]:checked + .indicator {
-  border-color: #4A1E38 !important;
-  background: #4A1E38 !important;
-}
-
-#outer #main #inbox-filters input[type="radio"] {
-  position: absolute !important;
-  opacity: 0 !important;
-  width: 1px !important;
-  height: 1px !important;
-  margin: 0 !important;
-}
-
-#outer #main #inbox-filters label {
-  color: #4A1E38 !important;
-  cursor: pointer !important;
-  display: inline-flex !important;
-  align-items: center !important;
-}
-
-#outer #main #inbox-filters .indicator:before,
-#outer #main #inbox-filters .indicator:after {
-  display: none !important;
-  content: none !important;
 }
 
 #outer #main .comment_form,
@@ -1647,25 +1592,6 @@ dl.meta {
   text-transform: none !important;
   letter-spacing: normal !important;
   font-weight: normal !important;
-}
-
-.filters .indicator:before {
-  background: transparent !important;
-  background-image: none !important;
-  border: 1px solid #4A1E38 !important;
-  box-shadow: none !important;
-}
-
-.filters [type="radio"] + .indicator:before {
-  border-radius: 50% !important;
-}
-
-.filters [type="checkbox"]:checked + .indicator:before,
-.filters [type="radio"]:checked + .indicator:before,
-.filters .exclude [type="checkbox"]:checked + .indicator:before {
-  background: #4A1E38 !important;
-  background-image: none !important;
-  border-color: #4A1E38 !important;
 }
 
 #main.filtered .filters {
@@ -2675,87 +2601,6 @@ img[src*="lockblue"] {
   text-decoration: none !important;
 }
 
-#outer #main .filters input[type="radio"],
-#outer #main .filters input[type="checkbox"],
-#outer #main #work-filters input[type="radio"],
-#outer #main #work-filters input[type="checkbox"],
-#outer #main #bookmark-filters input[type="radio"],
-#outer #main #bookmark-filters input[type="checkbox"] {
-  appearance: none !important;
-  -webkit-appearance: none !important;
-  position: relative !important;
-  opacity: 1 !important;
-  clip: auto !important;
-  width: 16px !important;
-  height: 16px !important;
-  margin: 0 0.5em 0 0 !important;
-  padding: 0 !important;
-  border: 1px solid #4A1E38 !important;
-  background: transparent !important;
-  box-shadow: none !important;
-  vertical-align: middle !important;
-  cursor: pointer !important;
-  box-sizing: border-box !important;
-}
-
-#outer #main .filters input[type="radio"],
-#outer #main #work-filters input[type="radio"],
-#outer #main #bookmark-filters input[type="radio"] {
-  border-radius: 50% !important;
-}
-
-#outer #main .filters input[type="checkbox"],
-#outer #main #work-filters input[type="checkbox"],
-#outer #main #bookmark-filters input[type="checkbox"] {
-  border-radius: 3px !important;
-}
-
-#outer #main .filters input[type="radio"]:checked,
-#outer #main .filters input[type="checkbox"]:checked,
-#outer #main #work-filters input[type="radio"]:checked,
-#outer #main #work-filters input[type="checkbox"]:checked,
-#outer #main #bookmark-filters input[type="radio"]:checked,
-#outer #main #bookmark-filters input[type="checkbox"]:checked {
-  background: #4A1E38 !important;
-  border-color: #4A1E38 !important;
-}
-
-#outer #main .filters input[type="radio"]:checked:after,
-#outer #main #work-filters input[type="radio"]:checked:after,
-#outer #main #bookmark-filters input[type="radio"]:checked:after {
-  content: "" !important;
-  position: absolute !important;
-  top: 50% !important;
-  left: 50% !important;
-  transform: translate(-50%, -50%) !important;
-  width: 6px !important;
-  height: 6px !important;
-  border-radius: 50% !important;
-  background: #f5d8c0 !important;
-  display: block !important;
-}
-
-#outer #main .filters input[type="checkbox"]:checked:after,
-#outer #main #work-filters input[type="checkbox"]:checked:after,
-#outer #main #bookmark-filters input[type="checkbox"]:checked:after {
-  content: "" !important;
-  position: absolute !important;
-  top: 1px !important;
-  left: 4px !important;
-  width: 4px !important;
-  height: 8px !important;
-  border: solid #f5d8c0 !important;
-  border-width: 0 2px 2px 0 !important;
-  transform: rotate(45deg) !important;
-  display: block !important;
-}
-
-#outer #main .filters .indicator,
-#outer #main #work-filters .indicator,
-#outer #main #bookmark-filters .indicator {
-  display: none !important;
-}
-
 #outer #main.bookmarks-index li.user.short.blurb {
   overflow: visible !important;
   max-width: 100% !important;
@@ -2776,45 +2621,68 @@ img[src*="lockblue"] {
   right: 0.5em !important;
 }
 
-#outer #main #bookmark_private,
-#outer #main #bookmark_rec,
-#outer #main input#bookmark_private,
-#outer #main input#bookmark_rec {
-  appearance: none !important;
-  -webkit-appearance: none !important;
-  width: 15px !important;
-  height: 15px !important;
-  margin: 0 0.45em -2px 0 !important;
-  padding: 0 !important;
-  border: 1px solid #4A1E38 !important;
-  border-radius: 3px !important;
-  background: transparent !important;
-  box-shadow: none !important;
-  cursor: pointer !important;
+#outer #main .filters input[type="radio"],
+#outer #main .filters input[type="checkbox"],
+#outer #main #inbox-filters input[type="radio"],
+#outer #main #inbox-filters input[type="checkbox"] {
   position: relative !important;
-  box-sizing: border-box !important;
   opacity: 1 !important;
+  clip: auto !important;
+  overflow: visible !important;
 }
 
-#outer #main #bookmark_private:checked,
-#outer #main #bookmark_rec:checked,
-#outer #main input#bookmark_private:checked,
-#outer #main input#bookmark_rec:checked {
+#outer #main .filters .indicator,
+#outer #main #inbox-filters .indicator {
+  display: none !important;
+}
+
+#outer #main .filters label,
+#outer #main #inbox-filters label {
+  color: #4A1E38 !important;
+  cursor: pointer !important;
+}
+
+#outer #main input[type="checkbox"],
+#outer #main input[type="radio"] {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  position: relative !important;
+  display: inline-block !important;
+  box-sizing: border-box !important;
+  width: 16px !important;
+  height: 16px !important;
+  margin: 0 0.5em 0 0 !important;
+  padding: 0 !important;
+  border: 1px solid #4A1E38 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  vertical-align: middle !important;
+  cursor: pointer !important;
+}
+
+#outer #main input[type="radio"] {
+  border-radius: 50% !important;
+}
+
+#outer #main input[type="checkbox"] {
+  border-radius: 3px !important;
+}
+
+#outer #main input[type="checkbox"]:checked,
+#outer #main input[type="radio"]:checked {
   background: #4A1E38 !important;
   border-color: #4A1E38 !important;
 }
 
-#outer #main #bookmark_private:checked:after,
-#outer #main #bookmark_rec:checked:after,
-#outer #main input#bookmark_private:checked:after,
-#outer #main input#bookmark_rec:checked:after {
+#outer #main input[type="checkbox"]:checked:after {
   content: "" !important;
   position: absolute !important;
   top: 1px !important;
   left: 4.5px !important;
-  width: 3px !important;
-  height: 7px !important;
-  border: solid #f5d8c0 !important;
+  width: 4px !important;
+  height: 8px !important;
+  border: solid #F5D8C0 !important;
   border-width: 0 2px 2px 0 !important;
   transform: rotate(45deg) !important;
   display: block !important;
