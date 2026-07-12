@@ -1,4 +1,3 @@
-```css
 ```
 body {
   background: transparent;
