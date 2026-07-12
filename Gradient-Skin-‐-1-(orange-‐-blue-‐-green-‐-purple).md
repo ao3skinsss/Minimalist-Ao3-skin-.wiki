@@ -2687,3 +2687,70 @@ img[src*="lockblue"] {
   transform: rotate(45deg) !important;
   display: block !important;
 }
+
+/* ===== file upload inputs ===== */
+
+/* The field container — match the skin's text inputs */
+#outer #main input[type="file"] {
+  background: rgba(74, 30, 56, 0.05) !important;
+  color: #4A1E38 !important;
+  border: 1px solid rgba(74, 30, 56, 0.25) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  padding: 0.5em 0.6em !important;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  font-size: 0.85em !important;
+}
+
+/* The "Choose File" button — standard pseudo-element (Firefox + modern Chrome/Safari) */
+#outer #main input[type="file"]::file-selector-button {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  background: transparent !important;
+  border: 1px solid #4A1E38 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: #4A1E38 !important;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.1em !important;
+  font-size: 0.72em !important;
+  font-weight: normal !important;
+  padding: 0.55em 1.1em !important;
+  margin-right: 0.9em !important;
+  cursor: pointer !important;
+}
+
+#outer #main input[type="file"]::file-selector-button:hover {
+  background: #4A1E38 !important;
+  color: #e3d0c6 !important;
+  border-color: #4A1E38 !important;
+}
+
+/* Legacy WebKit/Blink pseudo-element — kept as a SEPARATE rule on purpose:
+   Firefox doesn't recognise ::-webkit-file-upload-button, and a selector
+   list containing an unknown pseudo-element gets dropped entirely, which
+   would take the working rule down with it. */
+#outer #main input[type="file"]::-webkit-file-upload-button {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  background: transparent !important;
+  border: 1px solid #4A1E38 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: #4A1E38 !important;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.1em !important;
+  font-size: 0.72em !important;
+  font-weight: normal !important;
+  padding: 0.55em 1.1em !important;
+  margin-right: 0.9em !important;
+  cursor: pointer !important;
+}
+
+#outer #main input[type="file"]::-webkit-file-upload-button:hover {
+  background: #4A1E38 !important;
+  color: #e3d0c6 !important;
+  border-color: #4A1E38 !important;
+}
