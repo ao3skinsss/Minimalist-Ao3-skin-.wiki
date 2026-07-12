@@ -1,3 +1,7 @@
+html, body {
+  overflow-x: clip !important;
+}
+
 body {
   background: #161616;
   color: #e2e2e2;
