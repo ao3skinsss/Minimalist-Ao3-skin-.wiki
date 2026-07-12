@@ -1,8 +1,3 @@
-#outer {
-  overflow-x: clip !important;
-  max-width: 100vw !important;
-}
-
 body {
   background: #161616;
   color: #e2e2e2;
