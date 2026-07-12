@@ -2480,3 +2480,9 @@ img[src*="lockblue"] {
   margin-left: 0 !important;
   padding-left: 0 !important;
 }
+
+#outer #main.subscriptions-index dl.subscription.index dt,
+#outer #main.subscriptions-index dl.subscription.index dd {
+  background: transparent !important;
+  background-image: none !important;
+}
