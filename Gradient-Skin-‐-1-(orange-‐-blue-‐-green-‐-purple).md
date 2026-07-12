@@ -890,7 +890,7 @@ fieldset dl dl,
 
 #outer #main .blurb .tags li.relationships a[href*="*s*"],
 #outer #main dl.meta dd.relationship a[href*="*s*"] {
-  border-bottom: 1.5px solid #4A1E38 !important;
+  border-bottom: 2px solid #4A1E38 !important;
   padding-bottom: 1px !important;
 }
 
@@ -2359,10 +2359,11 @@ img[src*="lockblue"] {
 
 #footer {
   background: transparent;
-  color: rgba(74, 30, 56, 0.55);
-  border-top: 1px solid rgba(74, 30, 56, 0.15);
+  color: rgba(90, 14, 48, 0.55);
+  border-top: 1px solid rgba(90, 14, 48, 0.15);
   opacity: 0.65;
   padding: 3em 2.5em !important;
+  box-sizing: border-box !important;
 }
 
 #footer:hover {
