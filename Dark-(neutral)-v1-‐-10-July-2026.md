@@ -1,3 +1,4 @@
+```css
 body {
   background: #161616;
   color: #e2e2e2;
@@ -2630,4 +2631,4 @@ img[src*="lockblue"] {
   border-width: 0 2px 2px 0 !important;
   transform: rotate(45deg) !important;
   display: block !important;
-}
+}```
