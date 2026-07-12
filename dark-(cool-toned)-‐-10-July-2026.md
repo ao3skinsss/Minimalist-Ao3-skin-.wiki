@@ -2405,11 +2405,12 @@ img[src*="lockblue"] {
 }
 
 #footer {
-  background: #131619;
-  color: #9aa6b2;
-  border-top: 1px solid #282e35;
+  background: transparent;
+  color: rgba(90, 14, 48, 0.55);
+  border-top: 1px solid rgba(90, 14, 48, 0.15);
   opacity: 0.65;
   padding: 3em 2.5em !important;
+  box-sizing: border-box !important;
 }
 
 #footer:hover {
