@@ -2754,3 +2754,36 @@ img[src*="lockblue"] {
   color: #e3d0c6 !important;
   border-color: #4A1E38 !important;
 }
+
+#outer #main ul.notes {
+  background: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: #4A1E38 !important;
+  margin: 1em 0 !important;
+  padding: 1.25em 1.75em 1.25em 2.75em !important;
+}
+
+#outer #main ul.notes li {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: #4A1E38 !important;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+}
+
+#outer #main ul.notes li a,
+#outer #main ul.notes li a:link,
+#outer #main ul.notes li a:visited {
+  color: #4A1E38 !important;
+}
+
+#outer #main ul.notes li a img,
+#outer #main ul.notes img.icon {
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  vertical-align: middle !important;
+}
