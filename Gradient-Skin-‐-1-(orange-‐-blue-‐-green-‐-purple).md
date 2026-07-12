@@ -2693,9 +2693,6 @@ img[src*="lockblue"] {
   display: block !important;
 }
 
-/* ===== file upload inputs ===== */
-
-/* The field container — match the skin's text inputs */
 #outer #main input[type="file"] {
   background: rgba(74, 30, 56, 0.05) !important;
   color: #4A1E38 !important;
@@ -2707,7 +2704,6 @@ img[src*="lockblue"] {
   font-size: 0.85em !important;
 }
 
-/* The "Choose File" button — standard pseudo-element (Firefox + modern Chrome/Safari) */
 #outer #main input[type="file"]::file-selector-button {
   appearance: none !important;
   -webkit-appearance: none !important;
@@ -2732,10 +2728,6 @@ img[src*="lockblue"] {
   border-color: #4A1E38 !important;
 }
 
-/* Legacy WebKit/Blink pseudo-element — kept as a SEPARATE rule on purpose:
-   Firefox doesn't recognise ::-webkit-file-upload-button, and a selector
-   list containing an unknown pseudo-element gets dropped entirely, which
-   would take the working rule down with it. */
 #outer #main input[type="file"]::-webkit-file-upload-button {
   appearance: none !important;
   -webkit-appearance: none !important;
