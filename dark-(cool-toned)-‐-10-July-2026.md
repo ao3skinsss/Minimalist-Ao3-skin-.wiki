@@ -1,6 +1,5 @@
 html, body {
-  overflow-x: hidden !important;
-  max-width: 100% !important;
+  overflow-x: clip !important;
 }
 
 body {
