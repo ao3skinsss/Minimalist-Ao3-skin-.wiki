@@ -1,3 +1,5 @@
+```css
+```
 body {
   background: transparent;
   color: #4A1E38;
@@ -2780,3 +2782,5 @@ img[src*="lockblue"] {
   box-shadow: none !important;
   vertical-align: middle !important;
 }
+
+```
