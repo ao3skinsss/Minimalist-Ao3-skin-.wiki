@@ -1,5 +1,4 @@
-```
-body {
+```body {
   background: transparent;
   color: #4A1E38;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -2780,6 +2779,4 @@ img[src*="lockblue"] {
   border-radius: 0 !important;
   box-shadow: none !important;
   vertical-align: middle !important;
-}
-
-```
+}```
