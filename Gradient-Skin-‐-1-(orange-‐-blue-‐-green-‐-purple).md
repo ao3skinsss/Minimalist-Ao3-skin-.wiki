@@ -1,5 +1,6 @@
-html, body {
+#outer {
   overflow-x: clip !important;
+  max-width: 100vw !important;
 }
 
 body {
