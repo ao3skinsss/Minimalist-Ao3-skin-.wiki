@@ -2769,3 +2769,31 @@ img[src*="lockblue"] {
   box-shadow: none !important;
   vertical-align: middle !important;
 }
+
+#outer .LV_validation_message.LV_invalid {
+  background: rgba(227, 185, 197, 0.85) !important;
+  border: 1px solid #5A2338 !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  color: #5A2338 !important;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  font-size: 0.85em !important;
+  font-weight: normal !important;
+  letter-spacing: 0.03em !important;
+  line-height: 1.6 !important;
+  padding: 0.6em 1.1em !important;
+  text-transform: none !important;
+}
+
+#outer .LV_validation_message.LV_invalid:before {
+  border-bottom-color: #5A2338 !important;
+}
+
+#outer .LV_validation_message.LV_invalid:after {
+  border-bottom-color: #E3B9C5 !important;
+}
+
+#outer .LV_validation_message:empty {
+  display: none !important;
+}
