@@ -1,8 +1,5 @@
 ```css
 
-
-candy gradient [ready] / Daybreak
-
 html {
   background: radial-gradient(circle 108vh at 28% 112vh, #f2ccec 0%, transparent 90%),
     radial-gradient(circle 116vh at 74% 208vh, #F0D89E 0%, transparent 88%),
