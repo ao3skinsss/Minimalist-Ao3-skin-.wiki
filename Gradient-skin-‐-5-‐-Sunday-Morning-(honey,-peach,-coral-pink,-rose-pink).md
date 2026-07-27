@@ -2818,24 +2818,3 @@ img[src*="lockblue"] {
 #outer #main dl.meta dl.stats dt {
   color: #3c2913 !important;
 }
-
-#outer #main .blurb .tags li.warnings,
-#outer #main .blurb .tags li.warnings a,
-#outer #main .blurb .tags li.warnings a.tag,
-#outer #main .blurb .tags li.warnings strong,
-#outer #main dl.meta dd.warning,
-#outer #main dl.meta dd.warning a,
-#outer #main dl.meta dd.warning a.tag,
-#outer #main dl.meta dd.rating a[href*="Explicit"],
-#outer #main .blurb .required-tags .rating-explicit:after {
-  text-shadow: 0 0 2px rgba(250, 227, 206, 0.2),
-    0 0 5px rgba(250, 227, 206, 0.2),
-    0 0 9px rgba(250, 227, 206, 0.2) !important;
-}
-
-#outer #main .blurb .tags li.warnings a[href*="Apply"],
-#outer #main .blurb .tags li.warnings a[href*="Choose"],
-#outer #main dl.meta dd.warning a[href*="Apply"],
-#outer #main dl.meta dd.warning a[href*="Choose"] {
-  text-shadow: none !important;
-}
