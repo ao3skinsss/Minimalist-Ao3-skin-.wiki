@@ -1,3 +1,5 @@
+```css
+
 html {
   background: #101a55 !important;
   background-color: #101a55 !important;
@@ -2939,11 +2941,11 @@ img[src*="lockblue"] {
 #outer #main .post .heading,
 #outer #main form h3,
 #outer #main form h4 {
-  color: #ffdce8 !important;
+  color: #dfe6ff !important;
 }
 
 #outer #main input::placeholder,
 #outer #main textarea::placeholder {
-  color: #e0a0b0 !important;
+  color: #dfe6ff !important;
   opacity: 1 !important;
 }
