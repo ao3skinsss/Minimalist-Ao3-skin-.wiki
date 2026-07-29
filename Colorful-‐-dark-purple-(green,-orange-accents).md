@@ -2903,3 +2903,34 @@ img[src*="lockblue"] {
   width: 100% !important;
   flex-basis: 100% !important;
 }
+
+#outer .required,
+#outer .required a,
+#outer .required label,
+#outer #main .required,
+#outer #main dt.required,
+#outer #main dd.required,
+#outer #main p.required,
+#outer #main form dt,
+#outer #main form dt label,
+#outer #main form dd label,
+#outer #main fieldset dt,
+#outer #main fieldset dd,
+#outer #main form label,
+#outer #main form p,
+#outer #main form .footnote,
+#outer #main form .footnote a,
+#outer #main fieldset p,
+#outer #main fieldset .hint,
+#outer #main form .hint,
+#outer #main .post .heading,
+#outer #main form h3,
+#outer #main form h4 {
+  color: #ffdce8 !important;
+}
+
+#outer #main input::placeholder,
+#outer #main textarea::placeholder {
+  color: #e0a0b0 !important;
+  opacity: 1 !important;
+}
