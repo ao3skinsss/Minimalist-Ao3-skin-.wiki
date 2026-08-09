@@ -3571,3 +3571,17 @@ html body,
   content: none !important;
   display: none !important;
 }
+
+#outer #main #workskin .userstuff,
+#outer #main #workskin .userstuff *:not(pre):not(code):not(kbd):not(samp):not(tt),
+#outer #main .chapter .userstuff,
+#outer #main .chapter .userstuff *:not(pre):not(code):not(kbd):not(samp):not(tt) {
+  font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif !important;
+}
+#outer #main #workskin .userstuff pre,
+#outer #main #workskin .userstuff code,
+#outer #main #workskin .userstuff kbd,
+#outer #main #workskin .userstuff samp,
+#outer #main #workskin .userstuff tt {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+}
