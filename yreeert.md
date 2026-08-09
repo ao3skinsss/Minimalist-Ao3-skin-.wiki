@@ -1,3 +1,5 @@
+```css
+
 // ==UserScript==
 // @name         AO3 Seamless Suite (stats · feeds · engagement · reading · mutes)
 // @namespace    ao3-seamless-suite
