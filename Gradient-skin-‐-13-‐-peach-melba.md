@@ -3586,3 +3586,37 @@ html body,
 #outer #main #workskin .userstuff tt {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
 }
+
+#outer #main dl.meta {
+  display: grid !important;
+  grid-template-columns: auto 1fr !important;
+}
+#outer #main dl.meta > dt,
+#outer #main dl.meta > dd {
+  float: none !important;
+  clear: none !important;
+  width: auto !important;
+  max-width: 100% !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  overflow: visible !important;
+  overflow-wrap: break-word !important;
+}
+#outer #main dl.meta > dt {
+  grid-column: 1 !important;
+  text-align: left !important;
+  padding: 0 1.5em 0.5em 0 !important;
+}
+#outer #main dl.meta > dd {
+  grid-column: 2 !important;
+  padding: 0 0 0.5em 0 !important;
+}
+#outer #main dl.meta > dd > ul.commas > li {
+  display: inline !important;
+  float: none !important;
+}
+#outer #main dl.meta > dd.stats > dl.stats {
+  display: block !important;
+  width: auto !important;
+  min-width: 0 !important;
+}
