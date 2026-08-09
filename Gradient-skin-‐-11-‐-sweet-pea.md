@@ -3434,3 +3434,143 @@ html body,
 #outer #main li.blurb blockquote.userstuff p {
   font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif !important;
 }
+
+#outer #main dl.meta dd.stats,
+#outer #main dl.meta dl.stats {
+  text-align: left !important;
+}
+
+#outer #main dl.meta dl.stats {
+  float: none !important;
+  clear: none !important;
+  width: auto !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+}
+
+#outer #main dl.meta dl.stats dt,
+#outer #main dl.meta dl.stats dd,
+#outer #main dl.meta dl.stats dt.kudos,
+#outer #main dl.meta dl.stats dd.kudos {
+  display: inline !important;
+  float: none !important;
+  clear: none !important;
+  width: auto !important;
+  border: none !important;
+  padding: 0 !important;
+  font-family: Optima, Candara, Seravek, "Segoe UI", sans-serif !important;
+  font-size: 0.76em !important;
+  font-weight: normal !important;
+  font-style: normal !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.1em !important;
+  line-height: 1.6 !important;
+  vertical-align: baseline !important;
+  text-align: left !important;
+  color: #3D1D10 !important;
+}
+
+#outer #main dl.meta dl.stats dt,
+#outer #main dl.meta dl.stats dt.kudos {
+  margin: 0 0.35em 0 0 !important;
+}
+
+#outer #main dl.meta dl.stats dd,
+#outer #main dl.meta dl.stats dd.kudos {
+  margin: 0 1.2em 0 0 !important;
+}
+
+#outer #main dl.meta dl.stats dd a,
+#outer #main dl.meta dl.stats dd.kudos a {
+  font: inherit !important;
+  letter-spacing: inherit !important;
+  text-transform: inherit !important;
+  color: inherit !important;
+  text-decoration: none !important;
+}
+
+#outer #main .blurb dl.stats dt.kudos,
+#outer #main .blurb dl.stats dd.kudos {
+  display: inline !important;
+  float: none !important;
+  border: none !important;
+  padding: 0 !important;
+  font-family: Optima, Candara, Seravek, "Segoe UI", sans-serif !important;
+  font-size: 0.7em !important;
+  font-weight: normal !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.1em !important;
+  line-height: 1.6 !important;
+  vertical-align: baseline !important;
+  color: #3D1D10 !important;
+}
+
+#outer #main .blurb dl.stats dt.kudos {
+  margin: 0 0.35em 0 0 !important;
+}
+
+#outer #main .blurb dl.stats dd.kudos {
+  margin: 0 1.2em 0 0 !important;
+}
+
+#outer #main .blurb dl.stats dd.kudos a {
+  font: inherit !important;
+  letter-spacing: inherit !important;
+  color: inherit !important;
+}
+
+#outer #main.stats-index dl.statistics dt.kudos {
+  display: flex !important;
+  align-items: center !important;
+  padding: 14px 1.5em 14px 0 !important;
+  border: none !important;
+  border-bottom: 1px solid rgba(61, 29, 16, 0.15) !important;
+  font-family: Optima, Candara, Seravek, "Segoe UI", sans-serif !important;
+  font-size: 0.72em !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.14em !important;
+  line-height: 1 !important;
+  color: #3D1D10 !important;
+}
+
+#outer #main.stats-index dl.statistics dd.kudos {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  padding: 14px 0 !important;
+  border: none !important;
+  border-bottom: 1px solid rgba(61, 29, 16, 0.15) !important;
+  font-family: "Big Caslon", "Hoefler Text", "Book Antiqua", Georgia, serif !important;
+  font-size: 1.6em !important;
+  text-transform: none !important;
+  letter-spacing: normal !important;
+  line-height: 1 !important;
+  color: #3D1D10 !important;
+}
+
+#outer #main.stats-index dl.stats dt.kudos,
+#outer #main.stats-index dl.stats dd.kudos {
+  display: inline !important;
+  float: none !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 0.4em 0 0 !important;
+  font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif !important;
+  font-size: 1.05em !important;
+  font-weight: normal !important;
+  text-transform: none !important;
+  letter-spacing: 0.02em !important;
+  line-height: inherit !important;
+  vertical-align: baseline !important;
+  color: #3D1D10 !important;
+}
+
+#outer #main dt.kudos:before,
+#outer #main dd.kudos:before,
+#outer #main dl.stats .kudos:before,
+#outer #main dl.statistics .kudos:before {
+  content: none !important;
+  display: none !important;
+}
