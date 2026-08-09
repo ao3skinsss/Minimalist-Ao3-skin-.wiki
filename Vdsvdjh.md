@@ -1,9 +1,11 @@
+```css
+
 // ==UserScript==
 // @name         AO3 Seamless Suite (stats · feeds · engagement · reading · mutes)
 // @namespace    ao3-seamless-suite
 // @version      1.2.2
 // @description  One coordinated AO3 suite: skin-matched stats charts, aligned homepage activity/inbox with expandable message previews, a responsive skin-native header Favorites dropdown, hidden homepage clutter, activity and favorites feeds, per-work hit breakdowns, exact warning/category allow-list filters, feed-isolated pairing filtering, engagement scoring, reading/search tools, read exclusion, and mute controls.
-// @author       you
+// @author       me
 // @match        *://archiveofourown.org/*
 // @match        *://*.archiveofourown.org/*
 // @run-at       document-idle
