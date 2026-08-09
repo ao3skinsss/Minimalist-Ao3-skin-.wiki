@@ -16,7 +16,7 @@ html {
 }
 
 body {
-  background-color: #CFC5CE !important;
+  background-color: #EFE9EE !important;
   color: #2E2230;
   font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
