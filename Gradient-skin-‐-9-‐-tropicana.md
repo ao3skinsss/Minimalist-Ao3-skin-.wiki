@@ -3618,8 +3618,6 @@ html body,
   min-width: 0 !important;
 }
 
-/* ---- Work page meta: sentence case, body font, matching size ---- */
-
 #outer #main dl.meta,
 #outer #main dl.meta dt,
 #outer #main dl.meta dd,
