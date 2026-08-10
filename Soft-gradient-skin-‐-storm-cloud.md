@@ -3569,3 +3569,28 @@ html body,
   content: none !important;
   display: none !important;
 }
+
+#outer #main dl.meta,
+#outer #main dl.meta dt,
+#outer #main dl.meta dd,
+#outer #main dl.meta dd a,
+#outer #main dl.meta a,
+#outer #main dl.meta a.tag,
+#outer #main dl.meta .tags a,
+#outer #main dl.meta .tags a.tag,
+#outer #main dl.meta dl.stats dt,
+#outer #main dl.meta dl.stats dd,
+#outer #main dl.meta dl.stats dt.kudos,
+#outer #main dl.meta dl.stats dd.kudos {
+  font-family: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif !important;
+  text-transform: none !important;
+  letter-spacing: 0.01em !important;
+  font-size: 0.95em !important;
+}
+
+#outer #main dl.meta dl.stats dt,
+#outer #main dl.meta dl.stats dd,
+#outer #main dl.meta dl.stats dt.kudos,
+#outer #main dl.meta dl.stats dd.kudos {
+  font-size: 1em !important;
+}
