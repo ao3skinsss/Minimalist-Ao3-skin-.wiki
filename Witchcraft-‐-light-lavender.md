@@ -4098,3 +4098,11 @@ html:after {
   word-break: normal !important;
   vertical-align: baseline !important;
 }
+
+
+#outer #main .userstuff blockquote,
+#outer #main .summary blockquote,
+#outer #main .notes blockquote,
+#outer #main blockquote.userstuff blockquote {
+  background: transparent !important;
+}
