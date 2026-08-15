@@ -1066,14 +1066,48 @@ fieldset dl dl,
   padding-bottom: 0.3em !important;
   margin: 2.5rem 0 0.5rem 0 !important;
 }
+#outer #main.stats-index .index li > dl {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: baseline !important;
+  justify-content: space-between !important;
+  column-gap: 2em !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+#outer #main.stats-index .index li > dl > dt {
+  flex: 1 1 16em !important;
+  float: none !important;
+  clear: none !important;
+  width: auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  text-align: left !important;
+}
+#outer #main.stats-index .index li > dl > dd {
+  flex: 0 1 auto !important;
+  float: none !important;
+  clear: none !important;
+  width: auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  background: transparent !important;
+  text-align: right !important;
+}
 #outer #main.stats-index dl.stats {
   float: none !important;
-  clear: both !important;
+  clear: none !important;
   display: block !important;
-  width: 100% !important;
-  margin: 0.5rem 0 0 0 !important;
+  width: auto !important;
+  margin: 0 !important;
   padding-left: 0 !important;
   text-align: right !important;
+  white-space: normal !important;
 }
 #outer #main.stats-index dl.stats dt,
 #outer #main.stats-index dl.stats dd,
@@ -3180,4 +3214,46 @@ div.autocomplete.dropdown ul {
   background: none !important;
   margin: 0 !important;
   padding: 0 !important;
+}
+#header .heading a span {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  clip: rect(1px, 1px, 1px, 1px) !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+#header .heading a,
+#header .heading a:link,
+#header .heading a:visited {
+  display: inline-block !important;
+  font-size: 2.5em !important;
+  line-height: 1.12 !important;
+  letter-spacing: 0.05em !important;
+  text-indent: 0 !important;
+}
+#header .heading a:before {
+  content: "Archive" !important;
+  display: block !important;
+  text-transform: uppercase !important;
+}
+#header .heading a:after {
+  content: "of Our" !important;
+  display: block !important;
+  text-transform: uppercase !important;
+}
+#header .heading:after {
+  content: "Own" !important;
+  display: block !important;
+  text-transform: uppercase !important;
+  font-size: 2.5em !important;
+  line-height: 1.12 !important;
+  letter-spacing: 0.05em !important;
+  color: #F1E3CA !important;
+}
+#header .heading:hover a:before,
+#header .heading:hover a:after,
+#header .heading:hover:after {
+  color: #FF8A3D !important;
 }
