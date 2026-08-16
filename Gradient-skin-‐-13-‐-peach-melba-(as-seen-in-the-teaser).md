@@ -3706,3 +3706,27 @@ html body #outer#outer #main#main .blurb.blurb h4.heading.heading a:first-of-typ
 html body #outer#outer #main#main .blurb.blurb h4.heading.heading a:first-child {
   border-bottom-color: #8a4a24 !important;
 }
+
+#outer #main.stats-index dl.statistics,
+#outer #main.stats-index ul.statistics,
+#outer #main.stats-index .statistics {
+  border-left: none !important;
+  border-right: none !important;
+  border-bottom: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  background-image: none !important;
+}
+#outer #main.stats-index .module,
+#outer #main.stats-index .listbox,
+#outer #main.stats-index > div,
+#outer #main.stats-index > ul,
+#outer #main.stats-index > ol {
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  background-image: none !important;
+  padding: 0 !important;
+}
