@@ -3687,3 +3687,16 @@ svg > rect {
 #stat_chart {
   filter: brightness(0) saturate(100%) invert(18%) sepia(31%) saturate(1424%) hue-rotate(153deg) brightness(96%) contrast(101%);
 }
+
+
+#outer #main .module,
+#outer #main .primary.header,
+#outer #main .primary.header.module {
+  float: none !important;
+  width: auto !important;
+}
+ 
+#outer #main .primary.header,
+#outer #main .primary.header.module {
+  display: flow-root !important;
+}
