@@ -1,3 +1,5 @@
+```css
+
 html {
   background: url("https://i.imgur.com/BJFwEvd.png"),
     repeating-linear-gradient(0deg, rgba(190, 215, 235, 0.006) 0 1px, rgba(190, 215, 235, 0) 1px 2px),
@@ -3716,7 +3718,6 @@ svg > rect {
   filter: brightness(0) saturate(100%) invert(91%) sepia(13%) saturate(370%) hue-rotate(158deg) brightness(99%) contrast(92%);
 }
 
-
 #outer #main .module,
 #outer #main .primary.header,
 #outer #main .primary.header.module {
@@ -3724,7 +3725,6 @@ svg > rect {
   width: auto !important;
 }
  
-/* keeps the header's own right-floated buttons inside it */
 #outer #main .primary.header,
 #outer #main .primary.header.module {
   display: flow-root !important;
