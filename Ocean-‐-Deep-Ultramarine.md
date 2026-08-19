@@ -1391,15 +1391,6 @@ dl.meta {
   border-radius: 8px !important;
 }
 
-#stat_chart,
-#outer #main.stats-index > .navigation.actions,
-#outer #main.stats-index > .module.actions,
-#outer #main.stats-index ol.year.actions,
-#outer #main.stats-index h2.heading,
-#outer #main.stats-index h3.heading {
-  display: none !important;
-}
-
 #outer #main.stats-index dl.statistics {
   display: grid !important;
   grid-template-columns: auto 1fr !important;
