@@ -3320,8 +3320,8 @@ tt) {
   text-align: center !important;
 }
 
-#outer #main li.blurb ul.actions li:not([style*="none"]),
-#outer #main li.reading .actions li:not([style*="none"]) {
+#outer #main li.blurb ul.actions li:not(.hidden):not([style*="none"]),
+#outer #main li.reading .actions li:not(.hidden):not([style*="none"]) {
   display: inline-block !important;
   float: none !important;
   margin: 0.35em 0.35em !important;
@@ -3395,51 +3395,51 @@ tt) {
   overflow: visible !important;
 }
 
-#outer #main ul.work.navigation li:not([style*="none"]),
-#outer #main .work.navigation li:not([style*="none"]),
-#outer #main .chapter .actions li:not([style*="none"]),
-#outer #main .preface .actions li:not([style*="none"]) {
+#outer #main ul.work.navigation li:not(.hidden):not([style*="none"]),
+#outer #main .work.navigation li:not(.hidden):not([style*="none"]),
+#outer #main .chapter .actions li:not(.hidden):not([style*="none"]),
+#outer #main .preface .actions li:not(.hidden):not([style*="none"]) {
   display: inline-block !important;
   float: none !important;
   margin: 0.3em 0.35em !important;
 }
 
-#outer #main .blurb .actions li:not([style*="none"]),
-#outer #main .feedback .actions li:not([style*="none"]),
-#outer #main .primary.header .actions li:not([style*="none"]),
-#outer #main .profile .actions li:not([style*="none"]),
-#outer #main .submit.actions li:not([style*="none"]),
-#outer #main .filters ul.actions li:not([style*="none"]) {
+#outer #main .blurb .actions li:not(.hidden):not([style*="none"]),
+#outer #main .feedback .actions li:not(.hidden):not([style*="none"]),
+#outer #main .primary.header .actions li:not(.hidden):not([style*="none"]),
+#outer #main .profile .actions li:not(.hidden):not([style*="none"]),
+#outer #main .submit.actions li:not(.hidden):not([style*="none"]),
+#outer #main .filters ul.actions li:not(.hidden):not([style*="none"]) {
   display: inline-block !important;
   float: none !important;
   vertical-align: middle !important;
   margin: 0.3em 0.4em 0.3em 0 !important;
 }
 
-#outer #main .blurb .actions a:not(.hidden):not([style*="none"]),
-#outer #main .feedback .actions a:not(.hidden):not([style*="none"]),
-#outer #main .primary.header .actions a:not(.hidden):not([style*="none"]),
-#outer #main .profile .actions a:not(.hidden):not([style*="none"]),
-#outer #main .work.navigation a:not(.hidden):not([style*="none"]) {
+#outer #main .blurb .actions a:not(.hidden):not(.hidden):not([style*="none"]),
+#outer #main .feedback .actions a:not(.hidden):not(.hidden):not([style*="none"]),
+#outer #main .primary.header .actions a:not(.hidden):not(.hidden):not([style*="none"]),
+#outer #main .profile .actions a:not(.hidden):not(.hidden):not([style*="none"]),
+#outer #main .work.navigation a:not(.hidden):not(.hidden):not([style*="none"]) {
   display: inline-block !important;
   line-height: 1.3 !important;
 }
 
-#outer #main .actions .secondary a:not(.hidden):not([style*="none"]),
-#outer #main .navigation .secondary a:not(.hidden):not([style*="none"]) {
+#outer #main .actions .secondary a:not(.hidden):not(.hidden):not([style*="none"]),
+#outer #main .navigation .secondary a:not(.hidden):not(.hidden):not([style*="none"]) {
   display: block !important;
 }
 
-#outer #main .actions .secondary li:not([style*="none"]),
-#outer #main .navigation .secondary li:not([style*="none"]) {
+#outer #main .actions .secondary li:not(.hidden):not([style*="none"]),
+#outer #main .navigation .secondary li:not(.hidden):not([style*="none"]) {
   display: block !important;
   margin: 0 !important;
 }
 
-#outer #main #dashboard li:not([style*="none"]),
-#outer #main #dashboard ul li:not([style*="none"]),
-#outer #main #dashboard .actions li:not([style*="none"]),
-#outer #main #dashboard .navigation li:not([style*="none"]) {
+#outer #main #dashboard li:not(.hidden):not([style*="none"]),
+#outer #main #dashboard ul li:not(.hidden):not([style*="none"]),
+#outer #main #dashboard .actions li:not(.hidden):not([style*="none"]),
+#outer #main #dashboard .navigation li:not(.hidden):not([style*="none"]) {
   display: block !important;
   float: none !important;
   margin: 0 !important;
@@ -3447,8 +3447,8 @@ tt) {
   vertical-align: baseline !important;
 }
 
-#outer #main #dashboard a:not(.hidden):not([style*="none"]),
-#outer #main #dashboard .actions a:not(.hidden):not([style*="none"]) {
+#outer #main #dashboard a:not(.hidden):not(.hidden):not([style*="none"]),
+#outer #main #dashboard .actions a:not(.hidden):not(.hidden):not([style*="none"]) {
   display: block !important;
   padding: 0.3em 0.8em !important;
   line-height: 1.4 !important;
@@ -3543,10 +3543,10 @@ tt) {
   padding: 0.6em 0.7em !important;
 }
 
-#outer #main .secondary p:not([style*="none"]),
-#outer #main .secondary form:not([style*="none"]),
-#outer #main .secondary .submit:not([style*="none"]),
-#outer #main .secondary .submit.actions:not([style*="none"]) {
+#outer #main .secondary p:not(.hidden):not([style*="none"]),
+#outer #main .secondary form:not(.hidden):not([style*="none"]),
+#outer #main .secondary .submit:not(.hidden):not([style*="none"]),
+#outer #main .secondary .submit.actions:not(.hidden):not([style*="none"]) {
   display: block !important;
   margin: 0 0 0.45em !important;
   padding: 0 !important;
@@ -3577,30 +3577,6 @@ tt) {
 #outer #main .secondary a {
   padding: 0.3em 0.4em !important;
   font-size: 0.8em !important;
-}
-
-#outer #main .hidden,
-#outer #main li.hidden,
-#outer #main div.hidden,
-#outer #main ul li.hidden,
-#outer #main .actions li.hidden,
-#outer #main .navigation li.hidden,
-#outer #main .secondary li.hidden,
-#outer #main .actions .secondary li.hidden,
-#outer #main .feedback .actions li.hidden,
-#outer #main .feedback .actions .secondary li.hidden,
-#outer #main .work.navigation li.hidden,
-#outer #main ul.work.navigation li.hidden,
-#outer #main .blurb .actions li.hidden,
-#outer #main .primary.header .actions li.hidden,
-#outer #main .profile .actions li.hidden,
-#outer #main .filters ul.actions li.hidden,
-#outer #main #dashboard li.hidden,
-#outer #main .chapter .actions li.hidden,
-#outer #main .preface .actions li.hidden,
-#outer #main #bookmark-form.hidden,
-#outer #main .bookmark_form.hidden {
-  display: none !important;
 }
 
 #outer #main dl.meta {
@@ -3764,28 +3740,6 @@ tt) {
   white-space: normal !important;
 }
 
-#outer #main [style*="display: none"],
-#outer #main [style*="display:none"],
-#outer #main li[style*="display: none"],
-#outer #main li[style*="display:none"],
-#outer #main div[style*="display: none"],
-#outer #main div[style*="display:none"],
-#outer #main form[style*="display: none"],
-#outer #main form[style*="display:none"],
-#outer #main p[style*="display: none"],
-#outer #main p[style*="display:none"],
-#outer #main .actions li[style*="none"],
-#outer #main .navigation li[style*="none"],
-#outer #main .work.navigation li[style*="none"],
-#outer #main ul.work.navigation li[style*="none"],
-#outer #main .blurb .actions li[style*="none"],
-#outer #main .feedback .actions li[style*="none"],
-#outer #main .secondary li[style*="none"],
-#outer #main .actions .secondary li[style*="none"],
-#outer #main #dashboard li[style*="none"] {
-  display: none !important;
-}
-
 #outer #main #bookmark-form,
 #outer #main #bookmark_form,
 #outer #main [id^="bookmark-form"],
@@ -3870,27 +3824,6 @@ tt) {
   border-bottom: 1px solid rgba(224, 144, 144, 0.5) !important;
 }
 
-#outer #main a.hidden,
-#outer #main .actions a.hidden,
-#outer #main .navigation a.hidden,
-#outer #main .work.navigation a.hidden,
-#outer #main ul.work.navigation a.hidden,
-#outer #main .feedback .actions a.hidden,
-#outer #main .blurb .actions a.hidden,
-#outer #main .primary.header .actions a.hidden,
-#outer #main .profile .actions a.hidden,
-#outer #main .secondary a.hidden,
-#outer #main .actions .secondary a.hidden,
-#outer #main #dashboard a.hidden,
-#outer #main .actions a[style*="none"],
-#outer #main .navigation a[style*="none"],
-#outer #main .work.navigation a[style*="none"],
-#outer #main .feedback .actions a[style*="none"],
-#outer #main .secondary a[style*="none"],
-#outer #main #dashboard a[style*="none"] {
-  display: none !important;
-}
-
 #outer #main h2.heading,
 #outer #main .primary,
 #outer #main .primary.header,
@@ -3919,7 +3852,8 @@ tt) {
 
 #outer #main .secondary:not(.hidden):not([style*="none"]),
 #outer #main ul.secondary:not(.hidden):not([style*="none"]),
-#outer #main ul.expandable.secondary:not(.hidden):not([style*="none"]) {
+#outer #main ul.expandable.secondary:not(.hidden):not([style*="none"]),
+#outer #main #chapter_index:not(.hidden):not([style*="none"]) {
   display: flex !important;
   flex-direction: column !important;
   flex-wrap: nowrap !important;
@@ -3929,7 +3863,8 @@ tt) {
 
 #outer #main .secondary li,
 #outer #main ul.secondary > li,
-#outer #main ul.expandable.secondary > li {
+#outer #main ul.expandable.secondary > li,
+#outer #main #chapter_index li {
   display: block !important;
   float: none !important;
   clear: none !important;
@@ -3958,11 +3893,52 @@ tt) {
 
 #outer #main .secondary li > a,
 #outer #main ul.secondary > li > a,
-#outer #main ul.expandable.secondary > li > a {
+#outer #main ul.expandable.secondary > li > a,
+#outer #main #chapter_index li > a {
   display: block !important;
   float: none !important;
   width: auto !important;
   text-align: left !important;
+}
+
+#outer #main ul.expandable.secondary,
+#outer #main #chapter_index {
+  background: #1a1220 !important;
+  border: 3px double #c0917c !important;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.75) !important;
+  border-radius: 0 !important;
+}
+
+#outer #main ul.expandable.secondary li,
+#outer #main #chapter_index li {
+  background: transparent !important;
+  border: none !important;
+}
+
+#outer #main ul.expandable.secondary li a,
+#outer #main #chapter_index li a {
+  display: block !important;
+  background: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: #ecdfd7 !important;
+  padding: 0.35em 0.6em !important;
+  font-variant: small-caps !important;
+  letter-spacing: 0.12em !important;
+  font-size: 0.82em !important;
+  text-align: left !important;
+  text-decoration: none !important;
+}
+
+#outer #main ul.expandable.secondary li a:hover,
+#outer #main ul.expandable.secondary li a:focus,
+#outer #main #chapter_index li a:hover,
+#outer #main #chapter_index li a:focus {
+  background: #ecdfd7 !important;
+  color: #1a1220 !important;
+  text-decoration: none !important;
 }
 
 #outer #main #stat_chart svg > rect {
