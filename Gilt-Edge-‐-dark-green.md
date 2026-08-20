@@ -3891,6 +3891,84 @@ tt) {
   padding-bottom: 1px !important;
 }
 
+html {
+  color-scheme: dark;
+}
+
+#outer #main .filters,
+#outer #main form.filters,
+#outer #main #work-filters,
+#outer #main #bookmark-filters,
+#outer #main #inbox-filters,
+#outer #main.filtered .filters {
+  background: #111a14 !important;
+  background-image: none !important;
+  color: #e0e5d4 !important;
+}
+
+#outer #main .filters p,
+#outer #main .filters li,
+#outer #main .filters dt,
+#outer #main .filters dd,
+#outer #main .filters label,
+#outer #main .filters legend,
+#outer #main .filters span,
+#outer #main .filters .heading,
+#outer #main .filters .expander,
+#outer #main .filters a {
+  color: #e0e5d4 !important;
+}
+
+#outer #main select option,
+#outer #main select optgroup,
+#outer select option,
+#outer select optgroup {
+  background: #18251c !important;
+  color: #e0e5d4 !important;
+}
+
+#modal,
+#modal .content,
+#outer #modal,
+#outer #modal .content,
+#outer #tos_prompt,
+#outer .tos_prompt,
+#outer #tos_prompt .content {
+  background: #111a14 !important;
+  background-image: none !important;
+  color: #e0e5d4 !important;
+  border: 3px double #ac9053 !important;
+  border-radius: 0 !important;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.75) !important;
+}
+
+#modal p,
+#modal li,
+#modal dt,
+#modal dd,
+#modal label,
+#modal legend,
+#modal span,
+#modal .heading,
+#outer #modal p,
+#outer #modal li,
+#outer #modal label,
+#outer #tos_prompt p {
+  color: #e0e5d4 !important;
+}
+
+#modal a,
+#outer #modal a,
+#outer #tos_prompt a {
+  color: #e0e5d4 !important;
+}
+
+#modal a:hover,
+#outer #modal a:hover,
+#outer #tos_prompt a:hover {
+  color: #8fc79f !important;
+}
+
 #outer #main .secondary li > a,
 #outer #main ul.secondary > li > a,
 #outer #main ul.expandable.secondary > li > a,
