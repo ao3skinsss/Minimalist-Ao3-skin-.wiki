@@ -1,13 +1,5 @@
 ```css
 
-/* ===========================================================
-   Claret & Candlelight  —  AO3 site skin
-   Dark counterpart to Oxblood & Cream — wine-dark boards, tallow text, brass.
-   Structure is identical across all six schemes; only the
-   colour values differ. Paste the whole file into
-   My Skins > Create Site Skin > CSS.
-   =========================================================== */
-
 html,
 body {
   overflow-x: hidden !important;
@@ -3857,7 +3849,7 @@ tt) {
 #outer #main .user.home hr {
   display: none !important;
 }
-/* --- dropdown menus (Download / Share) --------------------------------- */
+
 #outer #main .secondary:not(.hidden):not([style*="none"]),
 #outer #main ul.secondary:not(.hidden):not([style*="none"]),
 #outer #main ul.expandable.secondary:not(.hidden):not([style*="none"]),
@@ -3868,6 +3860,7 @@ tt) {
   align-items: stretch !important;
   justify-content: flex-start !important;
 }
+
 #outer #main .secondary li,
 #outer #main ul.secondary > li,
 #outer #main ul.expandable.secondary > li,
@@ -3882,13 +3875,6 @@ tt) {
   vertical-align: baseline !important;
 }
 
-/* --- relationship tags: & dotted, / solid ------------------------------
-   AO3 escapes the connector in a tag URL: `*s*` for a slash, `*a*` for an
-   ampersand. The skin keyed its solid underline off `*a*` - the platonic
-   one - so the two treatments were the wrong way round. Same selectors,
-   swapped, and applied to the work meta as well as the blurbs so both agree.
-   A tag holding both connectors ("A/B & C") lands on solid, since the slash
-   rule comes second. */
 #outer #main .blurb .tags li.relationships a[href*="*a*"],
 #outer #main .blurb .tags li.relationships a.tag[href*="*a*"],
 #outer #main dl.meta dd.relationship a[href*="*a*"],
@@ -3896,12 +3882,91 @@ tt) {
   border-bottom: 1px dotted rgba(176, 142, 82, 0.85) !important;
   padding-bottom: 1px !important;
 }
+
 #outer #main .blurb .tags li.relationships a[href*="*s*"],
 #outer #main .blurb .tags li.relationships a.tag[href*="*s*"],
 #outer #main dl.meta dd.relationship a[href*="*s*"],
 #outer #main dl.meta dd.relationships a[href*="*s*"] {
   border-bottom: 1px solid #b08e52 !important;
   padding-bottom: 1px !important;
+}
+
+html {
+  color-scheme: dark;
+}
+
+#outer #main .filters,
+#outer #main form.filters,
+#outer #main #work-filters,
+#outer #main #bookmark-filters,
+#outer #main #inbox-filters,
+#outer #main.filtered .filters {
+  background: #1e1215 !important;
+  background-image: none !important;
+  color: #ecdcc2 !important;
+}
+
+#outer #main .filters p,
+#outer #main .filters li,
+#outer #main .filters dt,
+#outer #main .filters dd,
+#outer #main .filters label,
+#outer #main .filters legend,
+#outer #main .filters span,
+#outer #main .filters .heading,
+#outer #main .filters .expander,
+#outer #main .filters a {
+  color: #ecdcc2 !important;
+}
+
+#outer #main select option,
+#outer #main select optgroup,
+#outer select option,
+#outer select optgroup {
+  background: #2a191d !important;
+  color: #ecdcc2 !important;
+}
+
+#modal,
+#modal .content,
+#outer #modal,
+#outer #modal .content,
+#outer #tos_prompt,
+#outer .tos_prompt,
+#outer #tos_prompt .content {
+  background: #1e1215 !important;
+  background-image: none !important;
+  color: #ecdcc2 !important;
+  border: 3px double #b08e52 !important;
+  border-radius: 0 !important;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.75) !important;
+}
+
+#modal p,
+#modal li,
+#modal dt,
+#modal dd,
+#modal label,
+#modal legend,
+#modal span,
+#modal .heading,
+#outer #modal p,
+#outer #modal li,
+#outer #modal label,
+#outer #tos_prompt p {
+  color: #ecdcc2 !important;
+}
+
+#modal a,
+#outer #modal a,
+#outer #tos_prompt a {
+  color: #ecdcc2 !important;
+}
+
+#modal a:hover,
+#outer #modal a:hover,
+#outer #tos_prompt a:hover {
+  color: #d9907a !important;
 }
 
 #outer #main .secondary li > a,
@@ -3914,9 +3979,6 @@ tt) {
   text-align: left !important;
 }
 
-/* --- expandable menus and the chapter index ----------------------------
-   The chapter index was previously unstyled by this skin and fell back to
-   AO3's own colours. Both menus now match the rest of the furniture. */
 #outer #main ul.expandable.secondary,
 #outer #main #chapter_index {
   background: #1e1215 !important;
@@ -3924,11 +3986,13 @@ tt) {
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.75) !important;
   border-radius: 0 !important;
 }
+
 #outer #main ul.expandable.secondary li,
 #outer #main #chapter_index li {
   background: transparent !important;
   border: none !important;
 }
+
 #outer #main ul.expandable.secondary li a,
 #outer #main #chapter_index li a {
   display: block !important;
@@ -3945,6 +4009,7 @@ tt) {
   text-align: left !important;
   text-decoration: none !important;
 }
+
 #outer #main ul.expandable.secondary li a:hover,
 #outer #main ul.expandable.secondary li a:focus,
 #outer #main #chapter_index li a:hover,
@@ -3954,16 +4019,10 @@ tt) {
   text-decoration: none !important;
 }
 
-/* --- statistics chart --------------------------------------------------
-   Recolours #stat_chart to the skin's ink (#ecdcc2); Chromium renders #ecddc2.
-   brightness(0) flattens the SVG to black first, so the outcome does not
-   depend on the colours the chart ships with.
-   If the BARS disappear rather than just the white plate, the chart draws its
-   bars as direct <rect> children too - narrow the first selector to
-   `#outer #main #stat_chart svg > rect:first-child`. */
 #outer #main #stat_chart svg > rect {
   display: none !important;
 }
+
 #outer #main #stat_chart {
   filter: brightness(0) saturate(100%) invert(96%) sepia(8%) saturate(954%) hue-rotate(329deg) brightness(93%) contrast(99%) !important;
 }
