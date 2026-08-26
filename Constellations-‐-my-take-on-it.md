@@ -3450,15 +3450,6 @@ fieldset dl dl,
   cursor: pointer !important;
 }
 
-#stat_chart,
-#outer #main.stats-index > .navigation.actions,
-#outer #main.stats-index > .module.actions,
-#outer #main.stats-index ol.year.actions,
-#outer #main.stats-index h2.heading,
-#outer #main.stats-index h3.heading {
-  display: none !important;
-}
-
 #outer #main.stats-index dl.statistics {
   display: flex !important;
   flex-wrap: wrap !important;
@@ -5221,4 +5212,21 @@ img[src*="lockblue"] {
 #outer #main li[style*="display: none"],
 #outer #main li[style*="display:none"] {
   display: none !important;
+}
+
+svg > rect {
+  display: none;
+}
+
+#stat_chart,
+#outer #main #stat_chart,
+#outer #main.stats-index #stat_chart {
+  display: block !important;
+  background: transparent !important;
+  background-image: none !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 1.4em 0 !important;
+  max-width: 100% !important;
+  filter: grayscale(100%) invert(98%) sepia(70%) saturate(211%) hue-rotate(352deg) brightness(109%) contrast(109%) !important;
 }
