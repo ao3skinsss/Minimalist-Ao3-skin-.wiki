@@ -77,7 +77,7 @@ a:focus {
   right: 0;
   height: 260px;
   z-index: 0;
-  background-image: url(https://64.media.tumblr.com/63bf19635cb65596c4b2061ddfd66017/0a5fdcc8905eab00-7a/s1280x1920/f5afaf760676e77cd773e32b05d20a5f6aeb4601.pnj);
+  background-image: url(https://64.media.tumblr.com/066c065547f4d0e7d081b9af42050601/0a5fdcc8905eab00-c2/s2048x3072/83ddeb946539c48de3730efd964e5d97ff49cbce.jpg);
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center center;
