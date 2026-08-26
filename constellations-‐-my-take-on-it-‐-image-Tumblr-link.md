@@ -1,7 +1,5 @@
 ```css
 
-```css
-
 html {
   background: linear-gradient(to bottom, #02111f 0%, #010b15 100%) !important;
   background-repeat: no-repeat !important;
