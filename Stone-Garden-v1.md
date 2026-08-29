@@ -7530,3 +7530,8 @@ html {
 #outer #main dl.meta dd.relationship a[href*="*s*"] {
   border-bottom: 1px solid #6C7A5A !important;
 }
+
+#outer #main.stats-index li.fandom ul.index > li,
+#outer #main.stats-index .listbox ul.index > li {
+  font-size: 0.95em !important;
+}
