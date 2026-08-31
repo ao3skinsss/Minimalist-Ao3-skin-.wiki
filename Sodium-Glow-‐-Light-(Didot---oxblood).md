@@ -3704,3 +3704,93 @@ div.autocomplete.dropdown ul {
 #header .heading:hover:after {
   color: #8E2F3B !important;
 }
+
+
+
+#outer #main .module,
+#outer #main .primary.header,
+#outer #main .primary.header.module {
+  float: none !important;
+  width: auto !important;
+}
+ 
+#outer #main .primary.header,
+#outer #main .primary.header.module {
+  display: flow-root !important;
+}
+
+#outer #main p.status .text,
+#outer #main p.status span.text,
+#outer #main p.status .rec span.text,
+#outer #main p.status .private span.text,
+#outer #main p.status .rec ~ span.text,
+#outer #main p.status .private ~ span.text,
+#outer #main p.status a ~ span.text,
+#outer #main .bookmark p.status .text,
+#outer #main .bookmark p.status span.text,
+#outer #main .bookmark p.status .rec span.text,
+#outer #main .bookmark p.status .private span.text,
+#outer #main .bookmark p.status .rec ~ span.text,
+#outer #main .bookmark p.status .private ~ span.text,
+#outer #main .bookmark p.status a ~ span.text,
+#outer #main .bookmark.blurb p.status .rec span.text,
+#outer #main .bookmark.blurb p.status .private span.text,
+#outer #main .bookmark.blurb p.status .rec ~ span.text,
+#outer #main .bookmark.blurb p.status .private ~ span.text {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  font-size: 0 !important;
+}
+ 
+#outer #main p.status .rec,
+#outer #main p.status .private,
+#outer #main .bookmark p.status .rec,
+#outer #main .bookmark p.status .private {
+  display: inline-block !important;
+  width: auto !important;
+  height: auto !important;
+  min-width: 0 !important;
+  overflow: visible !important;
+  background: none !important;
+  background-image: none !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  text-indent: 0 !important;
+  margin: 0 0.9em 0 0 !important;
+  padding: 0 !important;
+  line-height: 1.2 !important;
+  color: inherit !important;
+}
+ 
+#outer #main p.status .rec:after,
+#outer #main .bookmark p.status .rec:after {
+  content: "rec" !important;
+  font-weight: 700 !important;
+}
+ 
+#outer #main p.status .private:after,
+#outer #main .bookmark p.status .private:after {
+  content: "private" !important;
+}
+ 
+#outer #main p.status .rec:after,
+#outer #main p.status .private:after,
+#outer #main .bookmark p.status .rec:after,
+#outer #main .bookmark p.status .private:after {
+  display: inline !important;
+  font-size: 10px !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase !important;
+  color: inherit !important;
+}
+ 
+#outer #main p.status,
+#outer #main .bookmark p.status {
+  height: auto !important;
+  overflow: visible !important;
+  margin-top: 0.35em !important;
+  margin-bottom: 0.2em !important;
+}
