@@ -1055,6 +1055,14 @@ fieldset dl dl,
   box-sizing: border-box !important;
 }
 
+#stat_chart,
+#outer #main.stats-index > .navigation.actions,
+#outer #main.stats-index > .module.actions,
+#outer #main.stats-index ol.year.actions,
+#outer #main.stats-index h3.heading {
+  display: none !important;
+}
+
 #outer #main.stats-index dl.statistics {
   display: grid !important;
   grid-template-columns: auto 1fr !important;
@@ -1339,29 +1347,6 @@ fieldset dl dl,
   overflow: visible !important;
   font-size: 0 !important;
   margin-right: 0.4em !important;
-}
-
-#outer #main .bookmark p.status .private ~ .text,
-#outer #main .bookmark p.status .rec ~ .text,
-#outer #main .bookmark p.status .private .text,
-#outer #main .bookmark p.status .rec .text {
-  position: static !important;
-  width: auto !important;
-  height: auto !important;
-  clip: auto !important;
-  overflow: visible !important;
-  display: inline !important;
-  font-family: "Gill Sans", "Gill Sans MT", Futura, Calibri, sans-serif !important;
-  text-transform: uppercase !important;
-  letter-spacing: 0.14em !important;
-  font-size: 10px !important;
-  color: rgba(26,11,2, 0.597) !important;
-}
-
-#outer #main .bookmark p.status .rec .text,
-#outer #main .bookmark p.status .rec ~ .text {
-  color: #1a0b02 !important;
-  font-weight: bold !important;
 }
 
 #outer #main .bookmark div.user,
@@ -4179,6 +4164,68 @@ select:focus,
 img[src*="lockblue"],
 img[src*="lockred"] {
   filter: brightness(0) !important;
+}
+
+#outer #main p.status .text,
+#outer #main .bookmark p.status .text,
+#outer #main .bookmark p.status span.text {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  font-size: 0 !important;
+}
+
+#outer #main p.status .rec,
+#outer #main p.status .private,
+#outer #main .bookmark p.status .rec,
+#outer #main .bookmark p.status .private {
+  display: inline-block !important;
+  width: auto !important;
+  height: auto !important;
+  min-width: 0 !important;
+  overflow: visible !important;
+  background: none !important;
+  background-image: none !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  text-indent: 0 !important;
+  margin: 0 0.9em 0 0 !important;
+  padding: 0 !important;
+  line-height: 1.2 !important;
+}
+
+#outer #main p.status .rec:after,
+#outer #main .bookmark p.status .rec:after {
+  content: "rec" !important;
+  display: inline !important;
+  font-family: "Gill Sans", "Gill Sans MT", Futura, Calibri, sans-serif !important;
+  font-size: 10px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase !important;
+  color: #1a0b02 !important;
+}
+
+#outer #main p.status .private:after,
+#outer #main .bookmark p.status .private:after {
+  content: "private" !important;
+  display: inline !important;
+  font-family: "Gill Sans", "Gill Sans MT", Futura, Calibri, sans-serif !important;
+  font-size: 10px !important;
+  font-weight: normal !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase !important;
+  color: rgba(26,11,2, 0.62) !important;
+}
+
+#outer #main .bookmark p.status,
+#outer #main p.status {
+  margin-top: 0.35em !important;
+  margin-bottom: 0.2em !important;
+  overflow: visible !important;
+  height: auto !important;
 }
 
 
