@@ -7556,7 +7556,7 @@ html {
 }
 
 #outer #main .blurb .required-tags .rating-teen:before {
-  background: url('https://example.com/karesansui-powder-veil.png')  ,
+  background: url('https://i.imgur.com/4Z1sywe.png')  ,
     radial-gradient(ellipse 92% 92% at 36% 30%, rgba(255,255,255,.50) 0%, rgba(255,255,255,.24) 28%, rgba(255,255,255,.08) 56%, rgba(255,255,255,0) 100%),
     radial-gradient(ellipse 100% 100% at 50% 50%, rgba(11,20,8,0) 30%, rgba(11,20,8,.055) 43%, rgba(11,20,8,.16) 52%),
     radial-gradient(ellipse 120% 120% at 70% 72%, rgba(11,20,8,.16) 0%, rgba(11,20,8,.09) 30%, rgba(11,20,8,.035) 58%, rgba(11,20,8,0) 100%),
@@ -7809,4 +7809,10 @@ html {
 #outer #header:after {
   width: 74px !important;
   margin-left: -37.0px !important;
+}
+
+#outer #stat_chart,
+#outer #main #stat_chart,
+#outer #main.stats-index #stat_chart {
+  filter: brightness(0) saturate(100%) invert(100.0%) sepia(99.0%) saturate(1426.6%) hue-rotate(39.6deg) brightness(51.5%) contrast(64.9%) !important;
 }
