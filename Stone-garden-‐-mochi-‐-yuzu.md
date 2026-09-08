@@ -7810,3 +7810,9 @@ html {
   width: 74px !important;
   margin-left: -37.0px !important;
 }
+
+#outer #stat_chart,
+#outer #main #stat_chart,
+#outer #main.stats-index #stat_chart {
+  filter: brightness(0) saturate(100%) invert(32.3%) sepia(12.8%) saturate(1207.3%) hue-rotate(14.5deg) brightness(145.9%) contrast(131.4%) !important;
+}
