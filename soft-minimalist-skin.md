@@ -1,3 +1,5 @@
+```css
+
 html {
   min-height: 100% !important;
   background: #FBF8F2 !important;
@@ -2502,20 +2504,41 @@ html body,
 }
 
 #outer #main p.status a,
-#outer #main p.status > span,
+#outer #main p.status span,
 #outer #main .bookmark p.status a,
-#outer #main .bookmark p.status > span {
+#outer #main .bookmark p.status span {
   display: inline !important;
   position: static !important;
+  float: none !important;
   background: none !important;
-  border: none !important;
+  background-image: none !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
   text-indent: 0 !important;
+  clip: auto !important;
   width: auto !important;
   height: auto !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  max-width: none !important;
+  max-height: none !important;
   overflow: visible !important;
   font-size: 0 !important;
-  margin: 0 18px 0 0 !important;
+  line-height: 1.4 !important;
+  vertical-align: baseline !important;
+  margin: 0 !important;
   padding: 0 !important;
+}
+
+#outer #main p.status > a,
+#outer #main .bookmark p.status > a {
+  margin: 0 18px 0 0 !important;
+}
+
+#outer #main p.status img,
+#outer #main .bookmark p.status img {
+  display: none !important;
 }
 
 #outer #main p.status .text,
@@ -3340,6 +3363,65 @@ html body,
   font-weight: 400 !important;
   letter-spacing: .3em !important;
   text-transform: lowercase !important;
+}
+
+#outer #main:has(> #inbox-filters) {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+}
+
+#outer #main:has(> #inbox-filters) > * {
+  order: 4 !important;
+}
+
+#outer #main:has(> #inbox-filters) > h2,
+#outer #main:has(> #inbox-filters) > h2.heading {
+  order: 1 !important;
+}
+
+#outer #main:has(> #inbox-filters) > ul.navigation,
+#outer #main:has(> #inbox-filters) > ul.navigation.actions,
+#outer #main:has(> #inbox-filters) > .navigation.actions.module {
+  order: 2 !important;
+}
+
+#outer #main:has(> #inbox-filters) > #inbox-filters {
+  order: 3 !important;
+}
+
+#outer #main:has(> #inbox-filters) ol.comment.index,
+#outer #main:has(> #inbox-filters) ol.thread {
+  margin-left: 0 !important;
+}
+
+#outer #main #inbox-filters fieldset {
+  border: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#outer #main #inbox-filters dl {
+  margin: 0 !important;
+}
+
+#outer #main #inbox-filters dd {
+  margin: 0 0 1em !important;
+}
+
+#outer #main #inbox-filters .submit.actions,
+#outer #main #inbox-filters p.submit,
+#outer #main #inbox-filters dd.submit {
+  margin: 0.4em 0 0 !important;
+  padding: 0 !important;
+  text-align: left !important;
+}
+
+#outer #main #inbox-filters input[type="submit"] {
+  display: inline-block !important;
+  width: auto !important;
+  margin: 0 !important;
+  text-align: left !important;
 }
 
 #outer #main #inbox-filters,
@@ -4201,13 +4283,16 @@ div.autocomplete.dropdown ul li.selected,
   text-transform: none !important;
   text-align: left !important;
   overflow-wrap: break-word !important;
-  max-width: 15em !important;
-  margin: 0 0 16px !important;
+  box-sizing: border-box !important;
+  max-width: 600px !important;
+  margin: 0 auto 16px !important;
   padding: 0 !important;
 }
 
 #outer #main #workskin > .preface > .byline,
 #outer #main #workskin .preface h3.byline {
+  box-sizing: border-box !important;
+  max-width: 600px !important;
   background: none !important;
   border: none !important;
   color: #767063 !important;
@@ -4218,7 +4303,7 @@ div.autocomplete.dropdown ul li.selected,
   letter-spacing: 0 !important;
   text-transform: none !important;
   text-align: left !important;
-  margin: 0 !important;
+  margin: 0 auto !important;
   padding: 0 !important;
 }
 
@@ -4234,7 +4319,7 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main #workskin .preface .module,
 #outer #main #workskin .afterword .module {
   display: grid !important;
-  grid-template-columns: 150px 1fr !important;
+  grid-template-columns: 1fr 600px 1fr !important;
   column-gap: 30px !important;
   align-items: start !important;
   border-top: 1px solid #E6DFD1 !important;
@@ -4248,6 +4333,7 @@ div.autocomplete.dropdown ul li.selected,
   background: transparent !important;
   border: none !important;
   color: #767063 !important;
+  text-align: right !important;
   margin: 0 !important;
   padding: 0 !important;
 }
@@ -4260,7 +4346,7 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main #workskin .afterword .module > ul {
   grid-column: 2 !important;
   box-sizing: border-box !important;
-  max-width: 600px !important;
+  max-width: none !important;
   background: transparent !important;
   border: none !important;
   color: #3A362E !important;
@@ -4299,7 +4385,7 @@ div.autocomplete.dropdown ul li.selected,
   text-align: left !important;
   overflow-wrap: anywhere !important;
   max-width: 600px !important;
-  margin: 54px 0 28px 150px !important;
+  margin: 54px auto 28px !important;
   padding: 14px 0 0 !important;
 }
 
@@ -4325,7 +4411,7 @@ div.autocomplete.dropdown ul li.selected,
   max-width: 600px !important;
   background: transparent !important;
   border: none !important;
-  margin: 0 0 10px 150px !important;
+  margin: 0 auto 10px !important;
   padding: 0 !important;
 }
 
@@ -4353,7 +4439,7 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main #workskin div.userstuff[role="article"] {
   box-sizing: border-box !important;
   max-width: 600px !important;
-  margin: 0 0 0 150px !important;
+  margin: 0 auto !important;
 }
 
 #outer #main #workskin .userstuff p {
@@ -4540,7 +4626,7 @@ div.autocomplete.dropdown ul li.selected,
   line-height: 1.8 !important;
   min-height: 0 !important;
   max-width: 600px !important;
-  margin: 0 0 26px 150px !important;
+  margin: 0 auto 26px !important;
   padding: 0 !important;
 }
 
@@ -4590,8 +4676,16 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main ol.comment.index {
   box-sizing: border-box !important;
   max-width: 600px !important;
-  margin: 0 0 0 150px !important;
+  margin: 0 auto !important;
   padding: 0 !important;
+}
+
+#outer #main #feedback > ul.actions,
+#outer #main .feedback > ul.actions {
+  box-sizing: border-box !important;
+  max-width: 600px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
 }
 
 #outer #main #comments_placeholder,
@@ -4682,8 +4776,9 @@ div.autocomplete.dropdown ul li.selected,
   justify-content: center !important;
   float: left !important;
   box-sizing: border-box !important;
-  width: 48px !important;
-  height: 48px !important;
+  flex: 0 0 auto !important;
+  width: 46px !important;
+  height: 46px !important;
   overflow: hidden !important;
   background: transparent !important;
   border: 1px solid #E6DFD1 !important;
@@ -4692,13 +4787,17 @@ div.autocomplete.dropdown ul li.selected,
 }
 
 #outer #main li.comment .icon img,
+#outer #main div.comment .icon img,
 #outer #main .inbox .icon img {
   display: block !important;
-  width: auto !important;
+  width: 100% !important;
   height: auto !important;
-  max-width: 100% !important;
-  max-height: 100% !important;
+  min-width: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
   border: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
 }
 
 #outer #main li.comment blockquote.userstuff,
@@ -4809,7 +4908,7 @@ div.autocomplete.dropdown ul li.selected,
   border: 0 !important;
   border-top: 1px solid #C9BFAC !important;
   border-radius: 0 !important;
-  margin: 30px 0 30px 150px !important;
+  margin: 30px auto !important;
   padding: 16px 0 0 !important;
 }
 
@@ -6088,9 +6187,23 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main li.blurb > ul.meta.tags,
 #outer #main li.blurb > dl.stats,
 #outer #main li.blurb > ul.series,
-#outer #main li.blurb > h6.meta.heading {
+#outer #main li.blurb > h6.meta.heading,
+#outer #main li.blurb > .user,
+#outer #main li.blurb > .user.module,
+#outer #main .bookmark div.user,
+#outer #main .bookmark div.user.module,
+#outer #main li.blurb > .header,
+#outer #main li.blurb > .header.module,
+#outer #main li.blurb h5.fandoms,
+#outer #main li.blurb > .header h4.heading {
   box-sizing: border-box !important;
   max-width: 530px !important;
+}
+
+#outer #main li.blurb .user.module blockquote.userstuff,
+#outer #main .bookmark .user blockquote.userstuff,
+#outer #main li.blurb .user.module ul.meta {
+  max-width: 100% !important;
 }
 
 #outer #main li.blurb > blockquote.summary {
