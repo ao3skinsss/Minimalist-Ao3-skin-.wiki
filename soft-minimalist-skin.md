@@ -1875,11 +1875,11 @@ html body,
 #outer #main li.blurb:nth-of-type(even),
 #outer #main ul.series.index li.blurb,
 #outer #main li.series.blurb {
-  display: flow-root !important;
   position: relative !important;
   box-sizing: border-box !important;
   max-width: 100% !important;
   overflow: visible !important;
+  list-style: none !important;
   background: transparent !important;
   background-image: none !important;
   border: none !important;
@@ -4699,10 +4699,10 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main li.comment,
 #outer #main div.comment,
 #outer #main .inbox li.comment {
-  display: block !important;
   box-sizing: border-box !important;
   max-width: 100% !important;
   overflow: hidden !important;
+  list-style: none !important;
   background: transparent !important;
   background-image: none !important;
   border: none !important;
@@ -6484,15 +6484,14 @@ div.autocomplete.dropdown ul li.selected,
 
 html {
   min-height: 100% !important;
-  color-scheme: dark !important;
-  background: #16140F !important;
+  background: #FBF8F2 !important;
   background-image: none !important;
 }
 
 body {
-  background: #16140F !important;
+  background: #FBF8F2 !important;
   background-image: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 14px !important;
   line-height: 1.9 !important;
@@ -6502,13 +6501,6 @@ html,
 body {
   overflow-x: hidden !important;
   max-width: 100% !important;
-}
-
-#outer ::placeholder,
-#outer input::placeholder,
-#outer textarea::placeholder {
-  color: #9C9484 !important;
-  opacity: 1 !important;
 }
 
 #outer,
@@ -6585,7 +6577,7 @@ body {
 #outer .system,
 #outer .own {
   background-color: transparent !important;
-  border-color: #3E3A31 !important;
+  border-color: #E6DFD1 !important;
 }
 
 #outer #main .index li:nth-of-type(odd):not(.blurb),
@@ -6626,8 +6618,8 @@ body {
 }
 
 ::selection {
-  background: #C6A06A !important;
-  color: #16140F !important;
+  background: #8A6A48 !important;
+  color: #FBF8F2 !important;
 }
 
 a:focus-visible,
@@ -6637,7 +6629,7 @@ select:focus-visible,
 textarea:focus-visible,
 summary:focus-visible,
 [tabindex]:focus-visible {
-  outline: 2px solid #C6A06A !important;
+  outline: 2px solid #8A6A48 !important;
   outline-offset: 2px !important;
 }
 
@@ -6750,7 +6742,7 @@ html body,
 #outer a:visited,
 #outer #main a,
 #outer #main a:visited {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   text-decoration: none !important;
   border-bottom: none !important;
 }
@@ -6759,7 +6751,7 @@ html body,
 #outer a:focus,
 #outer #main a:hover,
 #outer #main a:focus {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   text-decoration: underline !important;
   background: transparent !important;
 }
@@ -6771,7 +6763,7 @@ html body,
 #outer h5,
 #outer h6,
 #outer .heading {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
 }
 
 #outer #header ul.primary > li > a,
@@ -6871,9 +6863,9 @@ html body,
   align-items: baseline !important;
   background: transparent !important;
   background-image: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   border: none !important;
-  border-bottom: 1px solid #565043 !important;
+  border-bottom: 1px solid #C9BFAC !important;
   margin: 0 !important;
   padding: 30px 0 0 !important;
 }
@@ -6932,7 +6924,7 @@ html body,
   display: inline-block !important;
   background: none !important;
   background-image: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   text-indent: 0 !important;
   width: auto !important;
   height: auto !important;
@@ -6948,7 +6940,7 @@ html body,
 }
 
 #outer #header h1.heading a:hover {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   text-decoration: none !important;
 }
 
@@ -6993,7 +6985,7 @@ html body,
   display: inline !important;
   background: transparent !important;
   border: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   text-decoration: none !important;
   padding: 0 !important;
 }
@@ -7001,7 +6993,7 @@ html body,
 #outer #header ul.user > li > a:hover,
 #outer #header #greeting a:hover,
 #outer #header #login a:hover {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   background: transparent !important;
 }
 
@@ -7040,7 +7032,7 @@ html body,
   background: none !important;
   border: none !important;
   border-bottom: 2px solid transparent !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   text-decoration: none !important;
   padding: 3px 0 !important;
 }
@@ -7050,8 +7042,8 @@ html body,
 #outer #header .primary .dropdown:hover > a,
 #outer #header .primary .open > a {
   background: transparent !important;
-  color: #C6A06A !important;
-  border-bottom-color: #C6A06A !important;
+  color: #8A6A48 !important;
+  border-bottom-color: #8A6A48 !important;
   text-decoration: none !important;
 }
 
@@ -7109,8 +7101,8 @@ html body,
   background: transparent !important;
   background-image: none !important;
   border: none !important;
-  border-bottom: 1px solid #565043 !important;
-  color: #E8E2D4 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -7125,7 +7117,7 @@ html body,
 #outer #header input#site_search:focus {
   background: transparent !important;
   border: none !important;
-  border-bottom: 1px solid #C6A06A !important;
+  border-bottom: 1px solid #8A6A48 !important;
   outline: none !important;
 }
 
@@ -7144,7 +7136,7 @@ html body,
   background: transparent !important;
   background-image: none !important;
   border: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -7159,7 +7151,7 @@ html body,
 #outer #header .search .button:hover {
   background: transparent !important;
   border: none !important;
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
 }
 
 #outer #header li.dropdown,
@@ -7190,9 +7182,9 @@ html body,
   padding: 0 !important;
   overflow: visible !important;
   z-index: 200 !important;
-  background: #221F18 !important;
+  background: #FFFDF9 !important;
   background-image: none !important;
-  border: 1px solid #565043 !important;
+  border: 1px solid #C9BFAC !important;
   text-align: left !important;
 }
 
@@ -7213,7 +7205,7 @@ html body,
   max-height: none !important;
   background: transparent !important;
   border: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
   margin: 0 !important;
   padding: 0 !important;
 }
@@ -7232,7 +7224,7 @@ html body,
   background: transparent !important;
   background-image: none !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -7248,8 +7240,8 @@ html body,
 #outer #header .menu a:focus,
 #outer #header ul.menu a:hover,
 #outer #header ul.menu a:focus {
-  background: #C6A06A !important;
-  color: #16140F !important;
+  background: #3A362E !important;
+  color: #FBF8F2 !important;
   text-decoration: none !important;
 }
 
@@ -7272,11 +7264,11 @@ html body,
   padding: 0 !important;
   background: transparent !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
 }
 
 #outer #header #small_login label {
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -7292,8 +7284,8 @@ html body,
   width: 100% !important;
   background: transparent !important;
   border: 0 !important;
-  border-bottom: 1px solid #565043 !important;
-  color: #E8E2D4 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
+  color: #3A362E !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 14px !important;
   padding: 6px 0 !important;
@@ -7303,8 +7295,8 @@ html body,
   appearance: none !important;
   -webkit-appearance: none !important;
   background: transparent !important;
-  border: 1px solid #565043 !important;
-  color: #E8E2D4 !important;
+  border: 1px solid #C9BFAC !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -7315,9 +7307,9 @@ html body,
 }
 
 #outer #header #small_login input[type="submit"]:hover {
-  background: #C6A06A !important;
-  border-color: #C6A06A !important;
-  color: #16140F !important;
+  background: #8A6A48 !important;
+  border-color: #8A6A48 !important;
+  color: #FBF8F2 !important;
 }
 
 #outer #header h2.collections,
@@ -7326,7 +7318,7 @@ html body,
   flex: 0 0 100% !important;
   display: block !important;
   background: transparent !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 18px !important;
   font-weight: 400 !important;
@@ -7339,7 +7331,7 @@ html body,
 }
 
 #outer #header h2.collections a {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
 }
 
 #outer #header .donate,
@@ -7354,8 +7346,8 @@ html body,
   background: transparent !important;
   background-image: none !important;
   border: none !important;
-  border-top: 1px solid #3E3A31 !important;
-  color: #E8E2D4 !important;
+  border-top: 1px solid #E6DFD1 !important;
+  color: #3A362E !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 13px !important;
   margin: 0 0 14px !important;
@@ -7364,7 +7356,7 @@ html body,
 
 #outer #admin-banner a,
 #outer .admin-banner a {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   text-decoration: underline !important;
 }
 
@@ -7387,7 +7379,7 @@ html body,
   background-image: none !important;
   border-width: 0 0 1px !important;
   border-style: solid !important;
-  border-color: #3E3A31 !important;
+  border-color: #E6DFD1 !important;
   margin: 24px 0 0 !important;
   padding: 6px 0 12px !important;
 }
@@ -7440,7 +7432,7 @@ html body,
   background: transparent !important;
   background-image: none !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -7456,7 +7448,7 @@ html body,
 #outer #dashboard a:hover,
 #outer #dashboard a:focus,
 #outer #dashboard .actions a:hover {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   text-decoration: none !important;
 }
 
@@ -7465,7 +7457,7 @@ html body,
 #outer #dashboard li.current,
 #outer #dashboard ul.navigation.actions > li.current,
 #outer #dashboard ul.actions > li.current {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
 }
 
 #outer #dashboard .current a,
@@ -7488,7 +7480,7 @@ html body,
   flex: 0 0 100% !important;
   background: transparent !important;
   border: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   margin: 12px 0 5px !important;
   padding: 0 !important;
 }
@@ -7509,9 +7501,9 @@ html body,
   height: auto !important;
   min-height: 0 !important;
   max-height: none !important;
-  background: #221F18 !important;
+  background: #FFFDF9 !important;
   background-image: none !important;
-  border: 1px solid #565043 !important;
+  border: 1px solid #C9BFAC !important;
   margin: 0 !important;
   padding: 0 !important;
   text-align: left !important;
@@ -7521,7 +7513,7 @@ html body,
 #outer #dashboard ul.menu li,
 #outer #dashboard li ul li {
   border: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
   margin: 0 !important;
   padding: 0 !important;
 }
@@ -7537,7 +7529,7 @@ html body,
   display: block !important;
   background: transparent !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -7549,8 +7541,8 @@ html body,
 #outer #dashboard ul.secondary a:hover,
 #outer #dashboard ul.menu a:hover,
 #outer #dashboard li ul a:hover {
-  background: #C6A06A !important;
-  color: #16140F !important;
+  background: #3A362E !important;
+  color: #FBF8F2 !important;
 }
 
 #outer #main h2.heading,
@@ -7561,7 +7553,7 @@ html body,
   background: transparent !important;
   background-image: none !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
 }
 
 #outer #main > h2.heading:not(.landmark),
@@ -7571,7 +7563,7 @@ html body,
   clear: both !important;
   float: none !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 34px !important;
   font-weight: 400 !important;
@@ -7602,7 +7594,7 @@ html body,
 }
 
 #outer #main h2.heading a:hover {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
 }
 
 #outer #main > h3.heading,
@@ -7613,7 +7605,7 @@ html body,
   font-weight: 400 !important;
   letter-spacing: .02em !important;
   text-transform: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
   margin: 2em 0 1em !important;
   padding-bottom: 0.4em !important;
 }
@@ -7688,7 +7680,7 @@ html body,
 #outer #main > .navigation.actions.module > ul.navigation.actions {
   margin: 0 0 26px !important;
   padding: 0 0 12px !important;
-  border-bottom: 1px solid #3E3A31 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
 }
 
 #outer #main > .navigation.actions.module {
@@ -7743,7 +7735,7 @@ html body,
   border: 0 !important;
   border-bottom: 2px solid transparent !important;
   border-radius: 0 !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -7769,8 +7761,8 @@ html body,
 #outer #main .narrow-shown a:hover,
 #outer #main a#go_to_filters:hover {
   background: transparent !important;
-  color: #C6A06A !important;
-  border-bottom-color: #C6A06A !important;
+  color: #8A6A48 !important;
+  border-bottom-color: #8A6A48 !important;
   text-decoration: none !important;
 }
 
@@ -7796,9 +7788,9 @@ html body,
   background: transparent !important;
   background-image: none !important;
   border: 0 !important;
-  border-bottom: 2px solid #C6A06A !important;
+  border-bottom: 2px solid #8A6A48 !important;
   border-radius: 0 !important;
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -7852,9 +7844,9 @@ html body,
   overflow: visible !important;
   background: transparent !important;
   background-image: none !important;
-  border: 1px solid #565043 !important;
+  border: 1px solid #C9BFAC !important;
   border-radius: 0 !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -7878,9 +7870,9 @@ html body,
 #outer #main input#kudo_submit:hover,
 #outer #main .actions input[type="submit"]:hover,
 #outer #main .actions input[type="button"]:hover {
-  background: #C6A06A !important;
-  border-color: #C6A06A !important;
-  color: #16140F !important;
+  background: #8A6A48 !important;
+  border-color: #8A6A48 !important;
+  color: #FBF8F2 !important;
 }
 
 #outer #main ul.actions:not(.submit) button,
@@ -7908,7 +7900,7 @@ html body,
   background: transparent !important;
   border: 0 !important;
   border-bottom: 2px solid transparent !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   padding: 3px 0 !important;
 }
 
@@ -7929,8 +7921,8 @@ html body,
 #outer #main .inbox ul.actions input[type="submit"]:hover,
 #outer #main button.expander:hover {
   background: transparent !important;
-  color: #C6A06A !important;
-  border-bottom-color: #C6A06A !important;
+  color: #8A6A48 !important;
+  border-bottom-color: #8A6A48 !important;
 }
 
 #outer #main button:disabled,
@@ -7947,7 +7939,7 @@ html body,
   background: transparent !important;
   border: 0 !important;
   border-bottom: 2px solid transparent !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -7979,9 +7971,9 @@ html body,
   height: auto !important;
   min-height: 0 !important;
   max-height: none !important;
-  background: #221F18 !important;
+  background: #FFFDF9 !important;
   background-image: none !important;
-  border: 1px solid #565043 !important;
+  border: 1px solid #C9BFAC !important;
   border-radius: 0 !important;
   margin: 0 !important;
   padding: 0 !important;
@@ -8035,7 +8027,7 @@ html body,
   display: block !important;
   background: transparent !important;
   border: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -8061,7 +8053,7 @@ html body,
   max-width: 100% !important;
   background: transparent !important;
   border: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
   margin: 0 !important;
   padding: 0 !important;
   text-align: left !important;
@@ -8096,7 +8088,7 @@ html body,
   background-image: none !important;
   border: none !important;
   border-radius: 0 !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -8116,8 +8108,8 @@ html body,
 #outer #main ul.menu li a:hover,
 #outer #main .navigation.actions .expandable a:hover,
 #outer #main .actions .expandable a:hover {
-  background: #C6A06A !important;
-  color: #16140F !important;
+  background: #3A362E !important;
+  color: #FBF8F2 !important;
   transform: none !important;
 }
 
@@ -8209,7 +8201,7 @@ html body,
   background-image: none !important;
   border: 0 !important;
   border-bottom: 2px solid transparent !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -8226,8 +8218,8 @@ html body,
 
 #outer #main #leave_filters:hover,
 #outer #main a#leave_filters:hover {
-  color: #C6A06A !important;
-  border-bottom-color: #C6A06A !important;
+  color: #8A6A48 !important;
+  border-bottom-color: #8A6A48 !important;
 }
 
 #outer #main .pagination,
@@ -8244,7 +8236,7 @@ html body,
   justify-content: flex-start !important;
   background: transparent !important;
   border: none !important;
-  border-top: 1px solid #565043 !important;
+  border-top: 1px solid #C9BFAC !important;
   list-style: none !important;
   margin: 26px 0 0 !important;
   padding: 18px 0 0 !important;
@@ -8280,19 +8272,19 @@ html body,
   letter-spacing: .02em !important;
   line-height: 1.1 !important;
   text-transform: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   margin: 0 20px 6px 0 !important;
   padding: 0 !important;
 }
 
 #outer #main .pagination a:hover {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   border-bottom-color: transparent !important;
 }
 
 #outer #main .pagination .current,
 #outer #main ol.pagination > li.current {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   border-bottom-color: transparent !important;
 }
 
@@ -8306,7 +8298,7 @@ html body,
   letter-spacing: .3em !important;
   text-transform: lowercase !important;
   line-height: 1.4 !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
 }
 
 #outer #main .pagination li.previous,
@@ -8373,13 +8365,13 @@ html body,
   background: transparent !important;
   background-image: none !important;
   border: none !important;
-  border-top: 1px solid #3E3A31 !important;
+  border-top: 1px solid #E6DFD1 !important;
   margin: 0 !important;
   padding: 52px 0 56px !important;
 }
 
 #outer #main .index > li.blurb:first-child {
-  border-top: 1px solid #565043 !important;
+  border-top: 1px solid #C9BFAC !important;
 }
 
 #outer #main li.blurb:after {
@@ -8398,7 +8390,7 @@ html body,
 
 #outer #main li.blurb.draft,
 #outer #main li.draft {
-  border-top-color: #C6A06A !important;
+  border-top-color: #8A6A48 !important;
 }
 
 #outer #main li.blurb > .header,
@@ -8433,7 +8425,7 @@ html body,
   height: auto !important;
   background: none !important;
   border: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   text-align: left !important;
   margin: 0 0 12px !important;
   padding: 0 !important;
@@ -8476,7 +8468,7 @@ html body,
   line-height: 1.4 !important;
   letter-spacing: .005em !important;
   text-transform: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   max-width: 18em !important;
   overflow-wrap: anywhere !important;
   word-break: normal !important;
@@ -8485,12 +8477,12 @@ html body,
 }
 
 #outer #main .blurb > .header h4.heading a:first-of-type:hover {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   text-decoration: none !important;
 }
 
 #outer #main .blurb > .header h4.heading a:first-of-type:visited {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
 }
 
 #outer #main .blurb h4.heading a[rel="author"],
@@ -8502,7 +8494,7 @@ html body,
   font-weight: 400 !important;
   letter-spacing: 0 !important;
   text-transform: none !important;
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   margin: 0 !important;
 }
 
@@ -8512,7 +8504,7 @@ html body,
 
 #outer #main li.blurb > .header h4.heading,
 #outer #main .blurb h4.heading {
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 12px !important;
   font-weight: 400 !important;
@@ -8525,7 +8517,7 @@ html body,
 #outer #main .blurb h5.fandoms {
   background: transparent !important;
   border: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 12px !important;
   font-weight: 400 !important;
@@ -8542,7 +8534,7 @@ html body,
 
 #outer #main .blurb h5.fandoms a,
 #outer #main .blurb h5.fandoms a.tag {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 12px !important;
   font-weight: 400 !important;
@@ -8551,7 +8543,7 @@ html body,
 }
 
 #outer #main .blurb h5.fandoms a:hover {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   text-decoration: underline !important;
 }
 
@@ -8629,7 +8621,7 @@ html body,
 
 #outer #main .blurb .required-tags li > a > span {
   display: block !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -8728,7 +8720,7 @@ html body,
 
 #outer #main .blurb .required-tags .rating-explicit,
 #outer #main .blurb .required-tags .warning-yes {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
 }
 
 #outer #main .blurb ul.required-tags li:has(.rating-notrated),
@@ -8739,7 +8731,7 @@ html body,
 }
 
 #outer #main .blurb .required-tags li a:hover span {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
 }
 
 #outer a.tag,
@@ -8764,7 +8756,7 @@ html body,
   border: none !important;
   list-style: none !important;
   overflow-wrap: anywhere !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 12.5px !important;
   line-height: 2.0 !important;
@@ -8796,7 +8788,7 @@ html body,
 #outer #main .blurb .tags a.tag,
 #outer #main ul.tags.commas a.tag,
 #outer #main .blurb .tags li.warnings strong {
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 12.5px !important;
   font-weight: 400 !important;
@@ -8806,21 +8798,21 @@ html body,
 
 #outer #main .blurb .tags li.relationships a,
 #outer #main .blurb .tags li.relationships a.tag {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-weight: 700 !important;
 }
 
 #outer #main .blurb .tags li.warnings a,
 #outer #main .blurb .tags li.warnings a.tag,
 #outer #main .blurb .tags li.warnings strong {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-weight: 400 !important;
 }
 
 #outer #main .blurb .tags a:hover,
 #outer #main .blurb .tags a.tag:hover,
 #outer li:hover > a.tag {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   text-decoration: underline !important;
   background: transparent !important;
   outline: none !important;
@@ -8833,7 +8825,7 @@ html body,
 #outer #main li.blurb > blockquote.summary {
   background: transparent !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 15.5px !important;
   font-style: normal !important;
@@ -8868,7 +8860,7 @@ html body,
   clear: both !important;
   width: auto !important;
   background: transparent !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   text-align: left !important;
   overflow-wrap: break-word !important;
   margin: 16px 0 0 !important;
@@ -8889,13 +8881,13 @@ html body,
 }
 
 #outer #main .blurb dl.stats dt {
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-weight: 400 !important;
   margin: 0 5px 4px 0 !important;
 }
 
 #outer #main .blurb dl.stats dd {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-weight: 700 !important;
   margin: 0 20px 4px 0 !important;
 }
@@ -8906,7 +8898,7 @@ html body,
 
 #outer #main .blurb dl.stats dd.kudos,
 #outer #main .blurb dl.stats dd.kudos a {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
 }
 
 #outer #main .blurb dl.stats dt.language,
@@ -8915,7 +8907,7 @@ html body,
 }
 
 #outer #main .blurb dl.stats dd a:hover {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   text-decoration: underline !important;
 }
 
@@ -8947,7 +8939,7 @@ html body,
   background: transparent !important;
   border: none !important;
   list-style: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 12.5px !important;
   letter-spacing: 0 !important;
@@ -8966,11 +8958,11 @@ html body,
 
 #outer #main li.blurb > ul.series li + li:before {
   content: " · " !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
 }
 
 #outer #main li.blurb > ul.series a {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-weight: 700 !important;
 }
 
@@ -9039,7 +9031,7 @@ html body,
   height: auto !important;
   clip: auto !important;
   overflow: visible !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -9049,7 +9041,7 @@ html body,
 
 #outer #main p.status .rec .text,
 #outer #main .bookmark p.status .rec .text {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
 }
 
 #outer #main p.status span.count,
@@ -9072,7 +9064,7 @@ html body,
   background: transparent !important;
   background-image: none !important;
   border: none !important;
-  border-top: 1px solid #3E3A31 !important;
+  border-top: 1px solid #E6DFD1 !important;
   margin: 16px 0 0 !important;
   padding: 14px 0 0 !important;
 }
@@ -9082,7 +9074,7 @@ html body,
 #outer #main li.blurb .user.module .byline.heading {
   background: transparent !important;
   border: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 12px !important;
   font-weight: 400 !important;
@@ -9095,7 +9087,7 @@ html body,
 
 #outer #main .bookmark .user .byline a,
 #outer #main li.blurb .user.module h5.byline a {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   font-weight: 400 !important;
 }
 
@@ -9111,7 +9103,7 @@ html body,
   height: auto !important;
   background: none !important;
   border: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   text-align: left !important;
   margin: 4px 0 0 !important;
   padding: 0 !important;
@@ -9164,7 +9156,7 @@ html body,
   display: block !important;
   background: transparent !important;
   border: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   margin: 14px 0 4px !important;
   padding: 0 !important;
 }
@@ -9188,10 +9180,10 @@ html body,
   float: none !important;
   box-sizing: border-box !important;
   max-width: 100% !important;
-  background: #221F18 !important;
-  border: 1px solid #3E3A31 !important;
-  border-top: 1px solid #565043 !important;
-  color: #E8E2D4 !important;
+  background: #FFFDF9 !important;
+  border: 1px solid #E6DFD1 !important;
+  border-top: 1px solid #C9BFAC !important;
+  color: #3A362E !important;
   margin: 16px 0 !important;
   padding: 16px 18px !important;
 }
@@ -9218,7 +9210,7 @@ html body,
   width: 48px !important;
   height: 48px !important;
   overflow: hidden !important;
-  border: 1px solid #3E3A31 !important;
+  border: 1px solid #E6DFD1 !important;
   margin: 0 !important;
   padding: 0 !important;
 }
@@ -9249,7 +9241,7 @@ html body,
 #outer #main li.user.blurb .header .heading a,
 #outer #main li.collection.blurb .header .heading a {
   font-size: 1em !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
 }
 
 #outer #main li.user.short.blurb,
@@ -9260,7 +9252,7 @@ html body,
   overflow: visible !important;
   background: transparent !important;
   border: none !important;
-  border-top: 1px solid #3E3A31 !important;
+  border-top: 1px solid #E6DFD1 !important;
   min-height: 0 !important;
   margin: 0 !important;
   padding: 14px 0 !important;
@@ -9285,7 +9277,7 @@ html body,
 
 #outer #main li.user.short.blurb .header.module h5.byline {
   order: 2 !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 12px !important;
   font-weight: 400 !important;
@@ -9310,7 +9302,7 @@ html body,
   height: auto !important;
   background: none !important;
   border: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   text-align: left !important;
   white-space: normal !important;
   margin: 6px 0 0 !important;
@@ -9338,7 +9330,7 @@ html body,
   max-width: 100% !important;
   overflow: visible !important;
   background: transparent !important;
-  border: 1px solid #3E3A31 !important;
+  border: 1px solid #E6DFD1 !important;
   margin: 0 0 1em !important;
   padding: 0 !important;
 }
@@ -9406,7 +9398,7 @@ html body,
   width: auto !important;
   background: transparent !important;
   border: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
   min-height: 64px !important;
   margin: 0 0 1.8em !important;
   padding: 0 0 1.3em !important;
@@ -9420,7 +9412,7 @@ html body,
   width: 64px !important;
   height: 64px !important;
   overflow: hidden !important;
-  border: 1px solid #3E3A31 !important;
+  border: 1px solid #E6DFD1 !important;
   margin: 0 !important;
   padding: 0 !important;
 }
@@ -9454,7 +9446,7 @@ html body,
   width: auto !important;
   background: transparent !important;
   border: 0 !important;
-  border-top: 1px solid #565043 !important;
+  border-top: 1px solid #C9BFAC !important;
   margin: 0 0 1.8em !important;
   padding: 14px 0 16px !important;
 }
@@ -9464,8 +9456,8 @@ html body,
   background: none !important;
   background-image: none !important;
   border: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
-  color: #E8E2D4 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 18px !important;
   font-weight: 400 !important;
@@ -9476,7 +9468,7 @@ html body,
 }
 
 #outer #main .listbox .heading a {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
 }
 
 #outer #main .listbox .index,
@@ -9498,7 +9490,7 @@ html body,
 }
 
 #outer #main .listbox .index li a:hover {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   text-decoration: underline !important;
 }
 
@@ -9524,14 +9516,14 @@ html body,
 }
 
 #outer #main dl.index dt {
-  color: #9C9484 !important;
+  color: #767063 !important;
   margin-top: 0.9em !important;
 }
 
 #outer #main dl.index dd {
   background: transparent !important;
   border: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
   margin: 0.2em 0 0.7em !important;
   padding: 0 0 0.7em !important;
 }
@@ -9543,12 +9535,12 @@ html body,
 #outer #main form.filters {
   box-sizing: border-box !important;
   max-width: 100% !important;
-  background: #16140F !important;
+  background: #FBF8F2 !important;
   background-image: none !important;
   border: 0 !important;
-  border-top: 1px solid #565043 !important;
+  border-top: 1px solid #C9BFAC !important;
   border-radius: 0 !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   z-index: 90 !important;
   margin: 0 0 2em !important;
   padding: 16px 14px 18px !important;
@@ -9558,7 +9550,7 @@ html body,
 #outer #main .filters #bookmark-filters,
 #outer #main .filters form,
 #outer #main.filtered .filters form {
-  background: #16140F !important;
+  background: #FBF8F2 !important;
   border: none !important;
   margin: 0 !important;
   padding: 0 !important;
@@ -9591,7 +9583,7 @@ html body,
   background: transparent !important;
   background-image: none !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
 }
 
 #outer #main .filters fieldset,
@@ -9599,7 +9591,7 @@ html body,
 #outer #main #bookmark-filters fieldset {
   background: transparent !important;
   border: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
   margin: 0 0 1.2em !important;
   padding: 0 0 1em !important;
 }
@@ -9615,7 +9607,7 @@ html body,
 #outer #main #bookmark-filters .heading,
 #outer #main #bookmark-filters legend {
   display: block !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   margin: 0 0 0.9em !important;
   padding: 0 !important;
 }
@@ -9672,7 +9664,7 @@ html body,
 #outer #main .filters dt.language label,
 #outer #main .filters dl.range dt label {
   display: block !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -9685,7 +9677,7 @@ html body,
 #outer #main #inbox-filters label,
 #outer #main #work-filters label,
 #outer #main #bookmark-filters label {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 12.5px !important;
   line-height: 1.8 !important;
@@ -9698,7 +9690,7 @@ html body,
 #outer #main #work-filters .count,
 #outer #main .count,
 #outer #main span.count {
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 11.5px !important;
 }
@@ -9729,13 +9721,13 @@ html body,
 #outer #main #work-filters a,
 #outer #main #bookmark-filters a,
 #outer #main #inbox-filters a {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
 }
 
 #outer #main .filters a:hover,
 #outer #main #work-filters a:hover,
 #outer #main #bookmark-filters a:hover {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   text-decoration: underline !important;
   background: transparent !important;
 }
@@ -9743,7 +9735,7 @@ html body,
 #outer #main .filters dt.heading,
 #outer #main #work-filters dt.heading,
 #outer #main #bookmark-filters dt.heading {
-  border-bottom: 1px solid #3E3A31 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
   margin: 18px 0 6px !important;
   padding: 0 0 5px !important;
 }
@@ -9769,7 +9761,7 @@ html body,
   background: none !important;
   background-image: none !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -9783,7 +9775,7 @@ html body,
 #outer #main .filters .expander:after,
 #outer #main .filters dt.filter-toggle:after {
   content: " +" !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
 }
 
 #outer #main .filters .expanded:after,
@@ -9793,13 +9785,13 @@ html body,
 
 #outer #main .filters .expander:hover,
 #outer #main .filters dt.filter-toggle:hover {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
 }
 
 #outer #main .filters dd.expandable,
 #outer #main #work-filters dd.expandable,
 #outer #main #bookmark-filters dd.expandable {
-  border-bottom: 1px solid #3E3A31 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
   margin: 0 0 8px !important;
   padding: 0 0 8px !important;
 }
@@ -9847,7 +9839,7 @@ html body,
 
 #outer #main .filters p.footnote a,
 #outer #main #work-filters p.footnote a {
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -9918,7 +9910,7 @@ html body,
 #outer #main .inbox .filters {
   background: transparent !important;
   border: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
   margin: 0 0 1.5em !important;
   padding: 0 0 1em !important;
 }
@@ -9978,7 +9970,7 @@ html body,
   box-sizing: border-box !important;
   width: 100% !important;
   max-width: none !important;
-  border-top: 1px solid #565043 !important;
+  border-top: 1px solid #C9BFAC !important;
   margin: 0 0 2.4em !important;
   padding: 1.3em 0 0 !important;
 }
@@ -9986,7 +9978,7 @@ html body,
 #outer #main form.post fieldset fieldset,
 #outer #main form.verbose fieldset fieldset {
   border-top: none !important;
-  border-left: 3px solid #3E3A31 !important;
+  border-left: 3px solid #E6DFD1 !important;
   margin: 0.9em 0 0.7em !important;
   padding: 0.4em 0 0.2em 1.3em !important;
 }
@@ -9996,7 +9988,7 @@ html body,
   background: transparent !important;
   background-image: none !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 18px !important;
   font-weight: 400 !important;
@@ -10052,7 +10044,7 @@ html body,
 
 #outer #main form:not(.filters) dl dt:not(.landmark):not(.heading),
 #outer #main form:not(.filters) dl dt:not(.landmark):not(.heading) label {
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -10067,14 +10059,14 @@ html body,
 }
 
 #outer #main form dl dd {
-  border-color: #3E3A31 !important;
+  border-color: #E6DFD1 !important;
 }
 
 #outer #main form dl dd label,
 #outer #main form dl dd li,
 #outer #main form dl dd p,
 #outer #main form dl dd span {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
 }
 
 #outer #main .post .meta dd ul li,
@@ -10111,11 +10103,11 @@ html body,
 #outer #main input[type="file"] {
   box-sizing: border-box !important;
   max-width: 100% !important;
-  background: #221F18 !important;
+  background: #FFFDF9 !important;
   background-image: none !important;
-  border: 1px solid #565043 !important;
+  border: 1px solid #E6DFD1 !important;
   border-radius: 0 !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 14px !important;
   line-height: 1.5 !important;
@@ -10137,10 +10129,10 @@ html body,
   -moz-appearance: none !important;
   box-sizing: border-box !important;
   max-width: 100% !important;
-  background: #221F18 !important;
-  border: 1px solid #565043 !important;
+  background: #FFFDF9 !important;
+  border: 1px solid #E6DFD1 !important;
   border-radius: 0 !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -10149,7 +10141,7 @@ html body,
   line-height: 1.2 !important;
   cursor: pointer !important;
   padding: 10px 26px 10px 11px !important;
-  background-image: linear-gradient(45deg,transparent 50%,#E8E2D4 50%),linear-gradient(135deg,#E8E2D4 50%,transparent 50%) !important;
+  background-image: linear-gradient(45deg,transparent 50%,#3A362E 50%),linear-gradient(135deg,#3A362E 50%,transparent 50%) !important;
   background-position: right 13px top 50%,right 8px top 50% !important;
   background-size: 5px 5px,5px 5px !important;
   background-repeat: no-repeat !important;
@@ -10157,23 +10149,23 @@ html body,
 
 #outer #main select option,
 #outer #main select optgroup {
-  background: #221F18 !important;
-  color: #E8E2D4 !important;
+  background: #FFFDF9 !important;
+  color: #3A362E !important;
 }
 
 #outer #main input:focus,
 #outer #main textarea:focus,
 #outer #main select:focus {
-  background: #221F18 !important;
+  background: #FFFDF9 !important;
   background-image: none !important;
-  border-color: #C6A06A !important;
+  border-color: #8A6A48 !important;
   outline: none !important;
 }
 
 #outer #main select:focus,
 #outer #main select:hover {
-  border-color: #C6A06A !important;
-  background-image: linear-gradient(45deg,transparent 50%,#C6A06A 50%),linear-gradient(135deg,#C6A06A 50%,transparent 50%) !important;
+  border-color: #8A6A48 !important;
+  background-image: linear-gradient(45deg,transparent 50%,#8A6A48 50%),linear-gradient(135deg,#8A6A48 50%,transparent 50%) !important;
 }
 
 #outer #main input.number {
@@ -10196,9 +10188,9 @@ html body,
   max-width: 12px !important;
   max-height: 12px !important;
   background: transparent !important;
-  border: 1px solid #9C9484 !important;
+  border: 1px solid #767063 !important;
   border-radius: 0 !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   vertical-align: middle !important;
   cursor: pointer !important;
   margin: 0 9px 0 0 !important;
@@ -10211,8 +10203,8 @@ html body,
 
 #outer #main input[type="checkbox"]:checked,
 #outer #main input[type="radio"]:checked {
-  background: #C6A06A !important;
-  border-color: #C6A06A !important;
+  background: #8A6A48 !important;
+  border-color: #8A6A48 !important;
 }
 
 #outer #main input[type="file"]::file-selector-button,
@@ -10222,7 +10214,7 @@ html body,
   background: transparent !important;
   border: 0 !important;
   border-bottom: 2px solid transparent !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -10234,8 +10226,8 @@ html body,
 }
 
 #outer #main input[type="file"]::file-selector-button:hover {
-  border-bottom-color: #C6A06A !important;
-  color: #C6A06A !important;
+  border-bottom-color: #8A6A48 !important;
+  color: #8A6A48 !important;
 }
 
 #outer #main .required,
@@ -10246,7 +10238,7 @@ html body,
 #outer #main legend.required,
 #outer #main form:not(.filters) dl dt.required:not(.landmark):not(.heading),
 #outer #main form:not(.filters) dl dt.required:not(.landmark):not(.heading) label {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
 }
 
 #outer #main dd.required,
@@ -10255,7 +10247,7 @@ html body,
 #outer #main dd.required li,
 #outer #main dd.required span,
 #outer #main .required .autocomplete {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-weight: normal !important;
 }
 
@@ -10265,10 +10257,10 @@ html body,
   float: none !important;
   clear: both !important;
   width: auto !important;
-  background: #221F18 !important;
+  background: #FFFDF9 !important;
   border: none !important;
-  border-left: 3px solid #C6A06A !important;
-  color: #C6A06A !important;
+  border-left: 3px solid #8A6A48 !important;
+  color: #8A6A48 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -10288,7 +10280,7 @@ html body,
 #outer #main p.footnote {
   background: transparent !important;
   border: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 0.82em !important;
   font-weight: normal !important;
@@ -10307,14 +10299,14 @@ html body,
 #outer #main dt span.error,
 #outer #main p span.error,
 #outer #main .LV_invalid {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   background: transparent !important;
 }
 
 #outer #main .LV_invalid_field,
 #outer #main input.LV_invalid_field,
 #outer #main textarea.LV_invalid_field {
-  border-color: #C6A06A !important;
+  border-color: #8A6A48 !important;
 }
 
 #outer .LV_validation_message,
@@ -10337,10 +10329,10 @@ html body,
   box-sizing: border-box !important;
   width: auto !important;
   max-width: 100% !important;
-  background: #221F18 !important;
+  background: #FFFDF9 !important;
   border: none !important;
-  border-left: 3px solid #C6A06A !important;
-  color: #C6A06A !important;
+  border-left: 3px solid #8A6A48 !important;
+  color: #8A6A48 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 0.8em !important;
   font-weight: 400 !important;
@@ -10376,9 +10368,9 @@ html body,
 #outer #main li.added.tag {
   display: inline-block !important;
   float: none !important;
-  background: #221F18 !important;
-  border: 1px solid #3E3A31 !important;
-  color: #E8E2D4 !important;
+  background: #FFFDF9 !important;
+  border: 1px solid #E6DFD1 !important;
+  color: #3A362E !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 0.86em !important;
   letter-spacing: 0 !important;
@@ -10393,7 +10385,7 @@ html body,
   display: inline !important;
   background: transparent !important;
   border: none !important;
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   font-weight: 700 !important;
   text-decoration: none !important;
   margin: 0 0 0 0.5em !important;
@@ -10419,9 +10411,9 @@ div.autocomplete.dropdown,
 #outer #main .autocomplete .dropdown {
   box-sizing: border-box !important;
   max-width: 100% !important;
-  background: #221F18 !important;
+  background: #FFFDF9 !important;
   background-image: none !important;
-  border: 1px solid #565043 !important;
+  border: 1px solid #C9BFAC !important;
   border-radius: 0 !important;
   overflow: hidden !important;
 }
@@ -10431,7 +10423,7 @@ div.autocomplete.dropdown,
 div.autocomplete.dropdown ul {
   background: transparent !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   list-style: none !important;
   margin: 0 !important;
   padding: 0 !important;
@@ -10443,7 +10435,7 @@ div.autocomplete.dropdown ul {
 div.autocomplete.dropdown ul li {
   display: block !important;
   background: transparent !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 13px !important;
   line-height: 1.6 !important;
@@ -10459,29 +10451,16 @@ div.autocomplete.dropdown ul li {
 .autocomplete div.dropdown li.selected,
 div.autocomplete.dropdown ul li.selected,
 #outer #main .autocomplete .dropdown ul li:hover {
-  background: #C6A06A !important;
+  background: #3A362E !important;
   background-image: none !important;
-  color: #16140F !important;
-}
-
-#outer .autocomplete .dropdown ul li.selected,
-#outer .autocomplete .dropdown ul li:hover,
-#outer div.autocomplete.dropdown ul li.selected,
-#outer div.autocomplete.dropdown ul li:hover,
-#outer .autocomplete .dropdown ul li.odd.selected,
-#outer .autocomplete .dropdown ul li.even.selected,
-#outer .autocomplete .dropdown ul li.odd:hover,
-#outer .autocomplete .dropdown ul li.even:hover {
-  background: #C6A06A !important;
-  background-image: none !important;
-  color: #16140F !important;
+  color: #FBF8F2 !important;
 }
 
 .autocomplete .dropdown p.notice,
 .autocomplete .notice {
   background: transparent !important;
   border: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-size: 0.85em !important;
   margin: 0 !important;
   padding: 0.45em 0.9em !important;
@@ -10504,7 +10483,7 @@ div.autocomplete.dropdown ul li.selected,
 
 #outer #main .work > ul.work.navigation.actions,
 #outer #main.works-show > ul.work.navigation.actions {
-  border-bottom: 1px solid #3E3A31 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
   margin-bottom: 26px !important;
   padding-bottom: 12px !important;
 }
@@ -10520,7 +10499,7 @@ div.autocomplete.dropdown ul li.selected,
   box-sizing: border-box !important;
   background: transparent !important;
   border: 0 !important;
-  border-top: 1px solid #565043 !important;
+  border-top: 1px solid #C9BFAC !important;
   max-width: none !important;
   margin: 0 0 44px !important;
   padding: 0 !important;
@@ -10538,8 +10517,8 @@ div.autocomplete.dropdown ul li.selected,
   align-self: stretch !important;
   background: transparent !important;
   border: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
-  color: #9C9484 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
+  color: #767063 !important;
   line-height: 1.7 !important;
   text-align: left !important;
   overflow-wrap: normal !important;
@@ -10559,8 +10538,8 @@ div.autocomplete.dropdown ul li.selected,
   align-self: stretch !important;
   background: transparent !important;
   border: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
-  color: #E8E2D4 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
+  color: #3A362E !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 14px !important;
   line-height: 1.7 !important;
@@ -10593,20 +10572,20 @@ div.autocomplete.dropdown ul li.selected,
 
 #outer #main dl.meta dd ul.commas li:not(:last-child):after {
   content: ", " !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
 }
 
 #outer #main dl.meta dd a,
 #outer #main dl.meta dd a.tag {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-weight: 400 !important;
-  border-bottom: 1px solid #3E3A31 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
 }
 
 #outer #main dl.meta dd a:hover,
 #outer #main dl.meta dd a.tag:hover {
-  color: #C6A06A !important;
-  border-bottom-color: #C6A06A !important;
+  color: #8A6A48 !important;
+  border-bottom-color: #8A6A48 !important;
   text-decoration: none !important;
 }
 
@@ -10617,11 +10596,11 @@ div.autocomplete.dropdown ul li.selected,
 
 #outer #main dl.meta dd.warning a,
 #outer #main dl.meta dd.warning a.tag {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
 }
 
 #outer #main dl.meta dd.rating a[href*="Explicit"] {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   font-weight: 700 !important;
 }
 
@@ -10689,13 +10668,13 @@ div.autocomplete.dropdown ul li.selected,
 }
 
 #outer #main dl.meta dl.stats dt {
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-weight: 400 !important;
   margin: 0 6px 4px 0 !important;
 }
 
 #outer #main dl.meta dl.stats dd {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-weight: 700 !important;
   margin: 0 26px 4px 0 !important;
 }
@@ -10707,7 +10686,7 @@ div.autocomplete.dropdown ul li.selected,
 
 #outer #main dl.meta dl.stats dd.kudos,
 #outer #main dl.meta dl.stats dd.kudos a {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   border: none !important;
 }
 
@@ -10777,7 +10756,7 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main #workskin h2.title.heading {
   background: none !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 34px !important;
   font-weight: 400 !important;
@@ -10798,7 +10777,7 @@ div.autocomplete.dropdown ul li.selected,
   max-width: 600px !important;
   background: none !important;
   border: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 12px !important;
   font-style: normal !important;
@@ -10811,7 +10790,7 @@ div.autocomplete.dropdown ul li.selected,
 }
 
 #outer #main #workskin > .preface > .byline a {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   font-weight: 400 !important;
 }
 
@@ -10825,7 +10804,7 @@ div.autocomplete.dropdown ul li.selected,
   grid-template-columns: 1fr 600px 1fr !important;
   column-gap: 30px !important;
   align-items: start !important;
-  border-top: 1px solid #3E3A31 !important;
+  border-top: 1px solid #E6DFD1 !important;
   margin: 34px 0 0 !important;
   padding: 14px 0 0 !important;
 }
@@ -10835,7 +10814,7 @@ div.autocomplete.dropdown ul li.selected,
   grid-column: 1 !important;
   background: transparent !important;
   border: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   text-align: right !important;
   margin: 0 !important;
   padding: 0 !important;
@@ -10852,7 +10831,7 @@ div.autocomplete.dropdown ul li.selected,
   max-width: none !important;
   background: transparent !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 15.5px !important;
   font-style: normal !important;
@@ -10877,8 +10856,8 @@ div.autocomplete.dropdown ul li.selected,
   box-sizing: border-box !important;
   background: none !important;
   border: none !important;
-  border-top: 1px solid #565043 !important;
-  color: #E8E2D4 !important;
+  border-top: 1px solid #C9BFAC !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 18px !important;
   font-weight: 400 !important;
@@ -10898,7 +10877,7 @@ div.autocomplete.dropdown ul li.selected,
 
 #outer #main .chapter .title a,
 #outer #main #workskin .chapter .title a {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   border: none !important;
 }
 
@@ -10929,7 +10908,7 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main .userstuff li,
 #outer #main .userstuff dd {
   background: transparent !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
 }
 
 #outer #main #workskin .userstuff {
@@ -10956,15 +10935,15 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main .userstuff a,
 #outer #main #workskin .userstuff a,
 #outer #main #workskin .userstuff a:visited {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   text-decoration: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
 }
 
 #outer #main .userstuff a:hover,
 #outer #main #workskin .userstuff a:hover {
-  color: #C6A06A !important;
-  border-bottom-color: #C6A06A !important;
+  color: #8A6A48 !important;
+  border-bottom-color: #8A6A48 !important;
   text-decoration: none !important;
   background: transparent !important;
 }
@@ -10973,8 +10952,8 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main #workskin .userstuff blockquote {
   background: transparent !important;
   border: none !important;
-  border-left: 3px solid #3E3A31 !important;
-  color: #E8E2D4 !important;
+  border-left: 3px solid #E6DFD1 !important;
+  color: #3A362E !important;
   font-style: normal !important;
   margin: 1.3em 0 1.3em 0.4em !important;
   padding: 0 0 0 1.3em !important;
@@ -10984,7 +10963,7 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main .userstuff hr {
   background: none !important;
   border: 0 !important;
-  border-top: 1px solid #565043 !important;
+  border-top: 1px solid #C9BFAC !important;
   width: 52px !important;
   height: 0 !important;
   margin: 2.4em 0 !important;
@@ -11015,8 +10994,8 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main #workskin .userstuff h4 {
   background: transparent !important;
   border: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
-  color: #E8E2D4 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-weight: 400 !important;
   letter-spacing: .02em !important;
@@ -11029,9 +11008,9 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main .userstuff kbd,
 #outer #main .userstuff samp,
 #outer #main .userstuff tt {
-  background: #221F18 !important;
-  border: 1px solid #3E3A31 !important;
-  color: #E8E2D4 !important;
+  background: #FFFDF9 !important;
+  border: 1px solid #E6DFD1 !important;
+  color: #3A362E !important;
   font-family: "Courier New",Courier,monospace !important;
   font-size: 0.92em !important;
   padding: 0.15em 0.4em !important;
@@ -11048,8 +11027,8 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main .userstuff td,
 #outer #main .userstuff th {
   background: transparent !important;
-  color: #E8E2D4 !important;
-  border-color: #3E3A31 !important;
+  color: #3A362E !important;
+  border-color: #E6DFD1 !important;
 }
 
 #outer #main #workskin .userstuff img {
@@ -11088,7 +11067,7 @@ div.autocomplete.dropdown ul li.selected,
 
 #outer #main #feedback,
 #outer #main .feedback {
-  border-top: 1px solid #565043 !important;
+  border-top: 1px solid #C9BFAC !important;
   margin: 50px 0 0 !important;
   padding: 14px 0 0 !important;
 }
@@ -11123,7 +11102,7 @@ div.autocomplete.dropdown ul li.selected,
   background: transparent !important;
   background-image: none !important;
   border: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 14px !important;
   line-height: 1.8 !important;
@@ -11144,7 +11123,7 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main .kudos_expander {
   background: none !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 14px !important;
   font-weight: 700 !important;
@@ -11157,7 +11136,7 @@ div.autocomplete.dropdown ul li.selected,
 
 #outer #main p.kudos a:hover,
 #outer #main .kudos_expander:hover {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   text-decoration: underline !important;
   background: transparent !important;
 }
@@ -11209,7 +11188,7 @@ div.autocomplete.dropdown ul li.selected,
   background: transparent !important;
   background-image: none !important;
   border: none !important;
-  border-top: 1px solid #3E3A31 !important;
+  border-top: 1px solid #E6DFD1 !important;
   border-radius: 0 !important;
   margin: 0 !important;
   padding: 18px 0 !important;
@@ -11223,7 +11202,7 @@ div.autocomplete.dropdown ul li.selected,
 
 #outer #main ol.thread ol.thread,
 #outer #main ul.thread ul.thread {
-  border-left: 1px solid #3E3A31 !important;
+  border-left: 1px solid #E6DFD1 !important;
   margin: 14px 0 -18px 0 !important;
   padding: 0 0 0 22px !important;
 }
@@ -11235,7 +11214,7 @@ div.autocomplete.dropdown ul li.selected,
   background: transparent !important;
   background-image: none !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 12px !important;
   font-weight: 400 !important;
@@ -11247,7 +11226,7 @@ div.autocomplete.dropdown ul li.selected,
 
 #outer #main li.comment .byline a,
 #outer #main li.comment h4.heading a {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   font-family: inherit !important;
   font-size: inherit !important;
 }
@@ -11264,7 +11243,7 @@ div.autocomplete.dropdown ul li.selected,
   float: none !important;
   clear: both !important;
   width: auto !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-weight: 400 !important;
   text-align: left !important;
   margin: 4px 0 0 !important;
@@ -11284,7 +11263,7 @@ div.autocomplete.dropdown ul li.selected,
   height: 46px !important;
   overflow: hidden !important;
   background: transparent !important;
-  border: 1px solid #3E3A31 !important;
+  border: 1px solid #E6DFD1 !important;
   margin: 0 1em 0.6em 0 !important;
   padding: 0 !important;
 }
@@ -11309,7 +11288,7 @@ div.autocomplete.dropdown ul li.selected,
   overflow: hidden !important;
   background: transparent !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 14.5px !important;
   font-style: normal !important;
@@ -11347,7 +11326,7 @@ div.autocomplete.dropdown ul li.selected,
   background: transparent !important;
   border: 0 !important;
   border-bottom: 2px solid transparent !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -11360,8 +11339,8 @@ div.autocomplete.dropdown ul li.selected,
 
 #outer #main li.comment ul.actions label:hover,
 #outer #main .inbox ul.actions label:hover {
-  border-bottom-color: #C6A06A !important;
-  color: #C6A06A !important;
+  border-bottom-color: #8A6A48 !important;
+  color: #8A6A48 !important;
   background: transparent !important;
 }
 
@@ -11378,9 +11357,9 @@ div.autocomplete.dropdown ul li.selected,
   box-sizing: border-box !important;
   background: transparent !important;
   background-image: none !important;
-  border: 1px solid #3E3A31 !important;
+  border: 1px solid #E6DFD1 !important;
   border-radius: 0 !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -11394,8 +11373,8 @@ div.autocomplete.dropdown ul li.selected,
 
 #outer #main .comment .actions .replied,
 #outer #main span.replied {
-  color: #C6A06A !important;
-  border-color: #C6A06A !important;
+  color: #8A6A48 !important;
+  border-color: #8A6A48 !important;
 }
 
 #outer #main .post.comment,
@@ -11409,7 +11388,7 @@ div.autocomplete.dropdown ul li.selected,
   background: transparent !important;
   background-image: none !important;
   border: 0 !important;
-  border-top: 1px solid #565043 !important;
+  border-top: 1px solid #C9BFAC !important;
   border-radius: 0 !important;
   margin: 30px auto !important;
   padding: 16px 0 0 !important;
@@ -11453,7 +11432,7 @@ div.autocomplete.dropdown ul li.selected,
   display: block !important;
   background: transparent !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 12px !important;
   font-weight: 400 !important;
@@ -11465,7 +11444,7 @@ div.autocomplete.dropdown ul li.selected,
 
 #outer #main .post.comment h4.heading .byline,
 #outer #main .post.comment h4.heading a {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
 }
 
 #outer #main .post.comment p,
@@ -11521,7 +11500,7 @@ div.autocomplete.dropdown ul li.selected,
   max-width: 100% !important;
   background: transparent !important;
   border: none !important;
-  border-top: 1px solid #3E3A31 !important;
+  border-top: 1px solid #E6DFD1 !important;
   margin: 1.4em 0 !important;
   padding: 1em 0 0 !important;
 }
@@ -11545,7 +11524,7 @@ div.autocomplete.dropdown ul li.selected,
 
 #outer #main fieldset.actions legend,
 #outer #main form.inbox fieldset.actions legend {
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -11562,14 +11541,14 @@ div.autocomplete.dropdown ul li.selected,
   max-width: 100% !important;
   background: transparent !important;
   border: none !important;
-  border-top: 1px solid #565043 !important;
+  border-top: 1px solid #C9BFAC !important;
   border-collapse: collapse !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   margin: 0 0 2em !important;
 }
 
 #outer #main caption {
-  color: #9C9484 !important;
+  color: #767063 !important;
   text-align: left !important;
   padding: 0 0 0.7em !important;
 }
@@ -11577,7 +11556,7 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main thead,
 #outer #main tfoot {
   border-top: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
 }
 
 #outer #main th,
@@ -11585,8 +11564,8 @@ div.autocomplete.dropdown ul li.selected,
   background: transparent !important;
   background-image: none !important;
   border: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
-  color: #9C9484 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
+  color: #767063 !important;
   text-align: left !important;
   padding: 0.8em 0.9em 0.7em 0 !important;
 }
@@ -11595,13 +11574,13 @@ div.autocomplete.dropdown ul li.selected,
   background: transparent !important;
   background-image: none !important;
   border: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
   font-size: 0.93em !important;
   padding: 0.8em 0.9em 0.8em 0 !important;
 }
 
 #outer #main tbody tr:hover {
-  background: #221F18 !important;
+  background: #FFFDF9 !important;
 }
 
 #outer #main tbody tr:hover td {
@@ -11609,7 +11588,7 @@ div.autocomplete.dropdown ul li.selected,
 }
 
 #outer #main tfoot td {
-  border-top: 1px solid #3E3A31 !important;
+  border-top: 1px solid #E6DFD1 !important;
 }
 
 #outer #main.stats-index > h3.heading,
@@ -11619,7 +11598,7 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main.stats-index .sorting .heading {
   background: transparent !important;
   border: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -11661,28 +11640,28 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main #stat_chart svg rect[fill="#dc3912"],
 #outer #main #stat_chart svg path[fill="#993333"],
 #outer #main #stat_chart svg path[fill="#3366cc"] {
-  fill: #E8E2D4 !important;
+  fill: #3A362E !important;
   stroke: none !important;
 }
 
 #outer #main #stat_chart svg g rect:not([fill="#993333"]):not([fill="#3366cc"]):not([fill="#dc3912"]):not([fill="#ffffff"]):not([fill="#FFFFFF"]):not([fill="#fff"]):not([fill="white"]) {
-  fill: #565043 !important;
+  fill: #E6DFD1 !important;
 }
 
 #outer #main #stat_chart svg line,
 #outer #main #stat_chart svg path[stroke]:not([fill="#993333"]):not([fill="#3366cc"]):not([fill="#ffffff"]):not([fill="#FFFFFF"]):not([fill="#fff"]) {
-  stroke: #565043 !important;
+  stroke: #E6DFD1 !important;
 }
 
 #outer #main #stat_chart svg text {
-  fill: #9C9484 !important;
+  fill: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-weight: 400 !important;
 }
 
 #outer #main #stat_chart svg text[font-weight="bold"],
 #outer #main #stat_chart svg text[font-weight="700"] {
-  fill: #E8E2D4 !important;
+  fill: #3A362E !important;
   font-weight: 700 !important;
 }
 
@@ -11692,8 +11671,8 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main #stat_chart svg g g rect[fill="#ffffff"],
 #outer #main #stat_chart svg g g rect[fill="#FFFFFF"],
 #outer #main #stat_chart svg g g rect[fill="#fff"] {
-  fill: #221F18 !important;
-  stroke: #565043 !important;
+  fill: #FFFDF9 !important;
+  stroke: #C9BFAC !important;
 }
 
 #outer #main.stats-index dl.statistics {
@@ -11706,7 +11685,7 @@ div.autocomplete.dropdown ul li.selected,
   max-width: 100% !important;
   background: transparent !important;
   border: none !important;
-  border-top: 1px solid #565043 !important;
+  border-top: 1px solid #C9BFAC !important;
   overflow: visible !important;
   margin: 2em 0 !important;
   padding: 0 !important;
@@ -11725,8 +11704,8 @@ div.autocomplete.dropdown ul li.selected,
   overflow: visible !important;
   background: transparent !important;
   border: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
-  color: #9C9484 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -11751,8 +11730,8 @@ div.autocomplete.dropdown ul li.selected,
   overflow: visible !important;
   background: transparent !important;
   border: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
-  color: #C6A06A !important;
+  border-bottom: 1px solid #E6DFD1 !important;
+  color: #8A6A48 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 1.7em !important;
   font-weight: 400 !important;
@@ -11767,8 +11746,8 @@ div.autocomplete.dropdown ul li.selected,
   width: 100% !important;
   background: transparent !important;
   border: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
-  color: #E8E2D4 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
+  color: #3A362E !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 0.95em !important;
   line-height: 1.7 !important;
@@ -11781,8 +11760,8 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main.stats-index .index h5 {
   background: transparent !important;
   border: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
-  color: #E8E2D4 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 18px !important;
   font-weight: 400 !important;
@@ -11839,7 +11818,7 @@ div.autocomplete.dropdown ul li.selected,
   display: inline !important;
   float: none !important;
   border: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -11854,7 +11833,7 @@ div.autocomplete.dropdown ul li.selected,
   float: none !important;
   background: transparent !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 700 !important;
@@ -11866,7 +11845,7 @@ div.autocomplete.dropdown ul li.selected,
   box-sizing: border-box !important;
   background: transparent !important;
   border: 0 !important;
-  border-top: 1px solid #565043 !important;
+  border-top: 1px solid #C9BFAC !important;
   margin: 0 0 1.5em !important;
   padding: 0.2em 0 0.8em !important;
 }
@@ -11885,7 +11864,7 @@ div.autocomplete.dropdown ul li.selected,
   width: 100% !important;
   background: transparent !important;
   border: none !important;
-  border-top: 1px solid #565043 !important;
+  border-top: 1px solid #C9BFAC !important;
   margin: 18px 0 0 !important;
   padding: 0 !important;
 }
@@ -11901,7 +11880,7 @@ div.autocomplete.dropdown ul li.selected,
   background: transparent !important;
   background-image: none !important;
   border: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
   margin: 0 !important;
 }
 
@@ -11911,7 +11890,7 @@ div.autocomplete.dropdown ul li.selected,
   flex-wrap: wrap !important;
   align-items: center !important;
   column-gap: 0.4em !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 0.95em !important;
   line-height: 1.6 !important;
@@ -11930,7 +11909,7 @@ div.autocomplete.dropdown ul li.selected,
 }
 
 #outer #main.subscriptions-index dl.subscription.index dt a {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-weight: 400 !important;
   font-size: 1.1em !important;
@@ -11939,7 +11918,7 @@ div.autocomplete.dropdown ul li.selected,
 }
 
 #outer #main.subscriptions-index dl.subscription.index dt a[rel="author"] {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 0.85em !important;
   letter-spacing: .3em !important;
@@ -11953,8 +11932,8 @@ div.autocomplete.dropdown ul li.selected,
   background: transparent !important;
   background-image: none !important;
   border: none !important;
-  border-top: 1px solid #3E3A31 !important;
-  color: #9C9484 !important;
+  border-top: 1px solid #E6DFD1 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -12031,7 +12010,7 @@ div.autocomplete.dropdown ul li.selected,
   display: block !important;
   background: transparent !important;
   border: none !important;
-  border-top: 1px solid #3E3A31 !important;
+  border-top: 1px solid #E6DFD1 !important;
   list-style: none !important;
   margin: 0 !important;
   padding: 0 !important;
@@ -12043,7 +12022,7 @@ div.autocomplete.dropdown ul li.selected,
   width: auto !important;
   background: transparent !important;
   border: none !important;
-  border-bottom: 1px solid #3E3A31 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
   margin: 0 !important;
   padding: 0 !important;
 }
@@ -12051,7 +12030,7 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main.home .browse li a {
   display: block !important;
   background: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 1.3em !important;
   font-weight: 400 !important;
@@ -12063,7 +12042,7 @@ div.autocomplete.dropdown ul li.selected,
 }
 
 #outer #main.home .browse li a:hover {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   text-decoration: none !important;
   background: transparent !important;
 }
@@ -12085,12 +12064,12 @@ div.autocomplete.dropdown ul li.selected,
 #outer .system.messages {
   box-sizing: border-box !important;
   max-width: 100% !important;
-  background: #221F18 !important;
+  background: #FFFDF9 !important;
   background-image: none !important;
   border: 0 !important;
-  border-left: 3px solid #565043 !important;
+  border-left: 3px solid #C9BFAC !important;
   border-radius: 0 !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 0.95em !important;
   line-height: 1.65 !important;
@@ -12100,7 +12079,7 @@ div.autocomplete.dropdown ul li.selected,
 
 #outer #main .caution,
 #outer #main .flash.caution {
-  border-left-color: #C6A06A !important;
+  border-left-color: #8A6A48 !important;
 }
 
 #outer .flash.error,
@@ -12110,15 +12089,15 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main .kudos_error,
 #outer #main div.error,
 #outer #main .alert.flash {
-  border-left-color: #C6A06A !important;
-  color: #C6A06A !important;
+  border-left-color: #8A6A48 !important;
+  color: #8A6A48 !important;
 }
 
 #outer #main .notice a,
 #outer #main .caution a,
 #outer #main .error a,
 #outer .flash a {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   text-decoration: underline !important;
 }
 
@@ -12143,12 +12122,12 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main ul.notes {
   box-sizing: border-box !important;
   max-width: 100% !important;
-  background: #221F18 !important;
+  background: #FFFDF9 !important;
   background-image: none !important;
   border: 0 !important;
-  border-left: 3px solid #565043 !important;
+  border-left: 3px solid #C9BFAC !important;
   border-radius: 0 !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   list-style: none !important;
   margin: 1.2em 0 !important;
   padding: 1em 1.3em !important;
@@ -12157,14 +12136,14 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main ul.notes li {
   background: transparent !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 0.9em !important;
   line-height: 1.7 !important;
 }
 
 #outer #main ul.notes li a {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   text-decoration: underline !important;
 }
 
@@ -12173,18 +12152,18 @@ div.autocomplete.dropdown ul li.selected,
 #outer #tos_prompt,
 #outer .tos_prompt,
 #modal .content {
-  background: #221F18 !important;
+  background: #FFFDF9 !important;
   background-image: none !important;
-  border: 1px solid #565043 !important;
+  border: 1px solid #C9BFAC !important;
   border-radius: 0 !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
 }
 
 #modal .heading,
 #outer #tos_prompt .heading {
-  border-bottom: 1px solid #3E3A31 !important;
-  color: #E8E2D4 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-weight: 400 !important;
   letter-spacing: .02em !important;
@@ -12194,7 +12173,7 @@ div.autocomplete.dropdown ul li.selected,
 
 #outer #tos_prompt a,
 #modal a {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   text-decoration: underline !important;
 }
 
@@ -12204,8 +12183,8 @@ div.autocomplete.dropdown ul li.selected,
 #outer #tos_prompt .actions a,
 #outer #tos_prompt input[type="submit"] {
   background: transparent !important;
-  border: 1px solid #565043 !important;
-  color: #E8E2D4 !important;
+  border: 1px solid #C9BFAC !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -12225,7 +12204,7 @@ div.autocomplete.dropdown ul li.selected,
   background-image: none !important;
   border: none !important;
   border-radius: 0 !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   text-decoration: none !important;
 }
 
@@ -12233,8 +12212,8 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main a.question > span {
   display: inline-block !important;
   background: transparent !important;
-  border: 1px solid #3E3A31 !important;
-  color: #9C9484 !important;
+  border: 1px solid #E6DFD1 !important;
+  color: #767063 !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 0.7em !important;
   font-weight: 700 !important;
@@ -12244,19 +12223,19 @@ div.autocomplete.dropdown ul li.selected,
 
 #outer #main .symbol.question a:hover > span,
 #outer #main a.question:hover > span {
-  background: #C6A06A !important;
-  border-color: #C6A06A !important;
-  color: #16140F !important;
+  background: #8A6A48 !important;
+  border-color: #8A6A48 !important;
+  color: #FBF8F2 !important;
 }
 
 #outer .symbol img,
 #outer span.question img,
 #outer .symbol.question a img {
-  filter: grayscale(1) invert(1) contrast(1.05) opacity(0.78) !important;
+  filter: grayscale(1) contrast(1.1) !important;
 }
 
 #outer #main .tox-tinymce {
-  border: 1px solid #3E3A31 !important;
+  border: 1px solid #E6DFD1 !important;
   border-radius: 0 !important;
 }
 
@@ -12268,43 +12247,43 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main .tox .tox-statusbar,
 #outer #main .tox .tox-edit-area,
 #outer #main .tox:not([dir="rtl"]) {
-  background: #221F18 !important;
+  background: #FFFDF9 !important;
   background-image: none !important;
-  border-color: #3E3A31 !important;
+  border-color: #E6DFD1 !important;
 }
 
 #outer #main .tox .tox-tbtn {
   background: transparent !important;
   border: none !important;
   border-radius: 0 !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   opacity: 1 !important;
 }
 
 #outer #main .tox .tox-tbtn svg {
-  fill: #E8E2D4 !important;
+  fill: #3A362E !important;
 }
 
 #outer #main .tox .tox-tbtn:hover {
-  background: #2C2921 !important;
+  background: #F2EDE2 !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
 }
 
 #outer #main .tox .tox-tbtn--enabled,
 #outer #main .tox .tox-tbtn--enabled:hover {
-  background: #C6A06A !important;
-  color: #16140F !important;
+  background: #8A6A48 !important;
+  color: #FBF8F2 !important;
 }
 
 #outer #main .tox .tox-tbtn--enabled svg {
-  fill: #16140F !important;
+  fill: #FBF8F2 !important;
 }
 
 #outer #main .tox .tox-statusbar a,
 #outer #main .tox .tox-statusbar__path-item,
 #outer #main .tox .tox-statusbar__wordcount {
-  color: #9C9484 !important;
+  color: #767063 !important;
 }
 
 #outer .mce-panel,
@@ -12313,14 +12292,14 @@ div.autocomplete.dropdown ul li.selected,
 #outer .mce-menubar,
 #outer .mce-statusbar,
 #outer .mce-edit-area {
-  background: #221F18 !important;
+  background: #FFFDF9 !important;
   background-image: none !important;
-  border-color: #3E3A31 !important;
+  border-color: #E6DFD1 !important;
 }
 
 #outer .mce-btn button,
 #outer .mce-menubtn button {
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   background: transparent !important;
   border: none !important;
 }
@@ -12335,9 +12314,9 @@ div.autocomplete.dropdown ul li.selected,
   max-width: none !important;
   background: transparent !important;
   background-image: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   border: none !important;
-  border-top: 1px solid #565043 !important;
+  border-top: 1px solid #C9BFAC !important;
   opacity: 1 !important;
   margin-top: 0 !important;
   padding: 22px 0 56px !important;
@@ -12385,7 +12364,7 @@ div.autocomplete.dropdown ul li.selected,
   display: block !important;
   background: transparent !important;
   border: none !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   margin: 0 0 9px !important;
   padding: 0 !important;
 }
@@ -12417,7 +12396,7 @@ div.autocomplete.dropdown ul li.selected,
   background: none !important;
   background-image: none !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 12.5px !important;
   font-weight: 400 !important;
@@ -12431,7 +12410,7 @@ div.autocomplete.dropdown ul li.selected,
 
 #outer #footer a:hover {
   background: transparent !important;
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
   text-decoration: underline !important;
 }
 
@@ -12453,7 +12432,7 @@ div.autocomplete.dropdown ul li.selected,
   background: none !important;
   background-image: none !important;
   border: none !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !important;
   font-size: 12.5px !important;
   font-weight: 400 !important;
@@ -12467,13 +12446,13 @@ div.autocomplete.dropdown ul li.selected,
 }
 
 #outer #footer .menu li button:hover {
-  color: #C6A06A !important;
+  color: #8A6A48 !important;
 }
 
 #outer #footer select {
-  background: #221F18 !important;
-  border: 1px solid #565043 !important;
-  color: #E8E2D4 !important;
+  background: #FFFDF9 !important;
+  border: 1px solid #E6DFD1 !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   letter-spacing: .3em !important;
@@ -12484,8 +12463,8 @@ div.autocomplete.dropdown ul li.selected,
 
 #outer #footer input[type="submit"] {
   background: transparent !important;
-  border: 1px solid #565043 !important;
-  color: #E8E2D4 !important;
+  border: 1px solid #C9BFAC !important;
+  color: #3A362E !important;
   font-family: Optima, "Avenir Next", "Gill Sans", "Lucida Grande", "Helvetica Neue", sans-serif !important;
   font-size: 10px !important;
   font-weight: 400 !important;
@@ -12496,9 +12475,9 @@ div.autocomplete.dropdown ul li.selected,
 }
 
 #outer #footer input[type="submit"]:hover {
-  background: #C6A06A !important;
-  border-color: #C6A06A !important;
-  color: #16140F !important;
+  background: #8A6A48 !important;
+  border-color: #8A6A48 !important;
+  color: #FBF8F2 !important;
 }
 
 #outer #main img[src*="lock"],
@@ -12560,20 +12539,20 @@ div.autocomplete.dropdown ul li.selected,
   margin: 0 0 0 6px !important;
   padding: 0 !important;
   background: transparent !important;
-  border: 1.5px solid #9C9484 !important;
+  border: 1.5px solid #767063 !important;
   border-bottom: 0 !important;
   border-radius: 2px 2px 0 0 !important;
-  box-shadow: 0 6px 0 2px #9C9484 !important;
+  box-shadow: 0 6px 0 2px #767063 !important;
   vertical-align: 6px !important;
 }
 
 #outer #header {
-  border-bottom: 1px solid #3E3A31 !important;
+  border-bottom: 1px solid #E6DFD1 !important;
   padding-bottom: 0 !important;
 }
 
 #outer #header h1.heading {
-  color: #9C9484 !important;
+  color: #767063 !important;
 }
 
 #outer #header ul.primary {
@@ -12633,7 +12612,7 @@ div.autocomplete.dropdown ul li.selected,
   top: 52px !important;
   bottom: 56px !important;
   width: 1px !important;
-  background: #3E3A31 !important;
+  background: #E6DFD1 !important;
 }
 
 #outer #main li.work.blurb > .header > .datetime,
@@ -12670,7 +12649,7 @@ div.autocomplete.dropdown ul li.selected,
   display: inline-block !important;
   width: 5px !important;
   height: 5px !important;
-  background: #806A47 !important;
+  background: #B39B7C !important;
   vertical-align: middle !important;
   margin: 0 12px 2px 0 !important;
 }
@@ -12727,14 +12706,14 @@ div.autocomplete.dropdown ul li.selected,
 
 #outer #main .blurb dl.stats dd {
   font-weight: 400 !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   margin-right: 18px !important;
 }
 
 #outer #main .filters,
 #outer #main #work-filters,
 #outer #main #bookmark-filters {
-  border-top: 1px solid #3E3A31 !important;
+  border-top: 1px solid #E6DFD1 !important;
   padding-top: 22px !important;
 }
 
@@ -12749,14 +12728,14 @@ div.autocomplete.dropdown ul li.selected,
 }
 
 #outer #main ol.pagination {
-  border-top: 1px solid #3E3A31 !important;
+  border-top: 1px solid #E6DFD1 !important;
   margin-top: 34px !important;
   padding-top: 22px !important;
 }
 
 #outer #main dl.meta,
 #outer #main dl.work.meta {
-  border-top: 1px solid #3E3A31 !important;
+  border-top: 1px solid #E6DFD1 !important;
   margin-bottom: 52px !important;
   padding: 22px 0 0 !important;
 }
@@ -12782,7 +12761,7 @@ div.autocomplete.dropdown ul li.selected,
 }
 
 #outer #main dl.meta dd a:hover {
-  border-bottom: 1px solid #C6A06A !important;
+  border-bottom: 1px solid #8A6A48 !important;
 }
 
 #outer #main dl.meta dl.stats dd {
@@ -12803,7 +12782,7 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main .chapter .title,
 #outer #main #workskin .chapter h3.title {
   border-top: 0 !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
   margin-top: 64px !important;
   margin-bottom: 34px !important;
   padding-top: 0 !important;
@@ -12814,22 +12793,22 @@ div.autocomplete.dropdown ul li.selected,
   border: 0 !important;
   width: 5px !important;
   height: 5px !important;
-  background: #806A47 !important;
+  background: #B39B7C !important;
   margin: 3em auto !important;
 }
 
 #outer #main #feedback,
 #outer #main .feedback {
-  border-top: 1px solid #3E3A31 !important;
+  border-top: 1px solid #E6DFD1 !important;
 }
 
 #outer #main .post.comment {
-  border-top: 1px solid #3E3A31 !important;
+  border-top: 1px solid #E6DFD1 !important;
 }
 
 #outer #footer,
 #outer #footer.region {
-  border-top: 1px solid #3E3A31 !important;
+  border-top: 1px solid #E6DFD1 !important;
   padding-top: 26px !important;
 }
 
@@ -12860,7 +12839,7 @@ div.autocomplete.dropdown ul li.selected,
   border: 0 !important;
   border-bottom: 2px solid transparent !important;
   border-radius: 0 !important;
-  color: #E8E2D4 !important;
+  color: #3A362E !important;
   padding: 3px 0 !important;
 }
 
@@ -12872,7 +12851,7 @@ div.autocomplete.dropdown ul li.selected,
 #outer #main input#kudo_submit,
 #outer #header #small_login input[type="submit"],
 #outer #footer input[type="submit"] {
-  border-bottom: 2px solid #565043 !important;
+  border-bottom: 2px solid #C9BFAC !important;
   padding: 5px 0 !important;
 }
 
@@ -12888,8 +12867,8 @@ div.autocomplete.dropdown ul li.selected,
 #outer #header #small_login input[type="submit"]:hover,
 #outer #footer input[type="submit"]:hover {
   background: transparent !important;
-  color: #C6A06A !important;
-  border-bottom-color: #C6A06A !important;
+  color: #8A6A48 !important;
+  border-bottom-color: #8A6A48 !important;
 }
 
 #outer #main button:disabled,
@@ -12898,7 +12877,7 @@ div.autocomplete.dropdown ul li.selected,
   background: transparent !important;
   border: 0 !important;
   border-bottom: 2px solid transparent !important;
-  color: #9C9484 !important;
+  color: #767063 !important;
 }
 
 #outer #main .comment .actions .unread,
@@ -12983,217 +12962,4 @@ div.autocomplete.dropdown ul li.selected,
 #outer #header #small_login[style*="display: none"],
 #outer #header #small_login[style*="display:none"] {
   display: none !important;
-}
-
-#outer #main dl.meta,
-#outer #main dl.work.meta,
-#outer #main dl.series.meta,
-#outer #main dl.bookmark.meta {
-  display: flow-root !important;
-  grid-template-columns: none !important;
-  column-gap: 0 !important;
-}
-
-#outer #main dl.meta > dt,
-#outer #main dl.work.meta > dt {
-  float: left !important;
-  clear: left !important;
-  box-sizing: border-box !important;
-  width: 180px !important;
-  margin: 0 30px 0 0 !important;
-  padding-bottom: 0 !important;
-  border: none !important;
-}
-
-#outer #main dl.meta > dd,
-#outer #main dl.work.meta > dd {
-  display: flow-root !important;
-  position: relative !important;
-  box-sizing: border-box !important;
-  min-width: 60% !important;
-  width: auto !important;
-  max-width: none !important;
-  margin: 0 !important;
-  border-bottom: 1px solid #000000 !important;
-  overflow-wrap: break-word !important;
-}
-
-#outer #main dl.meta > dd:after,
-#outer #main dl.work.meta > dd:after {
-  content: "" !important;
-  display: block !important;
-  position: absolute !important;
-  left: -210px !important;
-  bottom: -1px !important;
-  width: 180px !important;
-  height: 1px !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  background: #000000 !important;
-  visibility: visible !important;
-  clear: none !important;
-}
-
-#outer #main dl.meta > dd:before,
-#outer #main dl.work.meta > dd:before {
-  content: none !important;
-}
-
-#outer #main dl.meta dl.stats,
-#outer #main dl.work.meta dl.stats {
-  display: block !important;
-  column-width: 190px !important;
-  column-gap: 30px !important;
-  column-fill: balance !important;
-  width: auto !important;
-  max-width: none !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  font-size: 11px !important;
-  line-height: 2 !important;
-  white-space: nowrap !important;
-}
-
-#outer #main dl.meta dl.stats dt,
-#outer #main dl.work.meta dl.stats dt {
-  display: inline-block !important;
-  float: none !important;
-  box-sizing: border-box !important;
-  min-width: 8.5em !important;
-  margin: 0 !important;
-  padding: 0 8px 0 0 !important;
-  vertical-align: baseline !important;
-  white-space: nowrap !important;
-  line-height: 2 !important;
-}
-
-#outer #main dl.meta dl.stats dd,
-#outer #main dl.work.meta dl.stats dd {
-  display: inline !important;
-  float: none !important;
-  min-width: 0 !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  white-space: nowrap !important;
-  line-height: 2 !important;
-}
-
-#outer #main dl.meta dl.stats dd:after,
-#outer #main dl.work.meta dl.stats dd:after {
-  content: "\A" !important;
-  white-space: pre !important;
-  display: inline !important;
-}
-
-#outer #main #workskin .summary.module,
-#outer #main #workskin .notes.module,
-#outer #main #workskin .preface .module,
-#outer #main #workskin .afterword .module,
-#outer #main #workskin .children.module,
-#outer #main #workskin .series.module {
-  display: flex !important;
-  flex-wrap: wrap !important;
-  align-items: flex-start !important;
-  justify-content: flex-start !important;
-  column-gap: 0 !important;
-  grid-template-columns: none !important;
-}
-
-#outer #main #workskin .summary.module h3.heading,
-#outer #main #workskin .notes.module h3.heading,
-#outer #main #workskin .preface .module h3.heading,
-#outer #main #workskin .afterword h3.heading,
-#outer #main #workskin .children.module h3.heading,
-#outer #main #workskin .series.module h3.heading {
-  flex: 1 1 0px !important;
-  order: 0 !important;
-  box-sizing: border-box !important;
-  min-width: 80px !important;
-  max-width: none !important;
-  width: auto !important;
-  margin: 0 30px 8px 0 !important;
-}
-
-#outer #main #workskin .summary.module:after,
-#outer #main #workskin .notes.module:after,
-#outer #main #workskin .preface .module:after,
-#outer #main #workskin .afterword .module:after,
-#outer #main #workskin .children.module:after,
-#outer #main #workskin .series.module:after {
-  content: "" !important;
-  display: block !important;
-  flex: 1 1 0px !important;
-  order: 1 !important;
-  min-width: 80px !important;
-  height: 0 !important;
-  margin: 0 0 0 30px !important;
-  padding: 0 !important;
-  visibility: hidden !important;
-}
-
-#outer #main #workskin .summary.module > blockquote,
-#outer #main #workskin .notes.module > blockquote,
-#outer #main #workskin .preface .module > blockquote,
-#outer #main #workskin .afterword .module > blockquote,
-#outer #main #workskin .preface .module > ul,
-#outer #main #workskin .afterword .module > ul,
-#outer #main #workskin .children.module > ul,
-#outer #main #workskin .series.module > ul,
-#outer #main #workskin .preface .module > p,
-#outer #main #workskin .afterword .module > p,
-#outer #main #workskin .notes.module > p {
-  flex: 0 1 620px !important;
-  order: 0 !important;
-  box-sizing: border-box !important;
-  min-width: 0 !important;
-  width: auto !important;
-  max-width: 620px !important;
-  margin: 0 auto !important;
-}
-
-#outer #main #workskin .summary.module > h3 ~ * ~ *,
-#outer #main #workskin .notes.module > h3 ~ * ~ *,
-#outer #main #workskin .preface .module > h3 ~ * ~ *,
-#outer #main #workskin .afterword .module > h3 ~ * ~ *,
-#outer #main #workskin .children.module > h3 ~ * ~ *,
-#outer #main #workskin .series.module > h3 ~ * ~ * {
-  order: 2 !important;
-  margin: 10px auto 0 !important;
-}
-
-#outer #main #workskin .summary.module blockquote > p,
-#outer #main #workskin .notes.module blockquote > p,
-#outer #main #workskin .preface .module blockquote > p,
-#outer #main #workskin .afterword .module blockquote > p,
-#outer #main #workskin .summary.module blockquote > ul,
-#outer #main #workskin .notes.module blockquote > ul,
-#outer #main #workskin .summary.module blockquote > ol,
-#outer #main #workskin .notes.module blockquote > ol {
-  max-width: 532px !important;
-}
-
-#outer #main #workskin,
-#outer #main #workskin .preface,
-#outer #main #workskin .chapter,
-#outer #main #workskin .userstuff,
-#outer #main dl.meta {
-  max-width: 100% !important;
-  box-sizing: border-box !important;
-}
-
-#outer #main #workskin .userstuff img,
-#outer #main #workskin .userstuff table,
-#outer #main #workskin .userstuff pre {
-  max-width: 100% !important;
-  box-sizing: border-box !important;
-}
-
-#outer #main #workskin .userstuff pre {
-  white-space: pre-wrap !important;
-  overflow-wrap: break-word !important;
-}
-
-#outer #main #workskin > .preface > .title,
-#outer #main #workskin h2.title.heading {
-  overflow-wrap: break-word !important;
 }
