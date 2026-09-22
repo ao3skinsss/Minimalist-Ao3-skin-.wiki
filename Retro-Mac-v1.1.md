@@ -6751,3 +6751,8 @@ td {
   top: 0.55em !important;
   box-shadow: 2px 0px,1px 1px,2px 1px,3px 1px,0px 2px,1px 2px,2px 2px,3px 2px,4px 2px,1px 3px,2px 3px,3px 3px,2px 4px !important;
 }
+
+#outer #header #greeting, #outer #header .user { flex-shrink: 1 !important; min-width: 0 !important; max-width: 100% !important; }
+#outer #header nav#greeting { flex-wrap: nowrap !important; }
+#outer #header .user > li { min-width: 0 !important; max-width: 100% !important; }
+#outer #header .user > li > a { min-width: 0 !important; max-width: 100% !important; overflow-x: clip !important; text-overflow: ellipsis !important; }
