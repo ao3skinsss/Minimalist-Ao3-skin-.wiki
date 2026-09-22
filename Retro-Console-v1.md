@@ -5366,3 +5366,426 @@ svg > rect,
   display: inline-block !important;
   margin: 0 0 6px 8px !important;
 }
+
+#outer #main li.blurb > .header:has(> ul.required-tags) {
+  position: relative !important;
+  padding-left: 76px !important;
+  min-height: 64px !important;
+  box-sizing: border-box !important;
+}
+
+#outer #main li.blurb > .header:has(> ul.required-tags) > ul.required-tags {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  display: block !important;
+  width: 60px !important;
+  height: 60px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+#outer #main li.blurb > .header:has(> ul.required-tags) > ul.required-tags > li {
+  position: absolute !important;
+  display: block !important;
+  width: 28px !important;
+  height: 28px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 0 !important;
+}
+
+#outer #main li.blurb > .header:has(> ul.required-tags) > ul.required-tags > li:nth-child(1) {
+  left: 0px !important;
+  top: 0px !important;
+}
+
+#outer #main li.blurb > .header:has(> ul.required-tags) > ul.required-tags > li:nth-child(2) {
+  left: 0px !important;
+  top: 32px !important;
+}
+
+#outer #main li.blurb > .header:has(> ul.required-tags) > ul.required-tags > li:nth-child(3) {
+  left: 32px !important;
+  top: 0px !important;
+}
+
+#outer #main li.blurb > .header:has(> ul.required-tags) > ul.required-tags > li:nth-child(4) {
+  left: 32px !important;
+  top: 32px !important;
+}
+
+#outer #main .blurb ul.required-tags li:before,
+#outer #main .blurb ul.required-tags li:after {
+  content: none !important;
+}
+
+#outer #main .blurb ul.required-tags li a,
+#outer #main .blurb ul.required-tags li a:hover {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  text-decoration: none !important;
+}
+
+#outer #main .blurb ul.required-tags span.rating,
+#outer #main .blurb ul.required-tags span.warnings,
+#outer #main .blurb ul.required-tags span.category,
+#outer #main .blurb ul.required-tags span.iswip,
+#outer #main .blurb ul.required-tags span.external-work {
+  position: relative !important;
+  box-sizing: border-box !important;
+  vertical-align: top !important;
+}
+
+#outer #main .blurb ul.required-tags span.rating:before,
+#outer #main .blurb ul.required-tags span.warnings:before,
+#outer #main .blurb ul.required-tags span.category:before,
+#outer #main .blurb ul.required-tags span.iswip:before,
+#outer #main .blurb ul.required-tags span.external-work:before {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  left: 0 !important;
+  top: 0 !important;
+  width: 28px !important;
+  height: 28px !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border-radius: 6px !important;
+  font-size: 0 !important;
+  line-height: 0 !important;
+}
+
+#outer #main .blurb ul.required-tags span.rating,
+#outer #main .blurb ul.required-tags span.warnings,
+#outer #main .blurb ul.required-tags span.category,
+#outer #main .blurb ul.required-tags span.iswip,
+#outer #main .blurb ul.required-tags span.external-work {
+  display: block !important;
+  width: 28px !important;
+  height: 28px !important;
+}
+
+#outer #main .blurb ul.required-tags .text {
+  position: absolute !important;
+  display: block !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  clip: rect(0 0 0 0) !important;
+  white-space: nowrap !important;
+}
+
+#outer #main .blurb ul.required-tags li a:hover span.rating:before,
+#outer #main .blurb ul.required-tags li a:hover span.warnings:before,
+#outer #main .blurb ul.required-tags li a:hover span.category:before,
+#outer #main .blurb ul.required-tags li a:hover span.iswip:before,
+#outer #main .blurb ul.required-tags li a:hover span.external-work:before {
+  border-color: #ffe14d !important;
+}
+
+#outer #main .blurb ul.required-tags span.rating:before,
+#outer #main .blurb ul.required-tags span.warnings:before,
+#outer #main .blurb ul.required-tags span.category:before,
+#outer #main .blurb ul.required-tags span.iswip:before,
+#outer #main .blurb ul.required-tags span.external-work:before {
+  background: linear-gradient(rgba(0, 0, 0, 0.16) 50%, transparent 50%), linear-gradient(180deg, #2a44d8 0, #142090 55%, #0a1058 100%) !important;
+  background-size: 100% 4px, auto !important;
+  border: 2px solid #f4f4f4 !important;
+  box-shadow: inset 0 0 0 1px #8c94d8, 0 0 0 2px #15152a, 2px 2px 0 2px rgba(0, 0, 0, 0.55) !important;
+}
+
+#outer #main .blurb ul.required-tags span.rating-explicit:before,
+#outer #main .blurb ul.required-tags span.warning-yes:before {
+  border-color: #ffe14d !important;
+  box-shadow: inset 0 0 0 1px #c9a227, 0 0 0 2px #15152a, 2px 2px 0 2px rgba(0, 0, 0, 0.55), 0 0 10px rgba(255, 225, 77, 0.45) !important;
+}
+
+#outer #main .blurb ul.required-tags span.rating:after,
+#outer #main .blurb ul.required-tags span.warnings:after,
+#outer #main .blurb ul.required-tags span.category:after,
+#outer #main .blurb ul.required-tags span.iswip:after,
+#outer #main .blurb ul.required-tags span.external-work:after {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  width: 2px !important;
+  height: 2px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: #ffffff !important;
+  font-size: 0 !important;
+  line-height: 0 !important;
+  filter: drop-shadow(1px 1px 0 #000000) !important;
+}
+
+#outer #main .blurb ul.required-tags span.rating-general-audience:after {
+  left: 6px !important;
+  top: 5px !important;
+  box-shadow: 4px 2px 0 0px currentColor, 6px 2px 0 0px currentColor, 8px 2px 0 0px currentColor, 10px 2px 0 0px currentColor, 2px 4px 0 0px currentColor, 4px 4px 0 0px currentColor, 10px 4px 0 0px currentColor, 12px 4px 0 0px currentColor, 2px 6px 0 0px currentColor, 4px 6px 0 0px currentColor, 2px 8px 0 0px currentColor, 4px 8px 0 0px currentColor, 8px 8px 0 0px currentColor, 10px 8px 0 0px currentColor, 12px 8px 0 0px currentColor, 2px 10px 0 0px currentColor, 4px 10px 0 0px currentColor, 10px 10px 0 0px currentColor, 12px 10px 0 0px currentColor, 2px 12px 0 0px currentColor, 4px 12px 0 0px currentColor, 10px 12px 0 0px currentColor, 12px 12px 0 0px currentColor, 4px 14px 0 0px currentColor, 6px 14px 0 0px currentColor, 8px 14px 0 0px currentColor, 10px 14px 0 0px currentColor !important;
+}
+
+#outer #main .blurb ul.required-tags span.rating-teen:after {
+  left: 6px !important;
+  top: 5px !important;
+  box-shadow: 2px 2px 0 0px currentColor, 4px 2px 0 0px currentColor, 6px 2px 0 0px currentColor, 8px 2px 0 0px currentColor, 10px 2px 0 0px currentColor, 12px 2px 0 0px currentColor, 6px 4px 0 0px currentColor, 8px 4px 0 0px currentColor, 6px 6px 0 0px currentColor, 8px 6px 0 0px currentColor, 6px 8px 0 0px currentColor, 8px 8px 0 0px currentColor, 6px 10px 0 0px currentColor, 8px 10px 0 0px currentColor, 6px 12px 0 0px currentColor, 8px 12px 0 0px currentColor, 6px 14px 0 0px currentColor, 8px 14px 0 0px currentColor !important;
+}
+
+#outer #main .blurb ul.required-tags span.rating-mature:after {
+  left: 5px !important;
+  top: 5px !important;
+  box-shadow: 2px 2px 0 0px currentColor, 4px 2px 0 0px currentColor, 12px 2px 0 0px currentColor, 14px 2px 0 0px currentColor, 2px 4px 0 0px currentColor, 4px 4px 0 0px currentColor, 6px 4px 0 0px currentColor, 10px 4px 0 0px currentColor, 12px 4px 0 0px currentColor, 14px 4px 0 0px currentColor, 2px 6px 0 0px currentColor, 4px 6px 0 0px currentColor, 6px 6px 0 0px currentColor, 8px 6px 0 0px currentColor, 10px 6px 0 0px currentColor, 12px 6px 0 0px currentColor, 14px 6px 0 0px currentColor, 2px 8px 0 0px currentColor, 4px 8px 0 0px currentColor, 8px 8px 0 0px currentColor, 12px 8px 0 0px currentColor, 14px 8px 0 0px currentColor, 2px 10px 0 0px currentColor, 4px 10px 0 0px currentColor, 12px 10px 0 0px currentColor, 14px 10px 0 0px currentColor, 2px 12px 0 0px currentColor, 4px 12px 0 0px currentColor, 12px 12px 0 0px currentColor, 14px 12px 0 0px currentColor, 2px 14px 0 0px currentColor, 4px 14px 0 0px currentColor, 12px 14px 0 0px currentColor, 14px 14px 0 0px currentColor !important;
+}
+
+#outer #main .blurb ul.required-tags span.rating-explicit:after {
+  left: 6px !important;
+  top: 5px !important;
+  box-shadow: 2px 2px 0 0px currentColor, 4px 2px 0 0px currentColor, 6px 2px 0 0px currentColor, 8px 2px 0 0px currentColor, 10px 2px 0 0px currentColor, 12px 2px 0 0px currentColor, 2px 4px 0 0px currentColor, 4px 4px 0 0px currentColor, 2px 6px 0 0px currentColor, 4px 6px 0 0px currentColor, 2px 8px 0 0px currentColor, 4px 8px 0 0px currentColor, 6px 8px 0 0px currentColor, 8px 8px 0 0px currentColor, 10px 8px 0 0px currentColor, 2px 10px 0 0px currentColor, 4px 10px 0 0px currentColor, 2px 12px 0 0px currentColor, 4px 12px 0 0px currentColor, 2px 14px 0 0px currentColor, 4px 14px 0 0px currentColor, 6px 14px 0 0px currentColor, 8px 14px 0 0px currentColor, 10px 14px 0 0px currentColor, 12px 14px 0 0px currentColor !important;
+}
+
+#outer #main .blurb ul.required-tags span.rating-notrated:after {
+  left: 7px !important;
+  top: 10px !important;
+  box-shadow: 2px 2px 0 0px currentColor, 4px 2px 0 0px currentColor, 6px 2px 0 0px currentColor, 8px 2px 0 0px currentColor, 10px 2px 0 0px currentColor, 2px 4px 0 0px currentColor, 4px 4px 0 0px currentColor, 6px 4px 0 0px currentColor, 8px 4px 0 0px currentColor, 10px 4px 0 0px currentColor !important;
+}
+
+#outer #main .blurb ul.required-tags span.warning-yes:after {
+  left: 3px !important;
+  top: 3px !important;
+  box-shadow: 10px 2px 0 0px currentColor, 8px 4px 0 0px currentColor, 10px 4px 0 0px currentColor, 12px 4px 0 0px currentColor, 8px 6px 0 0px currentColor, 10px 6px 0 0px currentColor, 12px 6px 0 0px currentColor, 6px 8px 0 0px currentColor, 8px 8px 0 0px currentColor, 12px 8px 0 0px currentColor, 14px 8px 0 0px currentColor, 6px 10px 0 0px currentColor, 8px 10px 0 0px currentColor, 12px 10px 0 0px currentColor, 14px 10px 0 0px currentColor, 4px 12px 0 0px currentColor, 6px 12px 0 0px currentColor, 8px 12px 0 0px currentColor, 12px 12px 0 0px currentColor, 14px 12px 0 0px currentColor, 16px 12px 0 0px currentColor, 4px 14px 0 0px currentColor, 6px 14px 0 0px currentColor, 8px 14px 0 0px currentColor, 10px 14px 0 0px currentColor, 12px 14px 0 0px currentColor, 14px 14px 0 0px currentColor, 16px 14px 0 0px currentColor, 2px 16px 0 0px currentColor, 4px 16px 0 0px currentColor, 6px 16px 0 0px currentColor, 8px 16px 0 0px currentColor, 12px 16px 0 0px currentColor, 14px 16px 0 0px currentColor, 16px 16px 0 0px currentColor, 18px 16px 0 0px currentColor, 2px 18px 0 0px currentColor, 4px 18px 0 0px currentColor, 6px 18px 0 0px currentColor, 8px 18px 0 0px currentColor, 10px 18px 0 0px currentColor, 12px 18px 0 0px currentColor, 14px 18px 0 0px currentColor, 16px 18px 0 0px currentColor, 18px 18px 0 0px currentColor !important;
+}
+
+#outer #main .blurb ul.required-tags span.warning-choosenotto:after {
+  left: 4px !important;
+  top: 5px !important;
+  box-shadow: 2px 2px 0 0px currentColor, 4px 2px 0 0px currentColor, 8px 2px 0 0px currentColor, 10px 2px 0 0px currentColor, 12px 2px 0 0px currentColor, 14px 2px 0 0px currentColor, 2px 4px 0 0px currentColor, 4px 4px 0 0px currentColor, 6px 4px 0 0px currentColor, 8px 4px 0 0px currentColor, 14px 4px 0 0px currentColor, 16px 4px 0 0px currentColor, 2px 6px 0 0px currentColor, 4px 6px 0 0px currentColor, 14px 6px 0 0px currentColor, 16px 6px 0 0px currentColor, 2px 8px 0 0px currentColor, 4px 8px 0 0px currentColor, 12px 8px 0 0px currentColor, 14px 8px 0 0px currentColor, 2px 10px 0 0px currentColor, 4px 10px 0 0px currentColor, 10px 10px 0 0px currentColor, 12px 10px 0 0px currentColor, 2px 14px 0 0px currentColor, 4px 14px 0 0px currentColor, 10px 14px 0 0px currentColor, 12px 14px 0 0px currentColor !important;
+}
+
+#outer #main .blurb ul.required-tags span.warning-no:after {
+  left: 7px !important;
+  top: 10px !important;
+  box-shadow: 2px 2px 0 0px currentColor, 4px 2px 0 0px currentColor, 6px 2px 0 0px currentColor, 8px 2px 0 0px currentColor, 10px 2px 0 0px currentColor, 2px 4px 0 0px currentColor, 4px 4px 0 0px currentColor, 6px 4px 0 0px currentColor, 8px 4px 0 0px currentColor, 10px 4px 0 0px currentColor !important;
+}
+
+#outer #main .blurb ul.required-tags span.category-femslash:after {
+  left: 5px !important;
+  top: 3px !important;
+  box-shadow: 6px 2px 0 0px currentColor, 8px 2px 0 0px currentColor, 10px 2px 0 0px currentColor, 4px 4px 0 0px currentColor, 12px 4px 0 0px currentColor, 4px 6px 0 0px currentColor, 12px 6px 0 0px currentColor, 4px 8px 0 0px currentColor, 12px 8px 0 0px currentColor, 6px 10px 0 0px currentColor, 8px 10px 0 0px currentColor, 10px 10px 0 0px currentColor, 8px 12px 0 0px currentColor, 4px 14px 0 0px currentColor, 6px 14px 0 0px currentColor, 8px 14px 0 0px currentColor, 10px 14px 0 0px currentColor, 12px 14px 0 0px currentColor, 8px 16px 0 0px currentColor, 8px 18px 0 0px currentColor !important;
+}
+
+#outer #main .blurb ul.required-tags span.category-slash:after {
+  left: 4px !important;
+  top: 4px !important;
+  box-shadow: 10px 2px 0 0px currentColor, 12px 2px 0 0px currentColor, 14px 2px 0 0px currentColor, 16px 2px 0 0px currentColor, 14px 4px 0 0px currentColor, 16px 4px 0 0px currentColor, 12px 6px 0 0px currentColor, 16px 6px 0 0px currentColor, 4px 8px 0 0px currentColor, 6px 8px 0 0px currentColor, 8px 8px 0 0px currentColor, 12px 8px 0 0px currentColor, 2px 10px 0 0px currentColor, 10px 10px 0 0px currentColor, 2px 12px 0 0px currentColor, 10px 12px 0 0px currentColor, 2px 14px 0 0px currentColor, 10px 14px 0 0px currentColor, 4px 16px 0 0px currentColor, 6px 16px 0 0px currentColor, 8px 16px 0 0px currentColor !important;
+}
+
+#outer #main .blurb ul.required-tags span.category-het:after {
+  left: 4px !important;
+  top: 2px !important;
+  box-shadow: 10px 2px 0 0px currentColor, 12px 2px 0 0px currentColor, 14px 2px 0 0px currentColor, 16px 2px 0 0px currentColor, 14px 4px 0 0px currentColor, 16px 4px 0 0px currentColor, 4px 6px 0 0px currentColor, 6px 6px 0 0px currentColor, 8px 6px 0 0px currentColor, 12px 6px 0 0px currentColor, 16px 6px 0 0px currentColor, 2px 8px 0 0px currentColor, 10px 8px 0 0px currentColor, 2px 10px 0 0px currentColor, 10px 10px 0 0px currentColor, 2px 12px 0 0px currentColor, 10px 12px 0 0px currentColor, 4px 14px 0 0px currentColor, 6px 14px 0 0px currentColor, 8px 14px 0 0px currentColor, 6px 16px 0 0px currentColor, 2px 18px 0 0px currentColor, 4px 18px 0 0px currentColor, 6px 18px 0 0px currentColor, 8px 18px 0 0px currentColor, 10px 18px 0 0px currentColor, 6px 20px 0 0px currentColor !important;
+}
+
+#outer #main .blurb ul.required-tags span.category-gen:after {
+  left: 5px !important;
+  top: 5px !important;
+  box-shadow: 6px 2px 0 0px currentColor, 8px 2px 0 0px currentColor, 10px 2px 0 0px currentColor, 4px 4px 0 0px currentColor, 12px 4px 0 0px currentColor, 2px 6px 0 0px currentColor, 14px 6px 0 0px currentColor, 2px 8px 0 0px currentColor, 8px 8px 0 0px currentColor, 14px 8px 0 0px currentColor, 2px 10px 0 0px currentColor, 14px 10px 0 0px currentColor, 4px 12px 0 0px currentColor, 12px 12px 0 0px currentColor, 6px 14px 0 0px currentColor, 8px 14px 0 0px currentColor, 10px 14px 0 0px currentColor !important;
+}
+
+#outer #main .blurb ul.required-tags span.category-multi:after {
+  left: 5px !important;
+  top: 5px !important;
+  box-shadow: 2px 2px 0 0px currentColor, 4px 2px 0 0px currentColor, 6px 2px 0 0px currentColor, 10px 2px 0 0px currentColor, 12px 2px 0 0px currentColor, 14px 2px 0 0px currentColor, 2px 4px 0 0px currentColor, 4px 4px 0 0px currentColor, 6px 4px 0 0px currentColor, 10px 4px 0 0px currentColor, 12px 4px 0 0px currentColor, 14px 4px 0 0px currentColor, 2px 6px 0 0px currentColor, 4px 6px 0 0px currentColor, 6px 6px 0 0px currentColor, 10px 6px 0 0px currentColor, 12px 6px 0 0px currentColor, 14px 6px 0 0px currentColor, 2px 10px 0 0px currentColor, 4px 10px 0 0px currentColor, 6px 10px 0 0px currentColor, 10px 10px 0 0px currentColor, 12px 10px 0 0px currentColor, 14px 10px 0 0px currentColor, 2px 12px 0 0px currentColor, 4px 12px 0 0px currentColor, 6px 12px 0 0px currentColor, 10px 12px 0 0px currentColor, 12px 12px 0 0px currentColor, 14px 12px 0 0px currentColor, 2px 14px 0 0px currentColor, 4px 14px 0 0px currentColor, 6px 14px 0 0px currentColor, 10px 14px 0 0px currentColor, 12px 14px 0 0px currentColor, 14px 14px 0 0px currentColor !important;
+}
+
+#outer #main .blurb ul.required-tags span.category-other:after {
+  left: 5px !important;
+  top: 3px !important;
+  box-shadow: 4px 2px 0 0px currentColor, 12px 2px 0 0px currentColor, 6px 4px 0 0px currentColor, 8px 4px 0 0px currentColor, 10px 4px 0 0px currentColor, 4px 6px 0 0px currentColor, 12px 6px 0 0px currentColor, 4px 8px 0 0px currentColor, 12px 8px 0 0px currentColor, 4px 10px 0 0px currentColor, 12px 10px 0 0px currentColor, 6px 12px 0 0px currentColor, 8px 12px 0 0px currentColor, 10px 12px 0 0px currentColor, 8px 14px 0 0px currentColor, 4px 16px 0 0px currentColor, 6px 16px 0 0px currentColor, 8px 16px 0 0px currentColor, 10px 16px 0 0px currentColor, 12px 16px 0 0px currentColor, 8px 18px 0 0px currentColor !important;
+}
+
+#outer #main .blurb ul.required-tags span.category-none:after {
+  left: 7px !important;
+  top: 10px !important;
+  box-shadow: 2px 2px 0 0px currentColor, 4px 2px 0 0px currentColor, 6px 2px 0 0px currentColor, 8px 2px 0 0px currentColor, 10px 2px 0 0px currentColor, 2px 4px 0 0px currentColor, 4px 4px 0 0px currentColor, 6px 4px 0 0px currentColor, 8px 4px 0 0px currentColor, 10px 4px 0 0px currentColor !important;
+}
+
+#outer #main .blurb ul.required-tags span.complete-yes:after {
+  left: 3px !important;
+  top: 5px !important;
+  box-shadow: 18px 2px 0 0px currentColor, 16px 4px 0 0px currentColor, 18px 4px 0 0px currentColor, 14px 6px 0 0px currentColor, 16px 6px 0 0px currentColor, 2px 8px 0 0px currentColor, 12px 8px 0 0px currentColor, 14px 8px 0 0px currentColor, 2px 10px 0 0px currentColor, 4px 10px 0 0px currentColor, 10px 10px 0 0px currentColor, 12px 10px 0 0px currentColor, 4px 12px 0 0px currentColor, 6px 12px 0 0px currentColor, 8px 12px 0 0px currentColor, 10px 12px 0 0px currentColor, 6px 14px 0 0px currentColor, 8px 14px 0 0px currentColor !important;
+}
+
+#outer #main .blurb ul.required-tags span.complete-no:after {
+  left: 5px !important;
+  top: 3px !important;
+  box-shadow: 2px 2px 0 0px currentColor, 4px 2px 0 0px currentColor, 6px 2px 0 0px currentColor, 8px 2px 0 0px currentColor, 10px 2px 0 0px currentColor, 12px 2px 0 0px currentColor, 14px 2px 0 0px currentColor, 4px 4px 0 0px currentColor, 12px 4px 0 0px currentColor, 4px 6px 0 0px currentColor, 12px 6px 0 0px currentColor, 6px 8px 0 0px currentColor, 10px 8px 0 0px currentColor, 8px 10px 0 0px currentColor, 6px 12px 0 0px currentColor, 10px 12px 0 0px currentColor, 4px 14px 0 0px currentColor, 8px 14px 0 0px currentColor, 12px 14px 0 0px currentColor, 4px 16px 0 0px currentColor, 6px 16px 0 0px currentColor, 8px 16px 0 0px currentColor, 10px 16px 0 0px currentColor, 12px 16px 0 0px currentColor, 2px 18px 0 0px currentColor, 4px 18px 0 0px currentColor, 6px 18px 0 0px currentColor, 8px 18px 0 0px currentColor, 10px 18px 0 0px currentColor, 12px 18px 0 0px currentColor, 14px 18px 0 0px currentColor !important;
+}
+
+#outer #main .blurb ul.required-tags span.external-work:after {
+  left: 3px !important;
+  top: 3px !important;
+  box-shadow: 6px 2px 0 0px currentColor, 8px 2px 0 0px currentColor, 10px 2px 0 0px currentColor, 12px 2px 0 0px currentColor, 14px 2px 0 0px currentColor, 4px 4px 0 0px currentColor, 8px 4px 0 0px currentColor, 12px 4px 0 0px currentColor, 16px 4px 0 0px currentColor, 2px 6px 0 0px currentColor, 8px 6px 0 0px currentColor, 12px 6px 0 0px currentColor, 18px 6px 0 0px currentColor, 2px 8px 0 0px currentColor, 8px 8px 0 0px currentColor, 12px 8px 0 0px currentColor, 18px 8px 0 0px currentColor, 2px 10px 0 0px currentColor, 4px 10px 0 0px currentColor, 6px 10px 0 0px currentColor, 8px 10px 0 0px currentColor, 10px 10px 0 0px currentColor, 12px 10px 0 0px currentColor, 14px 10px 0 0px currentColor, 16px 10px 0 0px currentColor, 18px 10px 0 0px currentColor, 2px 12px 0 0px currentColor, 8px 12px 0 0px currentColor, 12px 12px 0 0px currentColor, 18px 12px 0 0px currentColor, 2px 14px 0 0px currentColor, 8px 14px 0 0px currentColor, 12px 14px 0 0px currentColor, 18px 14px 0 0px currentColor, 4px 16px 0 0px currentColor, 8px 16px 0 0px currentColor, 12px 16px 0 0px currentColor, 16px 16px 0 0px currentColor, 6px 18px 0 0px currentColor, 8px 18px 0 0px currentColor, 10px 18px 0 0px currentColor, 12px 18px 0 0px currentColor, 14px 18px 0 0px currentColor !important;
+}
+
+#outer #main .blurb ul.required-tags span.rating-notrated:after,
+#outer #main .blurb ul.required-tags span.warning-no:after,
+#outer #main .blurb ul.required-tags span.category-none:after {
+  color: #8c94d8 !important;
+}
+
+#outer #main .blurb ul.required-tags span.rating-explicit:after,
+#outer #main .blurb ul.required-tags span.warning-yes:after {
+  color: #ffe14d !important;
+}
+
+#outer a.rss span,
+#outer #main a.rss span {
+  position: relative !important;
+  display: inline-block !important;
+  padding: 0 0 0 24px !important;
+  background: none !important;
+  background-image: none !important;
+}
+
+#outer a.rss span:before,
+#outer #main a.rss span:before {
+  content: "" !important;
+  position: absolute !important;
+  left: -2px !important;
+  top: 50% !important;
+  margin-top: -9px !important;
+  width: 2px !important;
+  height: 2px !important;
+  background: transparent !important;
+  box-shadow: 2px 2px 0 0px #ffe14d, 4px 2px 0 0px #ffe14d, 6px 2px 0 0px #ffe14d, 8px 4px 0 0px #ffe14d, 10px 4px 0 0px #ffe14d, 2px 6px 0 0px #ffe14d, 12px 6px 0 0px #ffe14d, 4px 8px 0 0px #ffe14d, 6px 8px 0 0px #ffe14d, 14px 8px 0 0px #ffe14d, 8px 10px 0 0px #ffe14d, 14px 10px 0 0px #ffe14d, 2px 12px 0 0px #ffe14d, 4px 12px 0 0px #ffe14d, 10px 12px 0 0px #ffe14d, 16px 12px 0 0px #ffe14d, 2px 14px 0 0px #ffe14d, 4px 14px 0 0px #ffe14d, 10px 14px 0 0px #ffe14d, 16px 14px 0 0px #ffe14d !important;
+  filter: drop-shadow(1px 1px 0 #000000) !important;
+}
+
+img[src*="lockblue"],
+img[src*="lockred"],
+#outer #main li.blurb h4.heading img[src*="lockblue"],
+#outer #main li.blurb h4.heading img[src*="lockred"] {
+  display: inline-block !important;
+  width: 0 !important;
+  height: 0 !important;
+  padding: 1px !important;
+  box-sizing: content-box !important;
+  border: 0 !important;
+  background: transparent !important;
+  float: none !important;
+  filter: drop-shadow(1px 1px 0 #000000) !important;
+  position: relative !important;
+  top: -9px !important;
+  margin: 0 18px 0 4px !important;
+  vertical-align: middle !important;
+}
+
+img[src*="lockblue"] {
+  box-shadow: 6px 2px 0 0px #c8ccea, 8px 2px 0 0px #c8ccea, 10px 2px 0 0px #c8ccea, 4px 4px 0 0px #c8ccea, 12px 4px 0 0px #c8ccea, 4px 6px 0 0px #c8ccea, 12px 6px 0 0px #c8ccea, 2px 8px 0 0px #ffe14d, 4px 8px 0 0px #ffe14d, 6px 8px 0 0px #ffe14d, 8px 8px 0 0px #ffe14d, 10px 8px 0 0px #ffe14d, 12px 8px 0 0px #ffe14d, 14px 8px 0 0px #ffe14d, 2px 10px 0 0px #ffe14d, 4px 10px 0 0px #ffe14d, 6px 10px 0 0px #ffe14d, 8px 10px 0 0px #ffe14d, 10px 10px 0 0px #ffe14d, 12px 10px 0 0px #ffe14d, 14px 10px 0 0px #ffe14d, 2px 12px 0 0px #ffe14d, 4px 12px 0 0px #ffe14d, 6px 12px 0 0px #ffe14d, 8px 12px 0 0px #05060f, 10px 12px 0 0px #ffe14d, 12px 12px 0 0px #ffe14d, 14px 12px 0 0px #ffe14d, 2px 14px 0 0px #ffe14d, 4px 14px 0 0px #ffe14d, 6px 14px 0 0px #ffe14d, 8px 14px 0 0px #05060f, 10px 14px 0 0px #ffe14d, 12px 14px 0 0px #ffe14d, 14px 14px 0 0px #ffe14d, 2px 16px 0 0px #c99a12, 4px 16px 0 0px #c99a12, 6px 16px 0 0px #c99a12, 8px 16px 0 0px #c99a12, 10px 16px 0 0px #c99a12, 12px 16px 0 0px #c99a12, 14px 16px 0 0px #c99a12 !important;
+}
+
+img[src*="lockred"] {
+  box-shadow: 6px 2px 0 0px #c8ccea, 8px 2px 0 0px #c8ccea, 10px 2px 0 0px #c8ccea, 4px 4px 0 0px #c8ccea, 12px 4px 0 0px #c8ccea, 4px 6px 0 0px #c8ccea, 12px 6px 0 0px #c8ccea, 2px 8px 0 0px #ff5a5a, 4px 8px 0 0px #ff5a5a, 6px 8px 0 0px #ff5a5a, 8px 8px 0 0px #ff5a5a, 10px 8px 0 0px #ff5a5a, 12px 8px 0 0px #ff5a5a, 14px 8px 0 0px #ff5a5a, 2px 10px 0 0px #ff5a5a, 4px 10px 0 0px #ff5a5a, 6px 10px 0 0px #ff5a5a, 8px 10px 0 0px #ff5a5a, 10px 10px 0 0px #ff5a5a, 12px 10px 0 0px #ff5a5a, 14px 10px 0 0px #ff5a5a, 2px 12px 0 0px #ff5a5a, 4px 12px 0 0px #ff5a5a, 6px 12px 0 0px #ff5a5a, 8px 12px 0 0px #05060f, 10px 12px 0 0px #ff5a5a, 12px 12px 0 0px #ff5a5a, 14px 12px 0 0px #ff5a5a, 2px 14px 0 0px #ff5a5a, 4px 14px 0 0px #ff5a5a, 6px 14px 0 0px #ff5a5a, 8px 14px 0 0px #05060f, 10px 14px 0 0px #ff5a5a, 12px 14px 0 0px #ff5a5a, 14px 14px 0 0px #ff5a5a, 2px 16px 0 0px #b3261e, 4px 16px 0 0px #b3261e, 6px 16px 0 0px #b3261e, 8px 16px 0 0px #b3261e, 10px 16px 0 0px #b3261e, 12px 16px 0 0px #b3261e, 14px 16px 0 0px #b3261e !important;
+}
+
+#outer #main li.blurb:has(h4.heading img[src*="lockblue"]):after,
+#outer #main li.blurb:has(h4.heading img[src*="lockred"]):after {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  top: -18px !important;
+  right: 42px !important;
+  width: 2px !important;
+  height: 2px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  clear: none !important;
+  font-size: 0 !important;
+  line-height: 0 !important;
+  visibility: visible !important;
+  background: transparent !important;
+  box-shadow: 4px 2px 0 0px #f4f4f4, 6px 2px 0 0px #f4f4f4, 8px 2px 0 0px #f4f4f4, 10px 2px 0 0px #f4f4f4, 12px 2px 0 0px #f4f4f4, 14px 2px 0 0px #f4f4f4, 16px 2px 0 0px #f4f4f4, 18px 2px 0 0px #f4f4f4, 20px 2px 0 0px #f4f4f4, 2px 4px 0 0px #f4f4f4, 4px 4px 0 0px #000000, 6px 4px 0 0px #000000, 8px 4px 0 0px #000000, 10px 4px 0 0px #000000, 12px 4px 0 0px #000000, 14px 4px 0 0px #000000, 16px 4px 0 0px #000000, 18px 4px 0 0px #000000, 20px 4px 0 0px #000000, 22px 4px 0 0px #f4f4f4, 2px 6px 0 0px #f4f4f4, 4px 6px 0 0px #000000, 6px 6px 0 0px #000000, 8px 6px 0 0px #000000, 10px 6px 0 0px #c8ccea, 12px 6px 0 0px #c8ccea, 14px 6px 0 0px #c8ccea, 16px 6px 0 0px #000000, 18px 6px 0 0px #000000, 20px 6px 0 0px #000000, 22px 6px 0 0px #f4f4f4, 2px 8px 0 0px #f4f4f4, 4px 8px 0 0px #000000, 6px 8px 0 0px #000000, 8px 8px 0 0px #c8ccea, 10px 8px 0 0px #000000, 12px 8px 0 0px #000000, 14px 8px 0 0px #000000, 16px 8px 0 0px #c8ccea, 18px 8px 0 0px #000000, 20px 8px 0 0px #000000, 22px 8px 0 0px #f4f4f4, 2px 10px 0 0px #f4f4f4, 4px 10px 0 0px #000000, 6px 10px 0 0px #000000, 8px 10px 0 0px #c8ccea, 10px 10px 0 0px #000000, 12px 10px 0 0px #000000, 14px 10px 0 0px #000000, 16px 10px 0 0px #c8ccea, 18px 10px 0 0px #000000, 20px 10px 0 0px #000000, 22px 10px 0 0px #f4f4f4, 2px 12px 0 0px #f4f4f4, 4px 12px 0 0px #000000, 6px 12px 0 0px #ffe14d, 8px 12px 0 0px #ffe14d, 10px 12px 0 0px #ffe14d, 12px 12px 0 0px #ffe14d, 14px 12px 0 0px #ffe14d, 16px 12px 0 0px #ffe14d, 18px 12px 0 0px #ffe14d, 20px 12px 0 0px #000000, 22px 12px 0 0px #f4f4f4, 2px 14px 0 0px #f4f4f4, 4px 14px 0 0px #000000, 6px 14px 0 0px #ffe14d, 8px 14px 0 0px #ffe14d, 10px 14px 0 0px #ffe14d, 12px 14px 0 0px #ffe14d, 14px 14px 0 0px #ffe14d, 16px 14px 0 0px #ffe14d, 18px 14px 0 0px #ffe14d, 20px 14px 0 0px #000000, 22px 14px 0 0px #f4f4f4, 2px 16px 0 0px #f4f4f4, 4px 16px 0 0px #000000, 6px 16px 0 0px #ffe14d, 8px 16px 0 0px #ffe14d, 10px 16px 0 0px #ffe14d, 12px 16px 0 0px #05060f, 14px 16px 0 0px #ffe14d, 16px 16px 0 0px #ffe14d, 18px 16px 0 0px #ffe14d, 20px 16px 0 0px #000000, 22px 16px 0 0px #f4f4f4, 2px 18px 0 0px #f4f4f4, 4px 18px 0 0px #000000, 6px 18px 0 0px #ffe14d, 8px 18px 0 0px #ffe14d, 10px 18px 0 0px #ffe14d, 12px 18px 0 0px #05060f, 14px 18px 0 0px #ffe14d, 16px 18px 0 0px #ffe14d, 18px 18px 0 0px #ffe14d, 20px 18px 0 0px #000000, 22px 18px 0 0px #f4f4f4, 2px 20px 0 0px #f4f4f4, 4px 20px 0 0px #000000, 6px 20px 0 0px #c99a12, 8px 20px 0 0px #c99a12, 10px 20px 0 0px #c99a12, 12px 20px 0 0px #c99a12, 14px 20px 0 0px #c99a12, 16px 20px 0 0px #c99a12, 18px 20px 0 0px #c99a12, 20px 20px 0 0px #000000, 22px 20px 0 0px #f4f4f4, 2px 22px 0 0px #f4f4f4, 4px 22px 0 0px #000000, 6px 22px 0 0px #000000, 8px 22px 0 0px #000000, 10px 22px 0 0px #000000, 12px 22px 0 0px #000000, 14px 22px 0 0px #000000, 16px 22px 0 0px #000000, 18px 22px 0 0px #000000, 20px 22px 0 0px #000000, 22px 22px 0 0px #f4f4f4, 4px 24px 0 0px #f4f4f4, 6px 24px 0 0px #f4f4f4, 8px 24px 0 0px #f4f4f4, 10px 24px 0 0px #f4f4f4, 12px 24px 0 0px #f4f4f4, 14px 24px 0 0px #f4f4f4, 16px 24px 0 0px #f4f4f4, 18px 24px 0 0px #f4f4f4, 20px 24px 0 0px #f4f4f4 !important;
+}
+
+#outer #main li.blurb:has(h4.heading img[src*="lockred"]):after {
+  box-shadow: 4px 2px 0 0px #f4f4f4, 6px 2px 0 0px #f4f4f4, 8px 2px 0 0px #f4f4f4, 10px 2px 0 0px #f4f4f4, 12px 2px 0 0px #f4f4f4, 14px 2px 0 0px #f4f4f4, 16px 2px 0 0px #f4f4f4, 18px 2px 0 0px #f4f4f4, 20px 2px 0 0px #f4f4f4, 2px 4px 0 0px #f4f4f4, 4px 4px 0 0px #000000, 6px 4px 0 0px #000000, 8px 4px 0 0px #000000, 10px 4px 0 0px #000000, 12px 4px 0 0px #000000, 14px 4px 0 0px #000000, 16px 4px 0 0px #000000, 18px 4px 0 0px #000000, 20px 4px 0 0px #000000, 22px 4px 0 0px #f4f4f4, 2px 6px 0 0px #f4f4f4, 4px 6px 0 0px #000000, 6px 6px 0 0px #000000, 8px 6px 0 0px #000000, 10px 6px 0 0px #c8ccea, 12px 6px 0 0px #c8ccea, 14px 6px 0 0px #c8ccea, 16px 6px 0 0px #000000, 18px 6px 0 0px #000000, 20px 6px 0 0px #000000, 22px 6px 0 0px #f4f4f4, 2px 8px 0 0px #f4f4f4, 4px 8px 0 0px #000000, 6px 8px 0 0px #000000, 8px 8px 0 0px #c8ccea, 10px 8px 0 0px #000000, 12px 8px 0 0px #000000, 14px 8px 0 0px #000000, 16px 8px 0 0px #c8ccea, 18px 8px 0 0px #000000, 20px 8px 0 0px #000000, 22px 8px 0 0px #f4f4f4, 2px 10px 0 0px #f4f4f4, 4px 10px 0 0px #000000, 6px 10px 0 0px #000000, 8px 10px 0 0px #c8ccea, 10px 10px 0 0px #000000, 12px 10px 0 0px #000000, 14px 10px 0 0px #000000, 16px 10px 0 0px #c8ccea, 18px 10px 0 0px #000000, 20px 10px 0 0px #000000, 22px 10px 0 0px #f4f4f4, 2px 12px 0 0px #f4f4f4, 4px 12px 0 0px #000000, 6px 12px 0 0px #ff5a5a, 8px 12px 0 0px #ff5a5a, 10px 12px 0 0px #ff5a5a, 12px 12px 0 0px #ff5a5a, 14px 12px 0 0px #ff5a5a, 16px 12px 0 0px #ff5a5a, 18px 12px 0 0px #ff5a5a, 20px 12px 0 0px #000000, 22px 12px 0 0px #f4f4f4, 2px 14px 0 0px #f4f4f4, 4px 14px 0 0px #000000, 6px 14px 0 0px #ff5a5a, 8px 14px 0 0px #ff5a5a, 10px 14px 0 0px #ff5a5a, 12px 14px 0 0px #ff5a5a, 14px 14px 0 0px #ff5a5a, 16px 14px 0 0px #ff5a5a, 18px 14px 0 0px #ff5a5a, 20px 14px 0 0px #000000, 22px 14px 0 0px #f4f4f4, 2px 16px 0 0px #f4f4f4, 4px 16px 0 0px #000000, 6px 16px 0 0px #ff5a5a, 8px 16px 0 0px #ff5a5a, 10px 16px 0 0px #ff5a5a, 12px 16px 0 0px #05060f, 14px 16px 0 0px #ff5a5a, 16px 16px 0 0px #ff5a5a, 18px 16px 0 0px #ff5a5a, 20px 16px 0 0px #000000, 22px 16px 0 0px #f4f4f4, 2px 18px 0 0px #f4f4f4, 4px 18px 0 0px #000000, 6px 18px 0 0px #ff5a5a, 8px 18px 0 0px #ff5a5a, 10px 18px 0 0px #ff5a5a, 12px 18px 0 0px #05060f, 14px 18px 0 0px #ff5a5a, 16px 18px 0 0px #ff5a5a, 18px 18px 0 0px #ff5a5a, 20px 18px 0 0px #000000, 22px 18px 0 0px #f4f4f4, 2px 20px 0 0px #f4f4f4, 4px 20px 0 0px #000000, 6px 20px 0 0px #b3261e, 8px 20px 0 0px #b3261e, 10px 20px 0 0px #b3261e, 12px 20px 0 0px #b3261e, 14px 20px 0 0px #b3261e, 16px 20px 0 0px #b3261e, 18px 20px 0 0px #b3261e, 20px 20px 0 0px #000000, 22px 20px 0 0px #f4f4f4, 2px 22px 0 0px #f4f4f4, 4px 22px 0 0px #000000, 6px 22px 0 0px #000000, 8px 22px 0 0px #000000, 10px 22px 0 0px #000000, 12px 22px 0 0px #000000, 14px 22px 0 0px #000000, 16px 22px 0 0px #000000, 18px 22px 0 0px #000000, 20px 22px 0 0px #000000, 22px 22px 0 0px #f4f4f4, 4px 24px 0 0px #f4f4f4, 6px 24px 0 0px #f4f4f4, 8px 24px 0 0px #f4f4f4, 10px 24px 0 0px #f4f4f4, 12px 24px 0 0px #f4f4f4, 14px 24px 0 0px #f4f4f4, 16px 24px 0 0px #f4f4f4, 18px 24px 0 0px #f4f4f4, 20px 24px 0 0px #f4f4f4 !important;
+}
+
+#outer #main li.blurb:has(h4.heading img[src*="lockblue"]) h4.heading img[src*="lockblue"],
+#outer #main li.blurb:has(h4.heading img[src*="lockred"]) h4.heading img[src*="lockred"] {
+  display: none !important;
+}
+
+#outer #main #workskin .preface h2.title img[src*="lockblue"],
+#outer #main #workskin .preface h2.title img[src*="lockred"] {
+  padding: 1.5px !important;
+  top: -16px !important;
+  margin: 0 28px 0 0 !important;
+  filter: none !important;
+}
+
+#outer #main #workskin .preface h2.title img[src*="lockblue"] {
+  box-shadow: 9px 3px 0 0px #c8ccea, 12px 3px 0 0px #c8ccea, 15px 3px 0 0px #c8ccea, 6px 6px 0 0px #c8ccea, 18px 6px 0 0px #c8ccea, 6px 9px 0 0px #c8ccea, 18px 9px 0 0px #c8ccea, 3px 12px 0 0px #ffe14d, 6px 12px 0 0px #ffe14d, 9px 12px 0 0px #ffe14d, 12px 12px 0 0px #ffe14d, 15px 12px 0 0px #ffe14d, 18px 12px 0 0px #ffe14d, 21px 12px 0 0px #ffe14d, 3px 15px 0 0px #ffe14d, 6px 15px 0 0px #ffe14d, 9px 15px 0 0px #ffe14d, 12px 15px 0 0px #ffe14d, 15px 15px 0 0px #ffe14d, 18px 15px 0 0px #ffe14d, 21px 15px 0 0px #ffe14d, 3px 18px 0 0px #ffe14d, 6px 18px 0 0px #ffe14d, 9px 18px 0 0px #ffe14d, 12px 18px 0 0px #05060f, 15px 18px 0 0px #ffe14d, 18px 18px 0 0px #ffe14d, 21px 18px 0 0px #ffe14d, 3px 21px 0 0px #ffe14d, 6px 21px 0 0px #ffe14d, 9px 21px 0 0px #ffe14d, 12px 21px 0 0px #05060f, 15px 21px 0 0px #ffe14d, 18px 21px 0 0px #ffe14d, 21px 21px 0 0px #ffe14d, 3px 24px 0 0px #c99a12, 6px 24px 0 0px #c99a12, 9px 24px 0 0px #c99a12, 12px 24px 0 0px #c99a12, 15px 24px 0 0px #c99a12, 18px 24px 0 0px #c99a12, 21px 24px 0 0px #c99a12 !important;
+}
+
+#outer #main #workskin .preface h2.title img[src*="lockred"] {
+  box-shadow: 9px 3px 0 0px #c8ccea, 12px 3px 0 0px #c8ccea, 15px 3px 0 0px #c8ccea, 6px 6px 0 0px #c8ccea, 18px 6px 0 0px #c8ccea, 6px 9px 0 0px #c8ccea, 18px 9px 0 0px #c8ccea, 3px 12px 0 0px #ff5a5a, 6px 12px 0 0px #ff5a5a, 9px 12px 0 0px #ff5a5a, 12px 12px 0 0px #ff5a5a, 15px 12px 0 0px #ff5a5a, 18px 12px 0 0px #ff5a5a, 21px 12px 0 0px #ff5a5a, 3px 15px 0 0px #ff5a5a, 6px 15px 0 0px #ff5a5a, 9px 15px 0 0px #ff5a5a, 12px 15px 0 0px #ff5a5a, 15px 15px 0 0px #ff5a5a, 18px 15px 0 0px #ff5a5a, 21px 15px 0 0px #ff5a5a, 3px 18px 0 0px #ff5a5a, 6px 18px 0 0px #ff5a5a, 9px 18px 0 0px #ff5a5a, 12px 18px 0 0px #05060f, 15px 18px 0 0px #ff5a5a, 18px 18px 0 0px #ff5a5a, 21px 18px 0 0px #ff5a5a, 3px 21px 0 0px #ff5a5a, 6px 21px 0 0px #ff5a5a, 9px 21px 0 0px #ff5a5a, 12px 21px 0 0px #05060f, 15px 21px 0 0px #ff5a5a, 18px 21px 0 0px #ff5a5a, 21px 21px 0 0px #ff5a5a, 3px 24px 0 0px #b3261e, 6px 24px 0 0px #b3261e, 9px 24px 0 0px #b3261e, 12px 24px 0 0px #b3261e, 15px 24px 0 0px #b3261e, 18px 24px 0 0px #b3261e, 21px 24px 0 0px #b3261e !important;
+}
+
+#outer a.help > span.symbol.question,
+#outer a.help:hover > span.symbol.question {
+  position: relative !important;
+  display: inline-block !important;
+  width: 20px !important;
+  height: 20px !important;
+  box-sizing: border-box !important;
+  margin: 0 0 0 4px !important;
+  padding: 0 !important;
+  vertical-align: middle !important;
+  font-size: 0 !important;
+  line-height: 0 !important;
+  color: transparent !important;
+  background: linear-gradient(rgba(0, 0, 0, 0.16) 50%, transparent 50%), linear-gradient(180deg, #2a44d8 0, #142090 55%, #0a1058 100%) !important;
+  background-size: 100% 4px, auto !important;
+  border: 2px solid #f4f4f4 !important;
+  border-radius: 5px !important;
+  box-shadow: 0 0 0 2px #15152a, 2px 2px 0 2px rgba(0, 0, 0, 0.55) !important;
+  text-shadow: none !important;
+}
+
+#outer a.help:hover > span.symbol.question {
+  border-color: #ffe14d !important;
+}
+
+#outer a.help > span.symbol.question > span {
+  display: none !important;
+}
+
+#outer a.help > span.symbol.question:before {
+  content: "" !important;
+  position: absolute !important;
+  left: 0px !important;
+  top: -1px !important;
+  width: 2px !important;
+  height: 2px !important;
+  background: transparent !important;
+  box-shadow: 4px 2px 0 0px #ffe14d, 6px 2px 0 0px #ffe14d, 8px 2px 0 0px #ffe14d, 10px 2px 0 0px #ffe14d, 2px 4px 0 0px #ffe14d, 4px 4px 0 0px #ffe14d, 10px 4px 0 0px #ffe14d, 12px 4px 0 0px #ffe14d, 10px 6px 0 0px #ffe14d, 12px 6px 0 0px #ffe14d, 8px 8px 0 0px #ffe14d, 10px 8px 0 0px #ffe14d, 6px 10px 0 0px #ffe14d, 8px 10px 0 0px #ffe14d, 6px 14px 0 0px #ffe14d, 8px 14px 0 0px #ffe14d !important;
+  filter: drop-shadow(1px 1px 0 #000000) !important;
+}
+
+#outer a.help.symbol.question,
+#outer a.help.symbol.question:hover {
+  background: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+}
